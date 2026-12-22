@@ -1,0 +1,139 @@
+<!-- later: sheet types late forme pi -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Printing the Quaker history: a folio sheet of two big pages with notes in smaller type; at night Franklin at the stone with a forme, two pages of type locked in an iron frame, which breaks into a jumbled heap called pi">
+<!-- src: Autobiography p49. Folio = each sheet folded once, 4 pages; a forme = pages of type locked in an iron frame
+     (chase) with wooden wedges, set out on a flat stone ('imposing'); 'pi' = type spilled into a jumble (Wikipedia, Folio;
+     Imposition; Chase (printing); Pi (typography)). Pro patria: Dutch paper size close to foolscap, roughly 34 x 43 cm.
+     Pica ~12 pt, long primer ~10 pt (Wikipedia, Traditional point-size names). Right-hand scene drawn at ~130 px per metre:
+     Franklin 1.7 m tall standing behind a 0.9 m stone; the forme ~0.5 m wide. The sheet on the left is enlarged. -->
+<defs>
+<style>
+.s5-forme-ink{stroke:#2e2418;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.s5-forme-thin{stroke:#2e2418;stroke-width:1.5;fill:none;stroke-linecap:round}
+.s5-forme-lab{font-family:Georgia,serif;font-size:20px;font-weight:bold;fill:#2e2418;paint-order:stroke;stroke:#fbf5e6;stroke-width:4px;stroke-linejoin:round}
+.s5-forme-pg{font-family:Georgia,serif;font-size:18px;font-weight:bold;fill:#2e2418}
+@media (prefers-reduced-motion: no-preference){
+ .s5-forme-flame{animation:s5-forme-flick .9s ease-in-out infinite;transform-origin:372px 84px}
+ .s5-forme-glow{animation:s5-forme-breathe 2.2s ease-in-out infinite}
+ .s5-forme-fall{animation:s5-forme-drop 1.6s ease-in infinite}
+ .s5-forme-fall2{animation:s5-forme-drop 1.6s ease-in .7s infinite}
+}
+@keyframes s5-forme-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(.85,1.15)}}
+@keyframes s5-forme-breathe{0%,100%{opacity:.55}50%{opacity:.8}}
+@keyframes s5-forme-drop{0%{transform:translateY(-14px);opacity:0}20%{opacity:1}100%{transform:translateY(22px);opacity:1}}
+</style>
+<radialGradient id="s5-forme-glowg" cx="372" cy="84" r="80" gradientUnits="userSpaceOnUse">
+ <stop offset="0" stop-color="#ffd27a" stop-opacity=".85"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+
+<!-- ============ the workshop (right) ============ -->
+<rect width="400" height="240" fill="#eadcc0"/>
+<!-- printed sheets waiting (left; later covered by the close-up) -->
+<g>
+ <path class="s5-forme-ink" d="M30,206 L50,178 L150,178 L130,206 Z" fill="#fffdf6"/>
+ <rect class="s5-forme-ink" x="30" y="206" width="100" height="18" fill="#f1e6cc"/>
+ <g class="s5-forme-thin" opacity=".7"><path d="M30,211 H130 M30,216 H130 M30,221 H130"/></g>
+ <path class="s5-forme-ink" d="M130,206 L150,178 L150,196 L130,224 Z" fill="#d9cba9"/>
+ <path d="M0,224 H182" stroke="#2e2418" stroke-width="2"/>
+ <rect x="0" y="225" width="182" height="15" fill="#b9935f"/>
+</g>
+<!-- window -->
+<rect class="s5-forme-ink" x="196" y="10" width="52" height="58" fill="#bcd6e6"/>
+<path class="s5-forme-thin" d="M222,10 V68 M196,39 H248"/>
+<!-- Franklin, behind the stone -->
+<g>
+ <path class="s5-forme-ink" d="M304,54 Q334,44 364,54 L370,104 L298,104 Z" fill="#4b4f6b"/>
+ <path class="s5-forme-ink" d="M322,58 L346,58 L350,104 L318,104 Z" fill="#f6f1e4"/>
+ <path d="M306,58 Q292,78 286,102" fill="none" stroke="#2e2418" stroke-width="13" stroke-linecap="round"/>
+ <path d="M306,58 Q292,78 286,102" fill="none" stroke="#f6f1e4" stroke-width="9" stroke-linecap="round"/>
+ <path d="M362,58 Q376,78 380,100" fill="none" stroke="#2e2418" stroke-width="13" stroke-linecap="round"/>
+ <path d="M362,58 Q376,78 380,100" fill="none" stroke="#f6f1e4" stroke-width="9" stroke-linecap="round"/>
+ <circle class="s5-forme-ink" cx="334" cy="32" r="14" fill="#f0d2b0"/>
+ <path class="s5-forme-ink" d="M320,30 Q322,15 334,16 Q348,15 349,30 Q342,22 334,23 Q326,22 320,30 Z" fill="#7a5533"/>
+ <path class="s5-forme-thin" d="M329,35 h1 M339,35 h1 M330,41 Q334,44 338,41"/>
+</g>
+<!-- the imposing stone on its frame of type drawers -->
+<path class="s5-forme-ink" d="M186,132 L206,100 L398,100 L398,132 Z" fill="#a7adb3"/>
+<rect class="s5-forme-ink" x="186" y="132" width="212" height="10" fill="#7f858b"/>
+<rect class="s5-forme-ink" x="190" y="142" width="206" height="98" fill="#8a5c32"/>
+<g class="s5-forme-thin" stroke="#5e3b20"><path d="M196,174 H390 M196,206 H390 M292,142 V240"/></g>
+<g fill="#5e3b20"><rect x="238" y="156" width="14" height="5" rx="2"/><rect x="334" y="156" width="14" height="5" rx="2"/>
+ <rect x="238" y="188" width="14" height="5" rx="2"/><rect x="334" y="188" width="14" height="5" rx="2"/>
+ <rect x="238" y="220" width="14" height="5" rx="2"/><rect x="334" y="220" width="14" height="5" rx="2"/></g>
+<!-- candle, unlit until night -->
+<rect class="s5-forme-ink" x="366" y="86" width="12" height="26" fill="#fbf5e6"/>
+<ellipse class="s5-forme-ink" cx="372" cy="113" rx="13" ry="4" fill="#b08d57"/>
+
+<!-- ============ night: eleven o'clock ============ -->
+<g data-layer="late">
+ <rect x="184" y="0" width="216" height="240" fill="#1d2440" opacity=".42"/>
+ <rect x="197" y="11" width="50" height="56" fill="#1d2a4a"/>
+ <path d="M236,22 a9,9 0 1,0 6,15 a7,7 0 1,1 -6,-15 Z" fill="#f4e7b0"/>
+ <path class="s5-forme-thin" d="M222,10 V68 M196,39 H248" stroke="#2e2418"/>
+ <circle class="s5-forme-glow" cx="372" cy="84" r="80" fill="url(#s5-forme-glowg)"/>
+ <path class="s5-forme-flame" d="M372,70 Q379,80 372,86 Q365,80 372,70 Z" fill="#ffb347" stroke="#c0392b" stroke-width="1.5"/>
+ <circle class="s5-forme-ink" cx="272" cy="38" r="21" fill="#fbf5e6"/>
+ <g class="s5-forme-thin"><path d="M272,20 v4 M290,38 h-4 M272,56 v-4 M254,38 h4"/></g>
+ <path d="M272,38 L272,22" stroke="#2e2418" stroke-width="2.4" stroke-linecap="round"/>
+ <path d="M272,38 L263,27" stroke="#2e2418" stroke-width="3.4" stroke-linecap="round"/>
+</g>
+
+<!-- ============ the forme: two pages of type locked in an iron frame ============ -->
+<g data-layer="forme">
+ <path class="s5-forme-ink" d="M218,128 L230,104 L300,104 L288,128 Z" fill="#3d4146"/>
+ <path d="M225,124 L233,108 L262,108 L254,124 Z" fill="#7c8189" stroke="#2e2418" stroke-width="1.2"/>
+ <path d="M257,124 L265,108 L294,108 L286,124 Z" fill="#7c8189" stroke="#2e2418" stroke-width="1.2"/>
+ <g stroke="#55595f" stroke-width="1.5"><path d="M229,120 H253 M231,116 H255 M233,112 H257 M261,120 H285 M263,116 H287 M265,112 H289"/></g>
+ <path class="s5-forme-thin" d="M245,90 L252,106"/>
+ <text class="s5-forme-lab" x="236" y="88" text-anchor="middle">forme</text>
+</g>
+
+<!-- ============ pi: one forme breaks, two pages fall into a jumble ============ -->
+<g data-layer="pi">
+ <path class="s5-forme-ink" d="M218,128 L230,104 L300,104 L288,128 Z" fill="#3d4146"/>
+ <path d="M225,124 L233,108 L294,108 L286,124 Z" fill="#a7adb3"/>
+ <g fill="#7c8189" stroke="#2e2418" stroke-width="1">
+  <rect x="236" y="112" width="6" height="5"/><rect x="250" y="116" width="6" height="5" transform="rotate(30 253 118)"/>
+  <rect x="266" y="110" width="6" height="5"/><rect x="276" y="118" width="6" height="5" transform="rotate(-25 279 120)"/>
+  <rect x="294" y="122" width="6" height="5" transform="rotate(40 297 124)"/><rect x="306" y="114" width="6" height="5"/>
+  <rect x="312" y="124" width="6" height="5" transform="rotate(15 315 126)"/><rect x="244" y="122" width="6" height="5"/>
+ </g>
+ <g class="s5-forme-fall" fill="#7c8189" stroke="#2e2418" stroke-width="1">
+  <rect x="300" y="140" width="6" height="5"/><rect x="318" y="150" width="6" height="5" transform="rotate(30 321 152)"/>
+ </g>
+ <g class="s5-forme-fall2" fill="#7c8189" stroke="#2e2418" stroke-width="1">
+  <rect x="308" y="146" width="6" height="5" transform="rotate(-20 311 148)"/><rect x="326" y="138" width="6" height="5"/>
+ </g>
+ <!-- the heap on the stone -->
+ <path class="s5-forme-ink" d="M300,128 Q308,110 322,116 Q332,106 346,118 Q356,116 360,128 Z" fill="#7c8189"/>
+ <g stroke="#2e2418" stroke-width="1.5" fill="none"><path d="M308,124 l6,-4 M320,119 l5,5 M332,122 l6,-6 M344,120 l4,6"/></g>
+ <path d="M266,160 L306,128" stroke="#fbf5e6" stroke-width="2.2" stroke-linecap="round"/>
+ <text class="s5-forme-lab" x="258" y="180" text-anchor="middle">pi</text>
+</g>
+
+<!-- ============ the sheet (left, enlarged) ============ -->
+<g data-layer="sheet">
+ <rect x="0" y="0" width="182" height="240" fill="#f3e9d2"/>
+ <path d="M182,0 V240" stroke="#2e2418" stroke-width="2"/>
+ <text class="s5-forme-lab" x="91" y="26" text-anchor="middle">folio sheet</text>
+ <!-- one sheet folded once: an opened spread of two tall pages -->
+ <path class="s5-forme-ink" d="M18,42 L90,46 L90,170 L18,166 Z" fill="#fffdf6"/>
+ <path class="s5-forme-ink" d="M90,46 L162,42 L162,166 L90,170 Z" fill="#fffdf6"/>
+ <g stroke="#2e2418" stroke-width="2.6" stroke-linecap="round">
+  <path d="M26,58 H82 M26,67 H82 M26,76 H82 M26,85 H82 M26,94 H82 M26,103 H82 M26,112 H82 M26,121 H70"/>
+  <path d="M98,58 H154 M98,67 H154 M98,76 H154 M98,85 H154 M98,94 H154 M98,103 H154 M98,112 H154 M98,121 H140"/>
+ </g>
+ <g stroke="#2e2418" stroke-width="1.5" stroke-linecap="round">
+  <path d="M26,132 H50 M98,132 H122"/>
+  <path d="M26,140 H82 M26,146 H82 M26,152 H74 M98,140 H154 M98,146 H154 M98,152 H146"/>
+ </g>
+</g>
+<g data-layer="types">
+ <path class="s5-forme-thin" d="M44,190 L52,124" stroke="#fbf5e6" stroke-width="4"/>
+ <path class="s5-forme-thin" d="M44,190 L52,124"/>
+ <text class="s5-forme-lab" x="40" y="210" text-anchor="middle">pica</text>
+ <path class="s5-forme-thin" d="M130,206 L124,152" stroke="#fbf5e6" stroke-width="4"/>
+ <path class="s5-forme-thin" d="M130,206 L124,152"/>
+ <text class="s5-forme-lab" x="128" y="228" text-anchor="middle">long primer</text>
+</g>
+</svg>

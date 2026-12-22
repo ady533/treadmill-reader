@@ -1,0 +1,110 @@
+<!-- later: king rest touch coin labels -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="The king's evil: a king on a throne touches the swollen neck of a kneeling sick man while others wait; he then hangs a gold coin, an angel showing St Michael and a dragon, round the man's neck">
+<!-- src: scrofula = tuberculous swelling of the neck glands, the 'king's evil', believed cured by a royal touch (Royal Mint, 'The King's Evil and the tradition of touch coins'; Royal College of Physicians history blog 'Touching for the King's evil'). The gold angel (St Michael spearing a dragon; a ship on the back) was pierced and hung on a ribbon round the sufferer's neck; worth 10 shillings, 11s in 1612-19 (Wikipedia, Angel (coin); Royal touch). James I disliked the rite but kept it (Wikipedia, Royal touch). Coin about 29 mm across: drawn enlarged in the inset. Throne, clothes and room are generic, not of 1050. People about 1.7 m: 1 m = 60 px. -->
+<style>
+.a4-evil-ink{fill:none;stroke:#2b1d12;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.a4-evil-fill{stroke:#2b1d12;stroke-width:2;stroke-linejoin:round}
+.a4-evil-lab{font-family:Georgia,serif;font-size:18px;fill:#2b1d12;paint-order:stroke;stroke:#fffaf0;stroke-width:4px;stroke-linejoin:round;text-anchor:middle}
+.a4-evil-lead{fill:none;stroke:#2b1d12;stroke-width:1.6}
+@media (prefers-reduced-motion: no-preference){
+ .a4-evil-glow{transform-box:fill-box;transform-origin:50% 50%;animation:a4-evil-pulse 1.6s ease-in-out infinite alternate}
+ .a4-evil-sway{transform-box:view-box;transform-origin:320px 18px;animation:a4-evil-swing 2.4s ease-in-out infinite alternate}
+ .a4-evil-bob{animation:a4-evil-bow 3s ease-in-out infinite alternate}
+ .a4-evil-bob2{animation:a4-evil-bow 3.4s ease-in-out infinite alternate-reverse}
+}
+@keyframes a4-evil-pulse{from{transform:scale(.8);opacity:.35}to{transform:scale(1.25);opacity:.8}}
+@keyframes a4-evil-swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes a4-evil-bow{from{transform:translate(0,0)}to{transform:translate(0,3px)}}
+</style>
+<rect width="400" height="240" fill="#e6dfcc"/>
+<!-- wall: stone courses and an arch -->
+<g stroke="#b9ad92" stroke-width="1.5" fill="none">
+ <path d="M0 40 H400 M0 80 H400 M0 120 H400 M0 160 H400 M40 0 V40 M120 0 V40 M200 0 V40 M280 0 V40 M360 0 V40 M80 40 V80 M160 40 V80 M240 40 V80 M320 40 V80 M40 80 V120 M120 80 V120 M200 80 V120 M280 80 V120 M360 80 V120 M80 120 V160 M160 120 V160 M240 120 V160 M320 120 V160 M40 160 V200 M120 160 V200 M200 160 V200 M280 160 V200 M360 160 V200"/>
+</g>
+<rect y="200" width="400" height="40" fill="#c8b994"/>
+<line x1="0" y1="200" x2="400" y2="200" class="a4-evil-ink"/>
+<!-- the waiting sick -->
+<g class="a4-evil-bob">
+ <circle cx="262" cy="118" r="10" fill="#e2c3a0" class="a4-evil-fill"/>
+ <path d="M254 126 q8 6 16 0" stroke="#f4efe2" stroke-width="5" fill="none"/>
+ <path d="M249 132 H275 L281 200 H243 Z" fill="#8a7a5a" class="a4-evil-fill"/>
+ <path d="M282 140 L292 200" stroke="#5b3a22" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="a4-evil-bob2">
+ <circle cx="312" cy="124" r="10" fill="#e2c3a0" class="a4-evil-fill"/>
+ <circle cx="319" cy="134" r="5" fill="#d79a86" class="a4-evil-fill"/>
+ <path d="M299 138 H325 L331 200 H293 Z" fill="#6f6a58" class="a4-evil-fill"/>
+ <path d="M304 108 q8 -10 16 0" stroke="#4a3a2a" stroke-width="5" fill="none"/>
+</g>
+<g class="a4-evil-bob">
+ <circle cx="362" cy="132" r="9" fill="#e2c3a0" class="a4-evil-fill"/>
+ <path d="M350 142 H374 L378 200 H346 Z" fill="#7d5b48" class="a4-evil-fill"/>
+ <path d="M341 128 q21 -22 42 0 v14 h-42 Z" fill="#9b8c6c" class="a4-evil-fill"/>
+ <circle cx="362" cy="134" r="8" fill="#e2c3a0"/>
+</g>
+<g data-layer="touch">
+ <circle class="a4-evil-glow" cx="183" cy="138" r="16" fill="#f6dc7a"/>
+</g>
+<!-- the kneeling sick man, facing left -->
+<g>
+ <path d="M178 142 C196 140 208 150 210 172 L212 196 L188 200 L172 200 C166 186 168 160 178 142 Z" fill="#9c8a62" class="a4-evil-fill"/>
+ <path d="M172 200 H212 M210 186 L232 192 L236 200 H212" stroke="#2b1d12" stroke-width="2" fill="#9c8a62" stroke-linejoin="round"/>
+ <circle cx="176" cy="124" r="11" fill="#e2c3a0" class="a4-evil-fill"/>
+ <path d="M168 117 q8 -10 18 -2" stroke="#4a3a2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <!-- swollen glands -->
+ <circle cx="180" cy="138" r="6" fill="#d98c76" class="a4-evil-fill"/>
+ <circle cx="188" cy="134" r="5" fill="#d98c76" class="a4-evil-fill"/>
+ <path d="M178 152 L164 160 L170 168" stroke="#2b1d12" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M178 152 L164 160 L170 168" stroke="#9c8a62" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- the king on his throne -->
+<g data-layer="king">
+ <path d="M58 52 H122 V200 H112 V150 H68 V200 H58 Z" fill="#7a4e2a" class="a4-evil-fill"/>
+ <circle cx="58" cy="50" r="5" fill="#d9b14a" class="a4-evil-fill"/>
+ <circle cx="122" cy="50" r="5" fill="#d9b14a" class="a4-evil-fill"/>
+ <path d="M78 104 H106 L116 152 L140 152 L140 166 L106 166 L104 198 H90 L88 166 L72 160 Z" fill="#a3303a" class="a4-evil-fill"/>
+ <path d="M126 166 V196 M134 166 V196" stroke="#2b1d12" stroke-width="5" stroke-linecap="round"/>
+ <path d="M122 198 h10 M130 198 h10" stroke="#2b1d12" stroke-width="3" stroke-linecap="round"/>
+ <path d="M84 104 Q92 112 100 104 L98 140 H86 Z" fill="#e9e0c8" stroke="#2b1d12" stroke-width="1.5"/>
+ <circle cx="92" cy="90" r="12" fill="#ecd0ac" class="a4-evil-fill"/>
+ <path d="M80 96 Q92 120 104 96" fill="#d8d2c0" class="a4-evil-fill"/>
+ <path d="M80 80 L82 66 L87 74 L92 64 L97 74 L102 66 L104 80 Z" fill="#e8bf3c" class="a4-evil-fill"/>
+</g>
+<g data-layer="rest">
+ <path d="M80 112 L84 140 L110 150" stroke="#2b1d12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M80 112 L84 140 L110 150" stroke="#a3303a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="112" cy="150" r="4" fill="#ecd0ac" class="a4-evil-fill"/>
+</g>
+<g data-layer="touch">
+ <path d="M100 112 L132 124 L166 136" stroke="#2b1d12" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M100 112 L132 124 L166 136" stroke="#a3303a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="170" cy="137" r="5" fill="#ecd0ac" class="a4-evil-fill"/>
+</g>
+<!-- the angel coin: on the man's neck, and enlarged -->
+<g data-layer="coin">
+ <path d="M172 140 Q180 158 190 142" stroke="#3a6aa0" stroke-width="2" fill="none"/>
+ <circle cx="181" cy="153" r="4.5" fill="#e8bf3c" stroke="#7a5a10" stroke-width="1.5"/>
+ <path d="M186 152 L286 60" class="a4-evil-lead" stroke-dasharray="4 3"/>
+ <g class="a4-evil-sway">
+  <path d="M320 18 V28" stroke="#3a6aa0" stroke-width="3"/>
+  <circle cx="320" cy="62" r="34" fill="#e8bf3c" stroke="#7a5a10" stroke-width="2.5"/>
+  <circle cx="320" cy="62" r="28" fill="none" stroke="#a07c18" stroke-width="1.5"/>
+  <circle cx="320" cy="31" r="3.5" fill="#e6dfcc" stroke="#7a5a10" stroke-width="1.5"/>
+  <!-- St Michael: wings, body, spear; the dragon below -->
+  <path d="M316 50 L300 38 L310 56 Z M324 50 L340 38 L330 56 Z" fill="#c99a22" stroke="#5a3f08" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="320" cy="45" r="4" fill="#c99a22" stroke="#5a3f08" stroke-width="1.5"/>
+  <path d="M316 50 H324 L326 70 H314 Z" fill="#c99a22" stroke="#5a3f08" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M334 44 L308 82" stroke="#5a3f08" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M300 84 Q306 74 314 82 Q320 88 328 80 Q334 74 340 80" stroke="#5a3f08" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+ </g>
+</g>
+<g data-layer="labels">
+ <path d="M188 140 L222 108" class="a4-evil-lead"/>
+ <text x="226" y="102" class="a4-evil-lab">swollen neck</text>
+ <text x="94" y="226" class="a4-evil-lab">the king</text>
+ <text x="190" y="226" class="a4-evil-lab">the sick</text>
+</g>
+<g data-layer="coin">
+ <text x="234" y="48" class="a4-evil-lab">gold angel</text>
+</g>
+</svg>

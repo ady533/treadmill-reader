@@ -1,0 +1,400 @@
+/* CSS 2.1 only. Written for old browsers: no flexbox, no rem/vw/calc, no rgba. */
+html, body { margin: 0; padding: 0; }
+body { font-family: Georgia, "DejaVu Serif", "Times New Roman", serif; line-height: 1.55;
+       background: #ffffff; color: #111111; font-size: 26px; }
+html.z0 body { font-size: 18px; }
+html.z1 body { font-size: 22px; }
+html.z2 body { font-size: 26px; }
+html.z3 body { font-size: 32px; }
+html.z4 body { font-size: 40px; }
+
+#wrap { max-width: 38em; margin: 0 auto; padding: 6px 14px 30px 14px; }
+/* endnotes contain very long URLs: wrap them instead of scrolling sideways */
+#text { word-wrap: break-word; overflow-wrap: break-word; }
+#text td, #text th { word-wrap: break-word; overflow-wrap: break-word; }
+#text table { table-layout: fixed; line-height: 1.4; }
+#text p { margin: 0 0 0.9em 0; }
+#text h1, #text h2, #text h3 { line-height: 1.25; margin: 0.9em 0 0.6em 0; }
+#text h1 { font-size: 1.5em; }
+#text h2 { font-size: 1.3em; }
+#text h3 { font-size: 1.15em; }
+#text blockquote { margin: 0 0 0.9em 1.2em; }
+#text ul, #text ol { margin: 0 0 0.9em 0; padding-left: 1.4em; }
+#text li { margin-bottom: 0.4em; }
+#text table { margin-bottom: 0.9em; font-size: 0.85em; }
+#text hr { margin: 1.2em 0; }
+#text a { color: #0645ad; }
+#text a:link, #text a:visited { padding: 4px 6px; }  /* bigger tap area for note refs (not for <a name> anchors) */
+#text sup { font-size: 0.7em; }
+
+.label { font-family: Arial, Helvetica, sans-serif; font-size: 16px; color: #777777;
+         text-align: center; margin: 4px 0 10px 0; }
+.booktitle { font-size: 1.6em; margin: 0.6em 0 0.1em 0; text-align: center; }
+h2 { font-size: 1.2em; }
+
+table.nav { margin: 6px 0; border-collapse: separate; }
+.btn { display: block; margin: 0 4px; padding: 16px 2px; text-align: center;
+       font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 24px;
+       text-decoration: none; color: #111111; background: #e9e9e9;
+       border: 2px solid #888888; }
+.btn.off { color: #aaaaaa; background: #f6f6f6; border-color: #cccccc; }
+.btn.big { margin: 10px 4px; padding: 22px 2px; font-size: 28px; }
+
+.toc { font-family: Arial, Helvetica, sans-serif; margin: 0; border-bottom: 1px solid #cccccc; }
+.toc a { display: block; padding: 14px 6px; font-size: 22px; text-decoration: none; color: #0645ad; }
+.toc.d0 a { font-weight: bold; }
+.toc.d1 a { padding-left: 24px; }
+.toc.d2 a { padding-left: 44px; }
+
+/* library: reading list and bookshelf - one card per book */
+.shelfitem { margin: 0 0 22px 0; font-family: Arial, Helvetica, sans-serif; }
+.shelfitem a.bk { display: block; padding: 16px 16px 14px 18px; text-decoration: none; color: #111111;
+                  background: #f1efe9; border: 2px solid #888888; border-left: 12px solid #333333; }
+.bk .t { display: block; font-family: Georgia, "DejaVu Serif", "Times New Roman", serif;
+         font-weight: bold; font-size: 31px; line-height: 1.2; color: #111111; }
+.bk .by { display: block; font-size: 21px; color: #555555; margin-top: 4px; }
+.bk .bar { display: block; height: 10px; margin: 14px 0 8px 0; background: #d9d9d9; border: 1px solid #999999; }
+.bk .fill { display: block; height: 10px; background: #333333; }
+.bk .prog { display: block; font-size: 22px; font-weight: bold; color: #111111; }
+.shelfitem a.sub { display: block; padding: 8px 6px 0 6px; text-align: right; font-size: 20px;
+                   text-decoration: none; color: #555555; }
+.shelfitem form { margin: 8px 0 0 0; padding: 0; }
+input.btn { display: block; width: 100%; margin: 0; cursor: pointer; }
+p.empty { font-family: Arial, Helvetica, sans-serif; font-size: 22px; color: #777777; padding: 10px 6px; }
+
+.jsonly { display: none; }
+html.js .jsonly { display: block; }
+
+/* sepia */
+html.sepia body { background: #f4ecd8; color: #3b2f1e; }
+html.sepia #text a, html.sepia .toc a { color: #7a4b12; }
+html.sepia .btn { background: #e6dbc0; color: #3b2f1e; border-color: #a08c66; }
+html.sepia .btn.off { background: #efe6cf; color: #b9aa88; border-color: #d3c6a6; }
+html.sepia .toc { border-bottom-color: #d3c6a6; }
+html.sepia .label { color: #8a7a5c; }
+
+/* dark */
+html.dark body { background: #000000; color: #dcdcdc; }
+html.dark #text a, html.dark .toc a { color: #8ab4f8; }
+html.dark .btn { background: #222222; color: #ffffff; border-color: #777777; }
+html.dark .btn.off { background: #0c0c0c; color: #555555; border-color: #333333; }
+html.dark .toc { border-bottom-color: #333333; }
+html.dark .label { color: #888888; }
+html.dark #text table { border-color: #666666; }
+/* plays: one paragraph per speech, speaker in bold on its own line */
+#text p.dir { margin-left: 1.2em; }
+html.sepia .shelfitem a.bk { background: #efe4cc; border-color: #a08c66; border-left-color: #7a4b12; color: #3b2f1e; }
+html.sepia .bk .t, html.sepia .bk .prog { color: #3b2f1e; }
+html.sepia .bk .by, html.sepia .shelfitem a.sub { color: #7a6847; }
+html.sepia .bk .bar { background: #d8c9a6; border-color: #a08c66; }
+html.sepia .bk .fill { background: #7a4b12; }
+html.sepia p.empty { color: #8a7a5c; }
+html.dark .shelfitem a.bk { background: #161616; border-color: #555555; border-left-color: #8ab4f8; color: #f0f0f0; }
+html.dark .bk .t, html.dark .bk .prog { color: #f0f0f0; }
+html.dark .bk .by, html.dark .shelfitem a.sub { color: #aaaaaa; }
+html.dark .bk .bar { background: #2a2a2a; border-color: #555555; }
+html.dark .bk .fill { background: #8ab4f8; }
+html.dark p.empty { color: #888888; }
+
+/* characters of a play: coloured name chips with a card that shows on hover or tap */
+.who { position: relative; display: inline; padding: 2px 9px; color: #ffffff; font-family: Arial, Helvetica, sans-serif;
+       font-weight: bold; font-style: normal; font-size: 0.85em; cursor: help; white-space: nowrap; border-radius: 4px; }
+.who .tip { display: none; position: absolute; left: 0; top: 130%; z-index: 20; width: 14em; padding: 12px 14px;
+            white-space: normal; text-align: left; font-weight: normal; font-size: 22px; line-height: 1.35;
+            color: #111111; background: #ffffff; border: 2px solid #333333; border-radius: 4px; }
+.who .tn { display: block; font-weight: bold; margin-bottom: 4px; }
+.who:hover .tip, .who.open .tip { display: block; }
+.castlink { margin: 6px 0; }
+.castrow { margin: 0 0 4px 0; padding: 12px 0 8px 0; border-bottom: 1px solid #cccccc; }
+.castrow .who { font-size: 0.9em; cursor: default; }
+.castrow p { margin: 8px 0 4px 0; font-size: 0.85em; }
+.castrow .by { font-family: Arial, Helvetica, sans-serif; font-size: 18px; color: #777777; }
+html.sepia .who .tip { background: #fbf5e3; border-color: #7a4b12; color: #3b2f1e; }
+html.sepia .castrow { border-bottom-color: #d3c6a6; }
+html.dark .who .tip { background: #1c1c1c; border-color: #aaaaaa; color: #f0f0f0; }
+html.dark .castrow { border-bottom-color: #333333; }
+
+/* a play with a modern rendering: speaker chip, then one row per line - original | modern */
+body.paired #wrap { max-width: 64em; }
+.pair { margin: 0 0 1em 0; }
+#text table.pt { table-layout: fixed; width: 100%; margin: 6px 0 0 0; font-size: 1em; line-height: 1.45; border-collapse: collapse; }
+#text table.pt td { width: 50%; vertical-align: top; padding: 2px 10px 2px 0; }
+#text table.pt td.m { padding: 2px 0 2px 12px; border-left: 3px solid #bbbbbb; font-family: Arial, Helvetica, sans-serif; font-size: 0.92em; }
+html.vo td.m, html.vm td.o { display: none; }
+html.vo body.paired #wrap, html.vm body.paired #wrap { max-width: 38em; }
+html.vo #text table.pt td.o, html.vm #text table.pt td.m { width: 100%; border-left: 0; padding-left: 0; }
+html.sepia #text table.pt td.m { border-left-color: #c9b88f; }
+html.dark #text table.pt td.m { border-left-color: #555555; }
+/* lines the modern text leaves unchanged are not repeated: blank beside the original (full width when
+   the whole speech is unchanged). "Identical lines: Shown" (html.rs) and "Modern: Only" (html.vm) bring
+   them back: tr.b is the full-width row, tr.s the two-column one */
+#text table.pt tr.b td { padding: 2px 0; }
+#text table.pt tr.s { display: none; }
+#text table.pt .same { visibility: hidden; }
+html.rs #text table.pt .same, html.vm #text table.pt .same { visibility: visible; }
+html.rs #text table.pt tr.b, html.vm #text table.pt tr.b { display: none; }
+html.rs #text table.pt tr.s, html.vm #text table.pt tr.s { display: table-row; }
+html.vo.rs #text table.pt tr.b { display: table-row; }
+html.vo.rs #text table.pt tr.s { display: none; }
+/* the switch means nothing when the modern text is off or alone */
+html.vo td.repcell, html.vm td.repcell { display: none; }
+td.repcell .btn { margin-top: 8px; }
+
+/* an article saved from the web (build.py --web): pictures, captions, reader comments */
+#text p.fig { margin: 1.1em 0 0.3em 0; text-align: center; }
+#text p.fig a:link, #text p.fig a:visited { padding: 0; }
+#text img { max-width: 100%; height: auto; border: 0; background: #ffffff; }
+#text p.cap { margin: 0 0 1.2em 0; text-align: center; font-size: 0.85em; font-style: italic; color: #555555; }
+html.sepia #text p.cap { color: #6b5a3c; }
+html.dark #text p.cap { color: #b5b5b5; }
+#text p.cm { margin: 0 0 0.6em 0; padding-left: 8px; border-left: 3px solid #bbbbbb; font-size: 0.92em; }
+#text p.cm1 { margin-left: 12px; }
+#text p.cm2 { margin-left: 24px; }
+#text p.cm3 { margin-left: 36px; }
+#text p.cm4 { margin-left: 48px; }
+html.sepia #text p.cm { border-left-color: #c9b88f; }
+html.dark #text p.cm { border-left-color: #555555; }
+
+/* reading tracker (/stats), bookmarks and notes (/notes) */
+table.hmgrid { table-layout: fixed; margin: 6px 0 10px 0; }
+td.hm { padding: 0; background: #e9e9e9; }
+td.hm a { display: block; height: 26px; line-height: 26px; text-align: center; font-size: 13px; text-decoration: none;
+          color: #c0392b; padding: 0; }
+td.hm.cur a { border-bottom: 5px solid #d33a2c; height: 21px; }
+td.hm.none { background: transparent; }
+td.h0 { background: #e6e6e6; } td.h1 { background: #cfe3fa; } td.h2 { background: #9ec6f1; }
+td.h3 { background: #5c9ae0; } td.h4 { background: #2a6cc0; } td.h5 { background: #0f3f7f; }
+html.sepia td.h0 { background: #e6dcc2; } html.sepia td.h1 { background: #ecd2ab; } html.sepia td.h2 { background: #deb06f; }
+html.sepia td.h3 { background: #c4833a; } html.sepia td.h4 { background: #9c5a1b; } html.sepia td.h5 { background: #6b3a0c; }
+html.dark td.h0 { background: #262626; } html.dark td.h1 { background: #1e3d63; } html.dark td.h2 { background: #2a5f9e; }
+html.dark td.h3 { background: #3f86d6; } html.dark td.h4 { background: #7fb2f2; } html.dark td.h5 { background: #bfdcff; }
+html.dark td.hm a { color: #ffd166; }
+table.hmstrip { table-layout: fixed; margin: 12px 0 6px 0; }
+table.hmstrip td.hm { height: 16px; font-size: 1px; line-height: 1px; }
+table.legend { margin: 0 0 14px 0; }
+table.legend td.hm { width: 26px; height: 16px; font-size: 1px; }
+table.legend td.lg { font-family: Arial, Helvetica, sans-serif; font-size: 15px; color: #555555; padding: 0 10px 0 2px; }
+table.kv { margin: 0 0 14px 0; font-family: Arial, Helvetica, sans-serif; font-size: 20px; }
+table.kv td { border-top: 1px solid #cccccc; vertical-align: top; }
+.small { font-family: Arial, Helvetica, sans-serif; font-size: 18px; color: #666666; margin: 8px 0; }
+.warn { font-family: Arial, Helvetica, sans-serif; font-size: 20px; border: 2px solid #b3261e; padding: 8px 10px; margin: 10px 0; }
+.note { font-family: Arial, Helvetica, sans-serif; margin: 0 0 16px 0; padding: 4px 0 4px 12px; border-left: 4px solid #bbbbbb; font-size: 21px; }
+.note .by { font-size: 17px; color: #777777; }
+.note blockquote { margin: 6px 0 6px 6px; padding-left: 10px; border-left: 2px solid #cccccc; font-style: italic; }
+.note p { margin: 6px 0; }
+textarea { display: block; width: 95%; box-sizing: border-box; margin: 4px 0 10px 0; font-family: Arial, Helvetica, sans-serif; font-size: 20px; }
+input.num { font-size: 20px; width: 4em; }
+form.inl { display: inline; margin: 0; padding: 0; }
+.btn.small, input.btn.small { display: inline-block; width: auto; margin: 4px 0; padding: 6px 12px; font-size: 16px; }
+html.sepia table.kv td, html.sepia .note { border-color: #c9b88f; }
+html.dark table.kv td, html.dark .note { border-color: #444444; }
+html.dark .small, html.dark .note .by, html.dark table.legend td.lg { color: #aaaaaa; }
+html.dark .warn { border-color: #f2867d; }
+.label a { color: #0645ad; }
+html.sepia .label a { color: #7a4b12; }
+html.dark .label a { color: #8ab4f8; }
+html.dark textarea { background: #111111; color: #eeeeee; border-color: #666666; }
+
+/* highlights and notes made by selecting text (reader.js): painted passages, the bar at the bottom of
+   the screen while text is selected, and the note box under a paragraph */
+span.hl { background: #ffe58a; cursor: pointer; }
+span.hl.hn { border-bottom: 3px solid #c77c00; }
+html.sepia span.hl { background: #ecd187; }
+html.sepia span.hl.hn { border-bottom-color: #8a4b00; }
+html.dark span.hl { background: #5b4a0c; color: #ffffff; }
+html.dark span.hl.hn { border-bottom-color: #ffb300; }
+.hlbar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 6px 6px 10px 6px;
+         background: #ffffff; border-top: 2px solid #888888; }
+.hlbar .hlin { max-width: 38em; margin: 0 auto; }
+.hlbar table.nav { margin: 0; }
+html.sepia .hlbar { background: #f4ecd8; border-top-color: #a08c66; }
+html.dark .hlbar { background: #111111; border-top-color: #555555; }
+.hlbox { font-family: Arial, Helvetica, sans-serif; margin: 0 0 1em 0; padding: 10px 12px; font-size: 20px;
+         border: 2px solid #c77c00; background: #fffbea; }
+.hlbox .hlq { font-family: Georgia, "DejaVu Serif", "Times New Roman", serif; font-style: italic; font-size: 18px;
+              line-height: 1.4; max-height: 5.6em; overflow: hidden; margin: 0 0 8px 0; color: #555555; }
+.hlbox textarea { width: 100%; margin: 0 0 8px 0; }
+.hlbox table.nav { margin: 0; }
+.hlbox .btn { font-size: 20px; padding: 12px 2px; }
+html.sepia .hlbox { background: #efe4cc; border-color: #8a4b00; }
+html.sepia .hlbox .hlq { color: #6b5a3c; }
+html.dark .hlbox { background: #1a1608; border-color: #ffb300; }
+html.dark .hlbox .hlq { color: #bbbbbb; }
+
+/* the Listen page (/listen/<book>) and the Listen line on a book's card */
+.aubox { margin: 10px 0 14px 0; }
+.auwhere { font-family: Arial, Helvetica, sans-serif; font-size: 26px; font-weight: bold; margin: 6px 0 10px 0; }
+#au { display: block; width: 100%; margin: 6px 0; }
+.shelfitem a.sub .aunote { font-size: 17px; }
+.shelfitem a.sub.au { float: left; text-align: left; }
+.shelfitem form { clear: both; }
+h1.autitle { font-size: 28px; margin: 6px 0 2px 0; }
+.goback { font-family: Arial, Helvetica, sans-serif; font-size: 22px; margin: 10px 0; }
+.goback .by { font-size: 17px; color: #777777; }
+html.dark .goback .by { color: #aaaaaa; }
+h2.gbh { font-size: 1em; margin-top: 18px; }
+.goback a { color: #0645ad; }
+html.sepia .goback a { color: #7a4b12; }
+html.dark .goback a { color: #8ab4f8; }
+#au-sleep { margin-top: 6px; }
+/* listen.js: - and + either side of the Speed button (0.1 a tap); "Speed" goes small above the number */
+#au-rate .aucap { display: block; font-size: 14px; line-height: 1.1; font-weight: normal; }
+table.auspeed a#au-rate { padding-top: 8px; padding-bottom: 8px; }
+@media (max-width: 400px) { table.auspeed a.btn { margin: 0 2px; font-size: 22px; } }
+@media (max-width: 360px) { table.auspeed a.btn { font-size: 20px; } }
+a.btn.sleepto { font-size: 20px; text-align: left; padding: 12px 10px; }
+
+/* Follow-along view on the Listen page (listen.js turns it on with body.fa) */
+body.fa { padding-bottom: 92px; }
+body.fa .fa-blk { opacity: 0.3; transition: opacity 0.4s; }
+body.fa .fa-near { opacity: 0.62; }
+body.fa .fa-cur { opacity: 1; border-left: 4px solid #0645ad; padding-left: 10px; margin-left: -14px; }
+body.fa span.w { cursor: pointer; border-radius: 4px; }
+body.fa span.w.fa-now { background: #ffe58a; box-shadow: 0 0 0 2px #ffe58a; }
+.fa-side { margin: 0; }
+.fa-pg { font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #888888; text-align: right;
+         border-top: 1px solid #cccccc; margin: 18px 0 8px 0; padding-top: 4px; }
+#fa-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #f2f2f2; border-top: 2px solid #888888;
+          font-family: Arial, Helvetica, sans-serif; }
+#fa-bar table { table-layout: fixed; }
+#fa-bar td { text-align: center; padding: 0; }
+#fa-bar a { display: block; padding: 18px 2px 20px 2px; font-size: 22px; font-weight: bold; color: #111111; text-decoration: none; }
+/* - and + either side of the speed: eight cells (nine with a Keys cell where a keyboard is likely), so up to
+   600 px wide the bar's words are smaller than they were with six, and "p. 12" loses its space; no cell is
+   narrower than 40 px on a 320 px phone. The Keys cell says "Keys" from 900 px, and goes below 420 px (? still
+   opens the guide) */
+@media (max-width: 600px) { #fa-bar a { font-size: 17px; padding-left: 0; padding-right: 0; white-space: nowrap; }
+                            #fa-bar .fa-gap { display: none; } }
+@media (max-width: 365px) { #fa-bar a { font-size: 15px; } }
+@media (max-width: 899px) { #fa-bar .fa-kw { display: none; } }
+@media (max-width: 420px) { #fa-bar td.fa-kc { display: none; } }
+#fa-bar a#fa-voice { opacity: 0.35; }                       /* the Irish voice: faint = off, lit = on */
+#fa-bar a#fa-voice.on { opacity: 1; color: #1a7f37; background: #d3ead9; }
+#fa-bar a#fa-voice.on.none { opacity: 0.6; background: none; }       /* on, but this page has none */
+#fa-prog { height: 5px; background: #d0d0d0; }
+#fa-fill { height: 5px; width: 0; background: #0645ad; }
+#fa-back { display: none; position: fixed; right: 12px; bottom: 100px; z-index: 51; padding: 12px 16px; border-radius: 22px;
+           background: #0645ad; color: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: bold;
+           text-decoration: none; }
+html.sepia body.fa .fa-cur { border-left-color: #7a4b12; }
+html.sepia body.fa span.w.fa-now { background: #f3d38a; box-shadow: 0 0 0 2px #f3d38a; }
+html.sepia #fa-bar { background: #efe4cc; border-top-color: #a08c66; }
+html.sepia #fa-bar a { color: #3b2f1e; }
+html.dark body.fa .fa-cur { border-left-color: #8ab4f8; }
+html.dark body.fa span.w.fa-now { background: #3d4f7a; box-shadow: 0 0 0 2px #3d4f7a; color: #ffffff; }
+html.dark #fa-bar { background: #161616; border-top-color: #555555; }
+html.dark #fa-bar a { color: #f0f0f0; }
+html.dark #fa-bar a#fa-voice.on { color: #6fd08a; background: #1d3a26; }
+html.dark #fa-bar a#fa-voice.on.none { background: none; }
+html.dark #fa-prog { background: #333333; }
+html.dark #fa-fill, html.dark #fa-back { background: #8ab4f8; color: #000000; }
+html.dark .fa-pg { border-top-color: #444444; }
+
+/* Rotate (reader.js): the page turned a quarter either way inside #rot; #rot-scroll scrolls */
+html.r90 body, html.r270 body { overflow: hidden; }
+html.r90 #rot, html.r270 #rot { position: fixed; top: 0; left: 0; width: 100vh; height: 100vw; overflow: hidden;
+  -webkit-transform-origin: 0 0; transform-origin: 0 0; }
+html.r90 #rot { left: 100vw; -webkit-transform: rotate(90deg); transform: rotate(90deg); }
+html.r270 #rot { top: 100vh; -webkit-transform: rotate(-90deg); transform: rotate(-90deg); }
+html.r90 #rot-scroll, html.r270 #rot-scroll { position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  overflow-y: auto; overflow-x: hidden; outline: none; }
+html.r90 body.fa #rot-scroll, html.r270 body.fa #rot-scroll { bottom: 92px; }
+
+/* people cards in running text (serve.py + people.py): the play's cast cards, quieter */
+.who.pn { color: inherit; background: none; padding: 0; font-family: inherit; font-weight: inherit; font-style: inherit;
+          font-size: inherit; white-space: normal; border-radius: 0; border-bottom: 1px dotted #888888; cursor: help; }
+.who.pn .tip { font-family: Arial, Helvetica, sans-serif; font-style: normal; font-weight: normal; }
+.who.pn .tn { font-weight: bold; }
+
+/* reader.js: an old tab's page is behind where you are */
+.yc-place { font-family: Arial, Helvetica, sans-serif; font-size: 18px; margin: 8px 0 12px 0; padding: 10px 12px;
+            border: 2px solid #0645ad; border-radius: 6px; }
+html.sepia .yc-place { border-color: #7a4b12; }
+html.dark .yc-place { border-color: #8ab4f8; }
+
+/* reader.js: the button for where a book opens (Listen, for now) */
+a.btn.main { background: #0645ad; border-color: #0645ad; color: #ffffff; }
+html.sepia a.btn.main { background: #7a4b12; border-color: #7a4b12; color: #ffffff; }
+html.dark a.btn.main { background: #2f5597; border-color: #8ab4f8; color: #ffffff; }
+
+/* listen.js: links in the text, and the card a footnote or cross-reference opens in */
+a.au-ln { cursor: pointer; text-decoration: underline; position: relative; }
+a.au-ln::after { content: ""; position: absolute; top: -8px; right: -8px; bottom: -8px; left: -8px; }  /* easier to hit */
+#au-card { position: fixed; left: 8px; right: 8px; bottom: 100px; z-index: 52; max-width: 680px; max-height: 45%;
+           margin: 0 auto; overflow-y: auto; box-sizing: border-box; padding: 12px 16px; background: #ffffff; color: #111111;
+           border: 2px solid #0645ad; border-radius: 10px; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+           font-size: 20px; line-height: 1.5; overflow-wrap: break-word; }
+#au-card p { margin: 0 0 8px 0; }
+#au-cardbar { text-align: right; margin-top: 6px; }
+html.sepia #au-card { background: #f6eeda; color: #3b2f1e; border-color: #7a4b12; }
+html.dark #au-card { background: #1b1b1b; color: #eeeeee; border-color: #8ab4f8; }
+
+/* a person named inside a name card: tap to see theirs (reader.js) */
+.who .whoref { color: #0645ad; text-decoration: underline; cursor: pointer; }
+.who .whoback { display: block; margin: 0 0 8px 0; color: #0645ad; font-size: 0.8em; font-weight: bold; cursor: pointer; }
+html.sepia .who .whoref, html.sepia .who .whoback { color: #7a4b12; }
+html.dark .who .whoref, html.dark .who .whoback { color: #8ab4f8; }
+.who .tip::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 16px; }  /* the pointer can travel from the name into the card */
+body.fa .fa-blk:has(.who:hover) { opacity: 1; transition: none; }          /* a card is not faded with its paragraph */
+body.fa .fa-blk:has(.who.open) { opacity: 1; transition: none; }
+body.fa .fa-blk.who-on { opacity: 1; transition: none; }   /* the same, tapped, where :has is not known */
+.who .tip { max-width: calc(100vw - 44px); }   /* with its padding, never wider than a small phone */
+.who .tip { z-index: 50; }   /* over the moving-map panel (49), under the player bar (50, later in the page) */
+.who .also { display: block; margin-top: 10px; padding-top: 6px; border-top: 1px solid #999999; font-size: 0.85em; }
+/* a card opened by hovering a name inside a card (reader.js) */
+.who .whopop { display: block; position: absolute; z-index: 21; width: 14em; max-width: calc(100vw - 44px);
+               padding: 12px 14px; color: #111111; background: #ffffff; border: 2px solid #333333; border-radius: 4px;
+               box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35); cursor: auto; }
+html.sepia .who .whopop { background: #fbf5e3; border-color: #7a4b12; color: #3b2f1e; }
+html.dark .who .whopop { background: #1c1c1c; border-color: #aaaaaa; color: #f0f0f0; }
+.who .whopop::before, .who .whopop::after { content: ""; position: absolute; left: 0; right: 0; height: 8px; }  /* the pointer can travel from the name into it */
+.who .whopop::before { bottom: 100%; }
+.who .whopop::after { top: 100%; }
+.who .tip.up::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 16px; }  /* the card over its name: the same way across */
+@media (min-width: 700px) { .who .tip, .who .whopop { width: 17em; } }   /* room for a wider, shorter card */
+/* on a touch screen a tap leaves a name "hovered": only the tap itself opens and closes a card there */
+/* (cursor: iPhone Safari only passes a tap on plain text on to the page's script when the thing tapped looks clickable) */
+@media (hover: none) { .who:hover .tip { display: none; } .who.open .tip { display: block; } .who, .who.pn { cursor: pointer; } }
+/* "Follow the voice" floats above everything: out of the way while a card is up */
+body.fa:has(.who.open) #fa-back { visibility: hidden; }
+body.fa:has(.who.peek) #fa-back { visibility: hidden; }
+/* with a mouse reader.js shows the card (class "peek"): it lingers, so the pointer can travel into it */
+body.yc-mouse .who:hover .tip { display: none; }
+body.yc-mouse .who.peek .tip, body.yc-mouse .who.open .tip { display: block; }
+body.fa .fa-blk:has(.who.peek) { opacity: 1; transition: none; }
+
+/* extra cards (serve.py + extras.py): the works a book quotes, its foods, money and customs; a name card's twin */
+.who.pn.nt { border-bottom: 1px dashed #b5822f; }
+.who .nk { display: block; margin: -2px 0 6px 0; font-size: 0.68em; letter-spacing: 0.05em; text-transform: uppercase; color: #777777; }
+.who .np { display: block; width: 240px; height: 160px; margin: 8px 0 4px 0; }
+.who .nf { display: block; margin-top: 3px; font-size: 0.8em; line-height: 1.3; }
+.who .nfk { color: #666666; }
+.who .nl { display: block; margin-top: 8px; font-size: 0.85em; }
+.who .nl a { color: #0645ad; text-decoration: underline; }
+html.sepia .who .nl a { color: #7a4b12; }
+html.dark .who .nl a { color: #8ab4f8; }
+html.dark .who .nk, html.dark .who .nfk { color: #aaaaaa; }
+html.dark .who.pn.nt { border-bottom-color: #c9a35a; }
+/* Listen: the words of a phrase stay words (a tap plays from there, Ady 11 Dec); the dot after them opens its card */
+.ntx { border-bottom: 1px dashed #b5822f; }
+.who.pn.nt.nd { border-bottom: none; padding: 4px 0 4px 1px; cursor: pointer; }   /* no padding at its end: that alone could wrap */
+/* a bullet character, not a box: a line never breaks between the phrase's last word and it */
+.who.pn.nt.nd::before { content: "\2022"; color: #b5822f; font-family: Arial, Helvetica, sans-serif; font-size: 2em;
+  font-style: normal; font-weight: normal; line-height: 0; vertical-align: 0.03em; }
+html.dark .ntx { border-bottom-color: #c9a35a; }
+html.dark .who.pn.nt.nd::before { color: #c9a35a; }
+/* the dot's tap area, exactly its own box, lifted over a footnote link's enlarged one (a.au-ln::after) when the
+   number follows the phrase; no wider, so the words beside it keep their taps */
+.who.pn.nt.nd::after { content: ""; position: absolute; z-index: 1; left: 0; top: 0; bottom: 0; right: 0; }
+
+/* landing page: now and then a note of Ady's, above the books (serve.py _quote) */
+.quote { margin: 14px 4px 20px 4px; padding: 2px 0 2px 16px; border-left: 4px solid #b5822f;
+         font-size: 0.77em; line-height: 1.4; color: #333333; }
+html.sepia .quote { border-left-color: #7a4b12; color: #3b2f1e; }
+html.dark .quote { border-left-color: #c9a35a; color: #dcdcdc; }
+
+/* landing page: the routines header (~/projects/routines) takes the title's place when something is due */
+#rt { margin: 14px 4px 18px 4px; font-family: Arial, Helvetica, sans-serif; }
+#rt .rt-text { font-family: Georgia, "DejaVu Serif", "Times New Roman", serif; }
+html.sepia #rt { --rt-main: #7a4b12; }
+html.dark #rt { --rt-main: #c9a35a; --rt-on-main: #111111; }

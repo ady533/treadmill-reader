@@ -1,0 +1,66 @@
+<!-- later: labels rent cut supper nun -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="The Duke Street lodging house cut open: an Italian goods shop at street level, the widow's room, Franklin's room two floors up at the back, and the attic where an old lady lived like a nun">
+<!-- src: Autobiography p38-39: room "two pair of stairs backwards" (second floor, back) "at an Italian warehouse"; the widow seldom left her room (which floor is not said: drawn on the first floor, a guess); the 70-year-old lady lived in the garret (mattress, table with crucifix and book, stool, picture of St Veronica over the chimney). Number of floors and the layout are a guess, drawn like a plain London terrace house of the time. Not to scale. -->
+<style>.s4-house-lab{font-family:Georgia,serif;font-size:18px;fill:#2e2418;paint-order:stroke;stroke:#fffaf0;stroke-width:4px;stroke-linejoin:round}.s4-house-money{font-family:Georgia,serif;font-size:18px;font-weight:bold;fill:#2e2418;paint-order:stroke;stroke:#fffaf0;stroke-width:4px}.s4-house-lead{stroke:#2e2418;stroke-width:1.6;fill:none}@media (prefers-reduced-motion: no-preference){.s4-house-flame{animation:s4-house-flick 1.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}.s4-house-smoke{animation:s4-house-rise 3s ease-in-out infinite}}@keyframes s4-house-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(.8,1.2)}}@keyframes s4-house-rise{0%{transform:translate(0,4px);opacity:0}40%{opacity:.8}100%{transform:translate(6px,-14px);opacity:0}}</style>
+<rect width="400" height="240" fill="#efe6d2"/>
+<rect y="230" width="400" height="10" fill="#8c8273"/>
+<path d="M92,82 L200,20 L308,82 Z" fill="#7a5134" stroke="#2e2418" stroke-width="1.8"/>
+<path d="M106,80 L200,28 L294,80 Z" fill="#e8d9b8"/>
+<rect x="191" y="4" width="18" height="28" fill="#a8603f" stroke="#2e2418" stroke-width="1.5"/>
+<path class="s4-house-smoke" d="M197,3 q-4,-4 0,-8 M204,3 q4,-4 0,-8" stroke="#8a8a95" stroke-width="2" fill="none"/>
+<rect x="100" y="80" width="200" height="150" fill="#eadcbe"/>
+<rect x="100" y="180" width="200" height="50" fill="#dcc79e"/>
+<g fill="#6b4426" stroke="#2e2418" stroke-width="1.5">
+<rect x="96" y="78" width="208" height="5"/>
+<rect x="96" y="128" width="208" height="5"/>
+<rect x="96" y="178" width="208" height="5"/>
+</g>
+<g fill="#9b5a3c" stroke="#2e2418" stroke-width="1.5"><rect x="94" y="80" width="7" height="150"/><rect x="299" y="80" width="7" height="150"/></g>
+<rect x="93" y="94" width="9" height="24" fill="#fdf8e8" stroke="#2e2418" stroke-width="1.5"/><rect x="298" y="94" width="9" height="24" fill="#fdf8e8" stroke="#2e2418" stroke-width="1.5"/>
+<rect x="93" y="144" width="9" height="24" fill="#fdf8e8" stroke="#2e2418" stroke-width="1.5"/><rect x="298" y="144" width="9" height="24" fill="#fdf8e8" stroke="#2e2418" stroke-width="1.5"/>
+<rect x="93" y="192" width="9" height="32" fill="#fdf8e8" stroke="#2e2418" stroke-width="1.5"/>
+<path d="M200,82 V96 M200,128 V122 M200,132 V146 M200,178 V172" stroke="#2e2418" stroke-width="2.6"/>
+<g stroke="#2e2418" stroke-width="1.5">
+<path d="M108,202 H192 M108,220 H192 M208,198 H296" stroke="#6b4426" stroke-width="3"/>
+<path d="M115,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#7a8a3a"/>
+<path d="M115,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#a8743f"/>
+<path d="M128,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#a8743f"/>
+<path d="M128,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#5e7a3a"/>
+<path d="M141,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#5e7a3a"/>
+<path d="M141,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#7a8a3a"/>
+<path d="M154,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#7a8a3a"/>
+<path d="M154,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#a8743f"/>
+<path d="M167,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#a8743f"/>
+<path d="M167,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#5e7a3a"/>
+<path d="M180,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#5e7a3a"/>
+<path d="M180,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#7a8a3a"/>
+<path d="M193,202 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#7a8a3a"/>
+<path d="M193,220 q-5,-1 -5,-7 q0,-5 4,-6 v-4 h2 v4 q4,1 4,6 q0,6 -5,7 z" fill="#a8743f"/>
+<ellipse cx="216" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<ellipse cx="230" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<ellipse cx="244" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<ellipse cx="258" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<ellipse cx="272" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<ellipse cx="286" cy="192" rx="6" ry="6" fill="#e3c46a"/>
+<rect x="222" y="206" width="22" height="24" rx="5" fill="#a8743f"/><path d="M222,213 h22 M222,223 h22"/>
+<rect x="256" y="210" width="40" height="20" fill="#8a5a33"/>
+</g>
+<rect x="184" y="160" width="14" height="20" fill="#3a2a20" stroke="#2e2418" stroke-width="1.5"/>
+<path class="s4-house-flame" d="M191,178 q-5,-6 0,-13 q5,7 0,13 z" fill="#e8873a"/>
+<path d="M160,180 V154 h5 v14 h14 v12" fill="#7a4a6a" stroke="#2e2418" stroke-width="1.5"/>
+<path d="M167.0,167.8 L158.4,167.8 L158.4,180.0" stroke="#4a3a2a" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M171.9,170.2 L170.7,155.6 Q165.8,153.1 162.1,155.6 L160.9,170.2 Z" fill="#3d3346" stroke="#2e2418" stroke-width="1.5"/><path d="M164.6,158.0 L157.2,164.1" stroke="#3d3346" stroke-width="2.6" stroke-linecap="round"/><circle cx="166.4" cy="148.8" r="4.4" fill="#f0d2b0" stroke="#2e2418" stroke-width="1.5"/><path d="M171.2,148.2 q-4.8,-6 -9.5,0" fill="#fffaf0" stroke="#2e2418" stroke-width="1.5"/>
+<rect x="238" y="114" width="54" height="16" fill="#b03a2e" stroke="#2e2418" stroke-width="1.5"/><rect x="284" y="102" width="9" height="28" fill="#6b4426" stroke="#2e2418" stroke-width="1.5"/>
+<rect x="240" y="108" width="14" height="7" rx="3" fill="#fffaf0" stroke="#2e2418" stroke-width="1.5"/>
+<rect x="210" y="114" width="16" height="16" fill="#6b4426" stroke="#2e2418" stroke-width="1.5"/><rect x="216" y="104" width="4" height="10" fill="#fffaf0" stroke="#2e2418" stroke-width="1.6"/>
+<path class="s4-house-flame" d="M218,103 q-3,-4 0,-8 q3,4 0,8 z" fill="#e8a33a"/>
+<rect x="191" y="56" width="18" height="24" fill="#a8603f" stroke="#2e2418" stroke-width="1.5"/><rect x="195" y="68" width="10" height="12" fill="#3a2a20"/>
+<rect x="191" y="38" width="18" height="15" fill="#f3ecd9" stroke="#2e2418" stroke-width="1.5"/><circle cx="200" cy="45.5" r="3" fill="#b03a2e"/>
+<rect x="122" y="72" width="40" height="8" fill="#d8cfb8" stroke="#2e2418" stroke-width="1.5"/>
+<path d="M168,70 h12 M170,70 v10 M178,70 v10" stroke="#6b4426" stroke-width="2.6"/>
+<path d="M234,66 h26 M237,66 v14 M257,66 v14" stroke="#6b4426" stroke-width="2.6"/><path d="M240,66 v-11 M236,59 h8" stroke="#2e2418" stroke-width="2"/><rect x="247" y="61" width="10" height="5" fill="#5e3b20"/>
+<g data-layer="supper"><path d="M134,166 h18 M137,166 v14 M149,166 v14" stroke="#6b4426" stroke-width="2.6"/><ellipse cx="141" cy="164" rx="6" ry="2" fill="#fffaf0" stroke="#2e2418" stroke-width="1.6"/><rect x="146" y="157" width="5" height="7" fill="#d8b36a" stroke="#2e2418" stroke-width="1.6"/><path d="M124.0,167.8 L132.6,167.8 L132.6,180.0" stroke="#4a3a2a" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M119.1,170.2 L120.3,155.6 Q125.2,153.1 128.9,155.6 L130.1,170.2 Z" fill="#b03a2e" stroke="#2e2418" stroke-width="1.5"/><path d="M126.4,158.0 L133.8,164.1" stroke="#b03a2e" stroke-width="2.6" stroke-linecap="round"/><circle cx="124.6" cy="148.8" r="4.4" fill="#f0d2b0" stroke="#2e2418" stroke-width="1.5"/></g>
+<g data-layer="nun"><path d="M214.7,80.0 L222.0,53.1 L229.3,80.0 Z" fill="#7d7a86" stroke="#2e2418" stroke-width="1.5"/><path d="M223.2,59.2 L229.3,69.0" stroke="#7d7a86" stroke-width="2.6" stroke-linecap="round"/><circle cx="222.0" cy="49.4" r="4.4" fill="#f0d2b0" stroke="#2e2418" stroke-width="1.5"/><path d="M217.6,48.8 q4.4,-6 8.8,0" fill="#fffaf0" stroke="#2e2418" stroke-width="1.5"/></g>
+<g data-layer="labels"><text class="s4-house-lab" x="88" y="206" text-anchor="end">Italian</text><text class="s4-house-lab" x="88" y="224" text-anchor="end">shop</text><path class="s4-house-lead" d="M88,214 L112,208"/><text class="s4-house-lab" x="88" y="160" text-anchor="end">Widow</text><path class="s4-house-lead" d="M88,156 L156,162"/><text class="s4-house-lab" x="312" y="98">His room</text><path class="s4-house-lead" d="M318,102 L276,112"/><text class="s4-house-lab" x="88" y="62" text-anchor="end">Attic</text><path class="s4-house-lead" d="M88,58 L128,70"/></g>
+<g data-layer="rent"><text class="s4-house-money" x="312" y="126">3s 6d/wk</text></g>
+<g data-layer="cut"><text class="s4-house-money" x="312" y="126" style="fill:#8a7a6a">3s 6d/wk</text><path d="M310,120 h86" stroke="#b03a2e" stroke-width="2.4"/><text class="s4-house-money" x="312" y="148" style="fill:#b03a2e">1s 6d/wk</text></g>
+</svg>

@@ -1,0 +1,45 @@
+<!-- later: sleep -->
+<!-- src: Franklin p22: he follows the crowd into "the great meeting-house of the Quakers near the market", sits, hears nothing said, and falls asleep until the meeting breaks up. Quaker worship was (and in many meetings still is) silent waiting: anyone may speak if moved, otherwise nobody does. Traditional meeting houses were plain, with raised "facing benches" for elders and ministers looking toward rows of benches (Wikipedia, "Friends meeting house"). The room is generic, not a plan of the 1696 Great Meeting House. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" class="s1-meeting-svg" role="img" aria-label="A plain Quaker meeting room: people sit in silence on benches, elders on a raised bench face them; young Franklin falls asleep">
+<style>
+.s1-meeting-svg .s1-meeting-ink{stroke:#2a2118;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.s1-meeting-svg .s1-meeting-z{font-family:Georgia,serif;font-weight:bold;font-style:italic;fill:#2a2118;stroke:#fffaf0;stroke-width:3.5px;paint-order:stroke}
+@media (prefers-reduced-motion: no-preference){
+.s1-meeting-svg .s1-meeting-zz{animation:s1-meeting-zz 3s ease-out infinite}
+.s1-meeting-svg .s1-meeting-z2{animation-delay:-1s}
+.s1-meeting-svg .s1-meeting-z3{animation-delay:-2s}
+.s1-meeting-svg .s1-meeting-mote{animation:s1-meeting-mote 6s ease-in-out infinite alternate}
+@keyframes s1-meeting-zz{0%{transform:translate(0,8px);opacity:0}20%{opacity:1}100%{transform:translate(14px,-22px);opacity:0}}
+@keyframes s1-meeting-mote{from{opacity:.35}to{opacity:.6}}
+}
+</style>
+<rect width="400" height="240" fill="#e9e2d0"/>
+<path d="M0,0 H400 V16 H0 Z" fill="#cfc5ad"/><path d="M0,16 H400" stroke="#2a2118" stroke-width="1.6"/>
+<rect y="214" width="400" height="26" fill="#a98459"/>
+<path d="M0,214 H400" stroke="#2a2118" stroke-width="1.8"/>
+<path d="M0,226 H400 M0,234 H400" stroke="#8c6a45" stroke-width="1.5"/>
+<path d="M0,196 H400" stroke="#c9bea4" stroke-width="10"/>
+<g class="s1-meeting-ink" stroke-width="1.6"><rect x="176" y="34" width="44" height="86" fill="#f8f4e6"/><path d="M191,34 V120 M205,34 V120 M176,63 H220 M176,92 H220" fill="none" stroke-width="1.5"/></g>
+<path class="s1-meeting-mote" d="M176,34 L220,34 L170,214 L116,214 Z" fill="#fff8de" opacity=".45"/>
+<g class="s1-meeting-ink" stroke-width="1.6"><rect x="290" y="34" width="44" height="86" fill="#f8f4e6"/><path d="M305,34 V120 M319,34 V120 M290,63 H334 M290,92 H334" fill="none" stroke-width="1.5"/></g>
+<path class="s1-meeting-mote" d="M290,34 L334,34 L284,214 L230,214 Z" fill="#fff8de" opacity=".45"/>
+<path class="s1-meeting-ink" fill="#9a7449" d="M0,190 H118 V214 H0 Z"/>
+<path d="M0,197 H118 M0,205 H118" stroke="#7d5b36" stroke-width="1.5"/>
+<path class="s1-meeting-ink" fill="none" stroke-width="2.4" d="M120,160 V190 M108,160 H132"/>
+<g transform="translate(0,-24)"><g class="s1-meeting-ink" fill="#8a6440"><rect x="4" y="180" width="106" height="5"/><rect x="7" y="185" width="4" height="29"/><rect x="103" y="185" width="4" height="29"/><rect x="6" y="146" width="4" height="34"/></g></g>
+<g transform="translate(0,-24)"><g class="s1-meeting-ink"><path fill="#3d3a33" d="M22,173 L43,174 L45,214 L39,214 L38,181 L22,181 Z"/><path fill="#4f4c45" d="M16,182 Q14,159 20,149 L31,150 Q34,168 32,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M26,154 Q28,170 38,172"/><path fill="none" stroke-width="2.6" stroke="#4f4c45" d="M26,154 Q28,170 38,172"/><circle cx="27" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#3b3a36" d="M15,135 h24 v3 h-24 Z M20,135.5 q7,-9 14,0 Z"/></g></g>
+<g transform="translate(0,-24)"><g class="s1-meeting-ink"><path fill="#3d3a33" d="M54,173 L75,174 L77,214 L71,214 L70,181 L54,181 Z"/><path fill="#5d5a50" d="M48,182 Q46,159 52,149 L63,150 Q66,168 64,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M58,154 Q60,170 70,172"/><path fill="none" stroke-width="2.6" stroke="#5d5a50" d="M58,154 Q60,170 70,172"/><circle cx="59" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#4a4740" d="M47,135 h24 v3 h-24 Z M52,135.5 q7,-9 14,0 Z"/></g></g>
+<g transform="translate(0,-24)"><g class="s1-meeting-ink"><path fill="#3d3a33" d="M86,173 L107,174 L109,214 L103,214 L102,181 L86,181 Z"/><path fill="#6b6656" d="M80,182 Q78,159 84,149 L95,150 Q98,168 96,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M90,154 Q92,170 102,172"/><path fill="none" stroke-width="2.6" stroke="#6b6656" d="M90,154 Q92,170 102,172"/><circle cx="91" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#d8d2c2" d="M82,147 Q81,130 98,133 L100,139 Q91,137 88,148 Z"/></g></g>
+<g class="s1-meeting-ink" fill="#8a6440"><rect x="148" y="180" width="62" height="5"/><rect x="151" y="185" width="4" height="29"/><rect x="203" y="185" width="4" height="29"/><rect x="206" y="146" width="4" height="34"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M172,173 L151,174 L149,214 L155,214 L156,181 L172,181 Z"/><path fill="#5a5a52" d="M178,182 Q180,159 174,149 L163,150 Q160,168 162,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M168,154 Q166,170 156,172"/><path fill="none" stroke-width="2.6" stroke="#5a5a52" d="M168,154 Q166,170 156,172"/><circle cx="167" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#3b3a36" d="M155,135 h24 v3 h-24 Z M160,135.5 q7,-9 14,0 Z"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M196,173 L175,174 L173,214 L179,214 L180,181 L196,181 Z"/><path fill="#6e5f4c" d="M202,182 Q204,159 198,149 L187,150 Q184,168 186,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M192,154 Q190,170 180,172"/><path fill="none" stroke-width="2.6" stroke="#6e5f4c" d="M192,154 Q190,170 180,172"/><circle cx="191" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#d8d2c2" d="M200,147 Q201,130 184,133 L182,139 Q191,137 194,148 Z"/></g>
+<g class="s1-meeting-ink" fill="#8a6440"><rect x="222" y="180" width="62" height="5"/><rect x="225" y="185" width="4" height="29"/><rect x="277" y="185" width="4" height="29"/><rect x="280" y="146" width="4" height="34"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M246,173 L225,174 L223,214 L229,214 L230,181 L246,181 Z"/><path fill="#4d5a4c" d="M252,182 Q254,159 248,149 L237,150 Q234,168 236,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M242,154 Q240,170 230,172"/><path fill="none" stroke-width="2.6" stroke="#4d5a4c" d="M242,154 Q240,170 230,172"/><circle cx="241" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#d8d2c2" d="M250,147 Q251,130 234,133 L232,139 Q241,137 244,148 Z"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M270,173 L249,174 L247,214 L253,214 L254,181 L270,181 Z"/><path fill="#56524a" d="M276,182 Q278,159 272,149 L261,150 Q258,168 260,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M266,154 Q264,170 254,172"/><path fill="none" stroke-width="2.6" stroke="#56524a" d="M266,154 Q264,170 254,172"/><circle cx="265" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#3b3a36" d="M253,135 h24 v3 h-24 Z M258,135.5 q7,-9 14,0 Z"/></g>
+<g class="s1-meeting-ink" fill="#8a6440"><rect x="296" y="180" width="62" height="5"/><rect x="299" y="185" width="4" height="29"/><rect x="351" y="185" width="4" height="29"/><rect x="354" y="146" width="4" height="34"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M320,173 L299,174 L297,214 L303,214 L304,181 L320,181 Z"/><path fill="#605848" d="M326,182 Q328,159 322,149 L311,150 Q308,168 310,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M316,154 Q314,170 304,172"/><path fill="none" stroke-width="2.6" stroke="#605848" d="M316,154 Q314,170 304,172"/><circle cx="315" cy="141" r="6.8" fill="#f0d0aa"/><path fill="#3b3a36" d="M303,135 h24 v3 h-24 Z M308,135.5 q7,-9 14,0 Z"/></g>
+<g class="s1-meeting-ink"><path fill="#3d3a33" d="M348,173 L327,174 L325,214 L331,214 L332,181 L348,181 Z"/><path fill="#7b5a3a" d="M354,182 Q356,159 350,149 L339,150 Q336,168 338,182 Z"/><path fill="none" stroke-width="5" stroke="#2a2118" d="M344,154 Q342,170 332,172"/><path fill="none" stroke-width="2.6" stroke="#7b5a3a" d="M344,154 Q342,170 332,172"/></g>
+<g class="s1-meeting-ink" fill="#efe9da" stroke-width="1.5"><path d="M349,176 q-4,-8 3,-10 q6,3 2,10 Z"/><path d="M352,170 q3,-9 9,-5 q0,6 -6,8 Z"/></g>
+<g data-layer="awake"><circle cx="343" cy="141" r="6.8" fill="#f0d0aa" class="s1-meeting-ink"/><path d="M350,141 Q345,131 337,136 Q343,135 350,141 Z" fill="#4a3220" class="s1-meeting-ink" stroke-width="1.5"/><circle cx="339" cy="140" r="1.3" fill="#2a2118"/></g>
+<g data-layer="sleep"><circle cx="337" cy="148" r="6.8" fill="#f0d0aa" class="s1-meeting-ink"/><path d="M343,147 Q341,137 331,142 Q337,141 343,147 Z" fill="#4a3220" class="s1-meeting-ink" stroke-width="1.5"/><path d="M332,148 q2,1.5 4,0" stroke="#2a2118" stroke-width="1.5" fill="none"/><g class="s1-meeting-zz"><text class="s1-meeting-z" x="350" y="128" font-size="18">z</text></g><g class="s1-meeting-zz s1-meeting-z2"><text class="s1-meeting-z" x="360" y="112" font-size="22">z</text></g><g class="s1-meeting-zz s1-meeting-z3"><text class="s1-meeting-z" x="370" y="92" font-size="26">Z</text></g></g>
+</svg>

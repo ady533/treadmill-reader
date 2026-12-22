@@ -1,0 +1,67 @@
+<!-- later: lords labels mactable murderer macdoor ghost -->
+<!-- src: Macbeth III.4. "You know your own degrees; sit down" (lords seat themselves by rank); "Our hostess keeps her state" (Lady Macbeth stays on her chair of state); "Both sides are even: here I'll sit i' the midst"; First Murderer at the door; Banquo's ghost "sits in Macbeth's place", vanishes, re-enters, vanishes again. The hall is drawn generic, seen from above; numbers of lords are not in the text. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" class="a3-banquet-svg" role="img" aria-label="A banquet hall seen from above: lords seated on both sides of a long table, Lady Macbeth on a throne, an empty seat in the middle, a door on the right">
+<style>
+.a3-banquet-svg .a3-banquet-ink{stroke:#2a2118;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.a3-banquet-svg .a3-banquet-lab{font-family:Georgia,serif;font-size:18px;fill:#2a2118;stroke:#fffaf0;stroke-width:3.5px;paint-order:stroke}
+.a3-banquet-svg .a3-banquet-lead{stroke:#2a2118;stroke-width:1.5;fill:none}
+@media (prefers-reduced-motion: no-preference){
+.a3-banquet-svg .a3-banquet-flame{animation:a3-banquet-flick .7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+.a3-banquet-svg .a3-banquet-glow{animation:a3-banquet-pulse 2.4s ease-in-out infinite alternate}
+.a3-banquet-svg .a3-banquet-shake{animation:a3-banquet-jit .35s linear infinite alternate}
+@keyframes a3-banquet-flick{from{transform:scale(1,1)}to{transform:scale(.8,1.2)}}
+@keyframes a3-banquet-pulse{from{opacity:.5}to{opacity:1}}
+@keyframes a3-banquet-jit{from{transform:translate(-1px,0)}to{transform:translate(1px,0)}}
+}
+</style>
+<rect width="400" height="240" fill="#d8cdb3"/>
+<path d="M0,40 H400 M0,80 H400 M0,120 H400 M0,160 H400 M0,200 H400 M40,0 V240 M100,0 V240 M160,0 V240 M220,0 V240 M280,0 V240 M340,0 V240" stroke="#c4b799" stroke-width="1.5"/>
+<rect width="400" height="12" fill="#5b4a3a"/><rect y="228" width="400" height="12" fill="#5b4a3a"/>
+<rect width="8" height="240" fill="#5b4a3a"/>
+<rect x="390" width="10" height="240" fill="#5b4a3a"/>
+<rect x="390" y="98" width="10" height="44" fill="#d8cdb3"/>
+<path class="a3-banquet-ink" d="M390,98 L372,86" stroke-width="4" stroke="#7a5432"/>
+<g><circle cx="90" cy="14" r="5" fill="#7a5432" class="a3-banquet-ink"/><path class="a3-banquet-flame" d="M86,16 Q90,2 94,16 Z" fill="#f2a33a"/></g>
+<g><circle cx="320" cy="14" r="5" fill="#7a5432" class="a3-banquet-ink"/><path class="a3-banquet-flame" d="M316,16 Q320,2 324,16 Z" fill="#f2a33a"/></g>
+<rect x="14" y="78" width="52" height="84" fill="#b99c6c" class="a3-banquet-ink"/>
+<rect x="24" y="98" width="30" height="44" rx="4" fill="#8a2f2a" class="a3-banquet-ink"/>
+<path d="M24,98 h30 v10 h-30 Z" fill="#6e221e"/>
+<g class="a3-banquet-ink"><ellipse cx="42" cy="120" rx="8" ry="13" fill="#a8322c"/><circle cx="43" cy="120" r="6.5" fill="#6b3a22"/><circle cx="43" cy="120" r="6.5" fill="none" stroke="#e0b030" stroke-width="2.5"/></g>
+<rect x="96" y="98" width="236" height="44" rx="3" fill="#a7794c" class="a3-banquet-ink"/>
+<path d="M96,113 H332 M96,127 H332" stroke="#8f6439" stroke-width="1.5"/>
+<g fill="#e8e2d2" stroke="#2a2118" stroke-width="1.5"><circle cx="122" cy="106" r="4.5"/><circle cx="166" cy="106" r="4.5"/><circle cx="212" cy="106" r="4.5"/><circle cx="258" cy="106" r="4.5"/><circle cx="304" cy="106" r="4.5"/><circle cx="134" cy="134" r="4.5"/><circle cx="184" cy="134" r="4.5"/><circle cx="242" cy="134" r="4.5"/><circle cx="292" cy="134" r="4.5"/></g>
+<g fill="#d9a92e" stroke="#2a2118" stroke-width="1.5"><circle cx="144" cy="118" r="3"/><circle cx="234" cy="120" r="3"/><circle cx="284" cy="118" r="3"/><circle cx="194" cy="122" r="3"/></g>
+<rect x="203" y="74" width="18" height="18" rx="2" fill="#8a6440" class="a3-banquet-ink"/>
+<g data-layer="lords">
+<g class="a3-banquet-ink"><ellipse cx="122" cy="84" rx="13" ry="8" fill="#6b4f3a"/><circle cx="122" cy="83" r="6.5" fill="#4a3220"/></g>
+<g class="a3-banquet-ink"><ellipse cx="166" cy="84" rx="13" ry="8" fill="#4f5f4a"/><circle cx="166" cy="83" r="6.5" fill="#8a6a40"/></g>
+<g class="a3-banquet-ink"><ellipse cx="258" cy="84" rx="13" ry="8" fill="#5a4f6b"/><circle cx="258" cy="83" r="6.5" fill="#3a2a1a"/></g>
+<g class="a3-banquet-ink"><ellipse cx="304" cy="84" rx="13" ry="8" fill="#7a5a3a"/><circle cx="304" cy="83" r="6.5" fill="#bcb6a8"/></g>
+<g class="a3-banquet-ink"><ellipse cx="134" cy="156" rx="13" ry="8" fill="#4d5a66"/><circle cx="134" cy="157" r="6.5" fill="#5a3a22"/></g>
+<g class="a3-banquet-ink"><ellipse cx="184" cy="156" rx="13" ry="8" fill="#6a4a4a"/><circle cx="184" cy="157" r="6.5" fill="#2e2418"/></g>
+<g class="a3-banquet-ink"><ellipse cx="242" cy="156" rx="13" ry="8" fill="#5f6b4a"/><circle cx="242" cy="157" r="6.5" fill="#9a7a4a"/></g>
+<g class="a3-banquet-ink"><ellipse cx="292" cy="156" rx="13" ry="8" fill="#4a4a5f"/><circle cx="292" cy="157" r="6.5" fill="#4a3220"/></g>
+</g>
+<g data-layer="ghost">
+<circle class="a3-banquet-glow" cx="212" cy="83" r="24" fill="#bfe3f2" fill-opacity=".8"/>
+<g><ellipse cx="212" cy="84" rx="16" ry="10" fill="#f4fbff" stroke="#3f7590" stroke-width="2"/><circle cx="212" cy="82" r="8" fill="#ffffff" stroke="#3f7590" stroke-width="2"/><path d="M206,77 l3,9 M212,75 l0,10 M218,77 l-3,9" stroke="#b3170f" stroke-width="2.6"/></g>
+</g>
+<g data-layer="mactable">
+<g class="a3-banquet-ink"><ellipse cx="212" cy="50" rx="14" ry="9" fill="#3a2f5a"/><circle cx="212" cy="49" r="7" fill="#3a2a1a"/><circle cx="212" cy="49" r="7" fill="none" stroke="#e0b030" stroke-width="2.5"/></g>
+</g>
+<g data-layer="ghost"><g class="a3-banquet-shake"><path d="M190,42 l-10,-6 M189,52 h-12 M234,42 l10,-6 M235,52 h12" class="a3-banquet-lead" style="stroke-width:2.5"/></g></g>
+<g data-layer="macdoor">
+<g class="a3-banquet-ink"><ellipse cx="356" cy="120" rx="9" ry="14" fill="#3a2f5a"/><circle cx="357" cy="120" r="7" fill="#3a2a1a"/><circle cx="357" cy="120" r="7" fill="none" stroke="#e0b030" stroke-width="2.5"/></g>
+</g>
+<g data-layer="murderer">
+<g class="a3-banquet-ink"><ellipse cx="384" cy="120" rx="9" ry="14" fill="#2b2b2b"/><circle cx="383" cy="120" r="6.5" fill="#1d1a16"/></g>
+<path d="M377,114 q4,5 1,12" stroke="#d0261d" stroke-width="4.5" fill="none"/>
+</g>
+<g data-layer="labels">
+<text class="a3-banquet-lab" x="14" y="66">throne</text>
+<text class="a3-banquet-lab" x="236" y="34">his seat</text>
+<path class="a3-banquet-lead" d="M240,38 L222,74"/>
+<text class="a3-banquet-lab" x="338" y="196" text-anchor="middle">door</text>
+<path class="a3-banquet-lead" d="M352,180 L386,144"/>
+</g>
+</svg>

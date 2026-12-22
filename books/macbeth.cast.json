@@ -1,0 +1,367 @@
+{
+ "groups": [
+  {
+   "id": "main",
+   "title": "The main characters"
+  },
+  {
+   "id": "witches",
+   "title": "The witches and what they conjure"
+  },
+  {
+   "id": "kin",
+   "title": "Their families"
+  },
+  {
+   "id": "nobles",
+   "title": "Scottish and English lords"
+  },
+  {
+   "id": "others",
+   "title": "Everyone else"
+  }
+ ],
+ "characters": [
+  {
+   "id": "macbeth",
+   "group": "main",
+   "names": [
+    "Macbeth"
+   ],
+   "color": "#b3261e",
+   "symbol": "&#8224;",
+   "about": "Scottish general, then king. Husband of Lady Macbeth. Duncan's cousin and subject, whom he murders. Banquo's comrade, whom he has killed. Hunted by Macduff and Malcolm."
+  },
+  {
+   "id": "lady-macbeth",
+   "group": "main",
+   "names": [
+    "Lady Macbeth"
+   ],
+   "color": "#ad1457",
+   "symbol": "&#9830;",
+   "about": "Macbeth's wife. Urges him to murder King Duncan, then is broken by guilt: she sleepwalks, and dies offstage."
+  },
+  {
+   "id": "duncan",
+   "group": "main",
+   "names": [
+    "Duncan"
+   ],
+   "color": "#9a6b00",
+   "symbol": "&#9824;",
+   "about": "King of Scotland, Macbeth's cousin and king. Father of Malcolm and Donalbain. Murdered while a guest in Macbeth's castle."
+  },
+  {
+   "id": "banquo",
+   "group": "main",
+   "names": [
+    "Banquo"
+   ],
+   "color": "#2e7d32",
+   "symbol": "&#9827;",
+   "about": "Macbeth's friend and fellow general; Fleance's father. The witches tell him his descendants will be kings. Macbeth has him murdered, and his ghost haunts the feast.",
+   "aliases": [
+    "Ghost of Banquo",
+    "Banquo\u2019s Ghost",
+    "Ghost"
+   ]
+  },
+  {
+   "id": "macduff",
+   "group": "main",
+   "names": [
+    "Macduff"
+   ],
+   "color": "#00695c",
+   "symbol": "&#9632;",
+   "about": "Thane of Fife and Macbeth's chief enemy. Husband of Lady Macduff and father of the son Macbeth has killed. Joins Malcolm in England and kills Macbeth."
+  },
+  {
+   "id": "malcolm",
+   "group": "main",
+   "names": [
+    "Malcolm"
+   ],
+   "color": "#1565c0",
+   "symbol": "&#9650;",
+   "about": "Duncan's son and named heir. Flees to England after his father's murder, returns with Siward and Macduff to overthrow Macbeth, and is crowned king at the end."
+  },
+  {
+   "id": "witches",
+   "group": "witches",
+   "names": [
+    "First Witch",
+    "Second Witch",
+    "Third Witch"
+   ],
+   "aliases": [
+    "Witches",
+    "Three Witches",
+    "Witch"
+   ],
+   "color": "#6a1b9a",
+   "symbol": "&#920;",
+   "about": "One of the three Weird Sisters. They meet Macbeth and Banquo on the heath, hail Macbeth as future king and promise Banquo's heirs the crown, and later show Macbeth the apparitions.",
+   "title": "The Three Witches"
+  },
+  {
+   "id": "hecate",
+   "group": "witches",
+   "names": [
+    "Hecate"
+   ],
+   "color": "#4527a0",
+   "symbol": "&#937;",
+   "about": "Goddess of witchcraft. Scolds the three witches for meddling with Macbeth without her, then plots to lull him into false confidence."
+  },
+  {
+   "id": "apparitions",
+   "group": "witches",
+   "names": [
+    "First Apparition",
+    "Second Apparition",
+    "Third Apparition"
+   ],
+   "aliases": [
+    "Apparitions",
+    "Apparition"
+   ],
+   "color": "#7b1fa2",
+   "symbol": "&#9674;",
+   "about": "Conjured by the witches to answer Macbeth: an armed head, a bloody child and a crowned child holding a tree. Each is a prophecy that lets him feel safe.",
+   "title": "The Apparitions"
+  },
+  {
+   "id": "fleance",
+   "group": "kin",
+   "names": [
+    "Fleance"
+   ],
+   "color": "#33691e",
+   "symbol": "&#9827;",
+   "about": "Banquo's son. Escapes the murderers who kill his father; the witches' prophecy makes him the ancestor of kings."
+  },
+  {
+   "id": "donalbain",
+   "group": "kin",
+   "names": [
+    "Donalbain"
+   ],
+   "color": "#0277bd",
+   "symbol": "&#9650;",
+   "about": "Duncan's other son and Malcolm's brother. Flees to Ireland after the murder."
+  },
+  {
+   "id": "lady-macduff",
+   "group": "kin",
+   "names": [
+    "Lady Macduff"
+   ],
+   "color": "#00796b",
+   "symbol": "&#9632;",
+   "about": "Macduff's wife. Left behind when he flees to England; murdered with her children on Macbeth's orders."
+  },
+  {
+   "id": "son",
+   "group": "kin",
+   "names": [
+    "Son"
+   ],
+   "aliases": [
+    "Boy"
+   ],
+   "color": "#00838f",
+   "symbol": "&#9632;",
+   "about": "Macduff and Lady Macduff's young son. Killed by the murderers Macbeth sends."
+  },
+  {
+   "id": "young-siward",
+   "group": "kin",
+   "names": [
+    "Young Siward"
+   ],
+   "color": "#3949ab",
+   "symbol": "&#966;",
+   "about": "Siward's son, a young soldier in the English army. Killed in single combat by Macbeth."
+  },
+  {
+   "id": "ross",
+   "group": "nobles",
+   "names": [
+    "Ross"
+   ],
+   "color": "#455a64",
+   "symbol": "&#9658;",
+   "about": "Scottish nobleman who carries news: Macbeth's new title, the Macduff family's murder. Ends up on Malcolm's side."
+  },
+  {
+   "id": "lennox",
+   "group": "nobles",
+   "names": [
+    "Lennox"
+   ],
+   "color": "#5d4037",
+   "symbol": "&#9668;",
+   "about": "Scottish nobleman at Macbeth's court who comes to suspect him; sides with Macduff and Malcolm."
+  },
+  {
+   "id": "angus",
+   "group": "nobles",
+   "names": [
+    "Angus"
+   ],
+   "color": "#37474f",
+   "symbol": "&#9679;",
+   "about": "Scottish nobleman. Helps announce Macbeth's new title as Thane of Cawdor; later joins the rebellion led by Malcolm."
+  },
+  {
+   "id": "menteith",
+   "group": "nobles",
+   "names": [
+    "Menteith"
+   ],
+   "color": "#37474f",
+   "symbol": "&#9679;",
+   "about": "Scottish nobleman who joins Malcolm and Macduff's rebellion against Macbeth."
+  },
+  {
+   "id": "caithness",
+   "group": "nobles",
+   "names": [
+    "Caithness"
+   ],
+   "color": "#37474f",
+   "symbol": "&#9679;",
+   "about": "Scottish nobleman who joins Malcolm and Macduff's rebellion against Macbeth."
+  },
+  {
+   "id": "siward",
+   "group": "nobles",
+   "names": [
+    "Siward"
+   ],
+   "color": "#283593",
+   "symbol": "&#934;",
+   "about": "Earl of Northumberland and English general. Leads the English army that backs Malcolm against Macbeth. Father of Young Siward."
+  },
+  {
+   "id": "seyton",
+   "group": "others",
+   "names": [
+    "Seyton"
+   ],
+   "color": "#4e342e",
+   "symbol": "&#9642;",
+   "about": "Officer attending Macbeth in his last days; brings him word of Lady Macbeth's death."
+  },
+  {
+   "id": "porter",
+   "group": "others",
+   "names": [
+    "Porter"
+   ],
+   "color": "#bf360c",
+   "symbol": "&#9786;",
+   "about": "Drunken gatekeeper of Macbeth's castle. Grumbles at the knocking the morning after Duncan's murder and lets in Macduff and Lennox."
+  },
+  {
+   "id": "doctor",
+   "group": "others",
+   "names": [
+    "Doctor"
+   ],
+   "color": "#37474f",
+   "symbol": "&#8225;",
+   "about": "In Act 4, the English doctor who tells Malcolm and Macduff of King Edward's healing touch. In Act 5, the Scottish doctor who watches Lady Macbeth sleepwalk.",
+   "aliases": [
+    "Doctor of Physic"
+   ]
+  },
+  {
+   "id": "gentlewoman",
+   "group": "others",
+   "names": [
+    "Gentlewoman"
+   ],
+   "color": "#c2185b",
+   "symbol": "&#9829;",
+   "about": "Lady Macbeth's attendant, who calls the doctor to watch her mistress sleepwalk.",
+   "aliases": [
+    "Waiting-Gentlewoman"
+   ]
+  },
+  {
+   "id": "old-man",
+   "group": "others",
+   "names": [
+    "Old Man"
+   ],
+   "color": "#6d4c41",
+   "symbol": "&#9834;",
+   "about": "Aged Scot who talks with Ross of the unnatural omens after Duncan's murder."
+  },
+  {
+   "id": "sergeant",
+   "group": "others",
+   "names": [
+    "Sergeant"
+   ],
+   "color": "#37474f",
+   "symbol": "&#167;",
+   "about": "Wounded soldier who reports Macbeth's bravery in battle to King Duncan."
+  },
+  {
+   "id": "messenger",
+   "group": "others",
+   "names": [
+    "Messenger"
+   ],
+   "aliases": [
+    "Messengers"
+   ],
+   "color": "#37474f",
+   "symbol": "&#182;",
+   "about": "Brings news at three turning points: the king's coming (to Lady Macbeth), a warning (to Lady Macduff), and Birnam Wood moving (to Macbeth)."
+  },
+  {
+   "id": "murderers",
+   "group": "others",
+   "names": [
+    "First Murderer",
+    "Second Murderer",
+    "Third Murderer",
+    "Both Murderers"
+   ],
+   "aliases": [
+    "Murderers",
+    "Murderer"
+   ],
+   "color": "#212121",
+   "symbol": "&#9660;",
+   "about": "Hired killers. Macbeth sends them to murder Banquo and Fleance; later they attack Macduff's family.",
+   "title": "The Murderers"
+  },
+  {
+   "id": "crowd",
+   "group": "others",
+   "names": [
+    "All",
+    "Lords",
+    "Lord",
+    "Servant",
+    "Attendant",
+    "Soldiers"
+   ],
+   "aliases": [
+    "Attendants",
+    "Soldier",
+    "A Soldier"
+   ],
+   "color": "#616161",
+   "symbol": "&#9675;",
+   "about": "Unnamed lords, servants and soldiers of Macbeth's Scotland, or the whole company speaking together.",
+   "title": "Lords, servants and soldiers"
+  }
+ ]
+}

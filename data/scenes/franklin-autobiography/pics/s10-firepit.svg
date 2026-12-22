@@ -1,0 +1,158 @@
+<!-- later: coals people -->
+<!-- src: Franklin, Autobiography p111: holes about 3 ft across and somewhat deeper, charcoal cut from burnt logs, small fires at the bottom, men lying all round with legs hanging in the holes to keep their feet warm; no light, flame, sparks or smoke. Figures 1.7 m for scale; poses are a guess from the text. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="Georgia, serif">
+<style>.s10-firepit-lab{font-size:18px;fill:#2a2118;paint-order:stroke;stroke:#f4ecd8;stroke-width:4px;stroke-linejoin:round}.s10-firepit-lead{stroke:#2a2118;stroke-width:1.5;fill:none}@media (prefers-reduced-motion: no-preference){.s10-firepit-glow{animation:s10-firepit-gl 1.3s ease-in-out infinite alternate}@keyframes s10-firepit-gl{from{opacity:.55}to{opacity:1}}.s10-firepit-heat{animation:s10-firepit-ht 2.2s ease-in-out infinite}@keyframes s10-firepit-ht{0%{opacity:0;transform:translateY(4px)}50%{opacity:.6}100%{opacity:0;transform:translateY(-10px)}}}</style>
+<rect width="400" height="240" fill="#e7e4da"/>
+<path d="M0 104 Q60 96 120 108 T240 112 T400 100 V150 H0 z" fill="#c9c6b3"/>
+<path d="M0 128 Q80 118 170 126 T400 122 V150 H0 z" fill="#b7b49c"/>
+<path d="M0 136 Q70 132 140 138" stroke="#93a9b5" stroke-width="3" fill="none"/>
+<g><rect x="52" y="121" width="30" height="9" fill="#8d6a44" stroke="#4a3524" stroke-width="1.5"/><path d="M52 121 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2 l1.5 -2 l1.5 2" fill="none" stroke="#4a3524" stroke-width="1.5"/></g>
+<text class="s10-firepit-lab" x="34" y="112">our fort</text>
+<path d="M262 150 v-44 M262 125 l-9 -10 M262 117 l8 -12 M262 110 l-6 -7" stroke="#6b5a48" stroke-width="2" fill="none"/>
+<path d="M300 150 v-30 M300 133 l-9 -10 M300 127 l8 -12 M300 123 l-6 -7" stroke="#6b5a48" stroke-width="2" fill="none"/>
+<path d="M386 150 v-40 M386 128 l-9 -10 M386 120 l8 -12 M386 114 l-6 -7" stroke="#6b5a48" stroke-width="2" fill="none"/>
+<path d="M14 150 v-36 M14 130 l-9 -10 M14 123 l8 -12 M14 117 l-6 -7" stroke="#6b5a48" stroke-width="2" fill="none"/>
+<rect y="150" width="400" height="90" fill="#8b6c4a"/>
+<circle cx="370" cy="194" r="1.3" fill="#6e5236"/>
+<circle cx="235" cy="171" r="1.3" fill="#6e5236"/>
+<circle cx="252" cy="221" r="0.9" fill="#6e5236"/>
+<circle cx="121" cy="163" r="1.6" fill="#6e5236"/>
+<circle cx="277" cy="159" r="1.8" fill="#6e5236"/>
+<circle cx="386" cy="210" r="1.4" fill="#6e5236"/>
+<circle cx="63" cy="157" r="1.3" fill="#6e5236"/>
+<circle cx="24" cy="172" r="1.0" fill="#6e5236"/>
+<circle cx="12" cy="194" r="1.2" fill="#6e5236"/>
+<circle cx="337" cy="199" r="1.4" fill="#6e5236"/>
+<circle cx="399" cy="238" r="1.6" fill="#6e5236"/>
+<circle cx="283" cy="182" r="1.0" fill="#6e5236"/>
+<circle cx="116" cy="162" r="1.6" fill="#6e5236"/>
+<circle cx="160" cy="225" r="1.2" fill="#6e5236"/>
+<circle cx="383" cy="225" r="0.8" fill="#6e5236"/>
+<circle cx="84" cy="231" r="1.3" fill="#6e5236"/>
+<circle cx="392" cy="189" r="0.9" fill="#6e5236"/>
+<circle cx="252" cy="220" r="1.1" fill="#6e5236"/>
+<circle cx="35" cy="183" r="1.8" fill="#6e5236"/>
+<circle cx="303" cy="166" r="1.0" fill="#6e5236"/>
+<circle cx="40" cy="161" r="1.6" fill="#6e5236"/>
+<circle cx="71" cy="202" r="1.2" fill="#6e5236"/>
+<circle cx="76" cy="216" r="0.9" fill="#6e5236"/>
+<circle cx="257" cy="166" r="1.2" fill="#6e5236"/>
+<circle cx="85" cy="178" r="1.8" fill="#6e5236"/>
+<circle cx="321" cy="181" r="1.7" fill="#6e5236"/>
+<circle cx="84" cy="188" r="1.7" fill="#6e5236"/>
+<circle cx="257" cy="164" r="1.8" fill="#6e5236"/>
+<circle cx="85" cy="177" r="1.6" fill="#6e5236"/>
+<circle cx="132" cy="180" r="0.9" fill="#6e5236"/>
+<circle cx="36" cy="204" r="1.0" fill="#6e5236"/>
+<circle cx="241" cy="186" r="1.3" fill="#6e5236"/>
+<circle cx="384" cy="196" r="1.4" fill="#6e5236"/>
+<circle cx="347" cy="171" r="1.0" fill="#6e5236"/>
+<circle cx="363" cy="223" r="1.0" fill="#6e5236"/>
+<circle cx="76" cy="217" r="1.7" fill="#6e5236"/>
+<circle cx="79" cy="234" r="1.7" fill="#6e5236"/>
+<circle cx="241" cy="191" r="0.9" fill="#6e5236"/>
+<circle cx="15" cy="235" r="1.0" fill="#6e5236"/>
+<circle cx="282" cy="177" r="1.6" fill="#6e5236"/>
+<circle cx="239" cy="180" r="1.0" fill="#6e5236"/>
+<circle cx="288" cy="162" r="1.0" fill="#6e5236"/>
+<circle cx="224" cy="226" r="1.4" fill="#6e5236"/>
+<circle cx="112" cy="231" r="1.0" fill="#6e5236"/>
+<circle cx="7" cy="178" r="1.2" fill="#6e5236"/>
+<circle cx="24" cy="170" r="1.2" fill="#6e5236"/>
+<circle cx="145" cy="229" r="1.8" fill="#6e5236"/>
+<circle cx="263" cy="213" r="1.4" fill="#6e5236"/>
+<circle cx="56" cy="159" r="0.8" fill="#6e5236"/>
+<circle cx="364" cy="213" r="1.8" fill="#6e5236"/>
+<circle cx="9" cy="208" r="1.3" fill="#6e5236"/>
+<circle cx="292" cy="182" r="1.8" fill="#6e5236"/>
+<circle cx="30" cy="201" r="1.5" fill="#6e5236"/>
+<circle cx="360" cy="216" r="1.5" fill="#6e5236"/>
+<circle cx="317" cy="231" r="1.2" fill="#6e5236"/>
+<circle cx="274" cy="230" r="1.7" fill="#6e5236"/>
+<circle cx="167" cy="221" r="1.7" fill="#6e5236"/>
+<circle cx="153" cy="204" r="1.4" fill="#6e5236"/>
+<circle cx="32" cy="208" r="1.8" fill="#6e5236"/>
+<circle cx="352" cy="216" r="1.2" fill="#6e5236"/>
+<circle cx="294" cy="204" r="1.2" fill="#6e5236"/>
+<circle cx="335" cy="163" r="1.6" fill="#6e5236"/>
+<circle cx="12" cy="205" r="1.3" fill="#6e5236"/>
+<circle cx="92" cy="213" r="1.3" fill="#6e5236"/>
+<circle cx="246" cy="231" r="1.1" fill="#6e5236"/>
+<path d="M0 150 H176 M224 150 H400" stroke="#4a3524" stroke-width="2"/>
+<path d="M4 150 l-2 -6 M6 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M13 150 l-2 -6 M15 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M22 150 l-2 -6 M24 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M31 150 l-2 -6 M33 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M40 150 l-2 -6 M42 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M49 150 l-2 -6 M51 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M58 150 l-2 -6 M60 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M67 150 l-2 -6 M69 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M76 150 l-2 -6 M78 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M85 150 l-2 -6 M87 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M94 150 l-2 -6 M96 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M103 150 l-2 -6 M105 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M112 150 l-2 -6 M114 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M121 150 l-2 -6 M123 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M130 150 l-2 -6 M132 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M139 150 l-2 -6 M141 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M148 150 l-2 -6 M150 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M157 150 l-2 -6 M159 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M166 150 l-2 -6 M168 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M229 150 l-2 -6 M231 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M238 150 l-2 -6 M240 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M247 150 l-2 -6 M249 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M256 150 l-2 -6 M258 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M265 150 l-2 -6 M267 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M274 150 l-2 -6 M276 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M283 150 l-2 -6 M285 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M292 150 l-2 -6 M294 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M301 150 l-2 -6 M303 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M310 150 l-2 -6 M312 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M319 150 l-2 -6 M321 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M328 150 l-2 -6 M330 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M337 150 l-2 -6 M339 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M346 150 l-2 -6 M348 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M355 150 l-2 -6 M357 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M364 150 l-2 -6 M366 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M373 150 l-2 -6 M375 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M382 150 l-2 -6 M384 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M391 150 l-2 -6 M393 150 l2 -7" stroke="#9c8c5c" stroke-width="1.5"/>
+<path d="M0 149 h60 q8 -3 16 0 h40 M240 149 h50 q10 -3 20 0 h90" stroke="#fbfbf7" stroke-width="3" fill="none"/>
+<path d="M176 150 L179 203 Q200 213 221 203 L224 150 z" fill="#2e2117"/>
+<g data-layer="coals">
+<ellipse class="s10-firepit-glow" cx="200" cy="204" rx="20" ry="9" fill="#e8742a" opacity=".5"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.0s" cx="185.3" cy="203.8" r="2.9" fill="#c0392b"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.1s" cx="200.6" cy="206.5" r="2.5" fill="#f0a030"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.3s" cx="199.9" cy="203.4" r="2.6" fill="#f0a030"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.4s" cx="191.0" cy="204.6" r="3.1" fill="#c0392b"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.6s" cx="211.4" cy="204.3" r="2.8" fill="#f0a030"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.8s" cx="191.3" cy="202.8" r="2.5" fill="#c0392b"/>
+<circle class="s10-firepit-glow" style="animation-delay:0.9s" cx="206.3" cy="207.7" r="2.4" fill="#c0392b"/>
+<circle class="s10-firepit-glow" style="animation-delay:1.1s" cx="188.4" cy="204.8" r="3.3" fill="#f0a030"/>
+<circle class="s10-firepit-glow" style="animation-delay:1.2s" cx="196.5" cy="205.1" r="2.9" fill="#e06020"/>
+<path class="s10-firepit-heat" d="M194 195 q4 -6 0 -12 q-4 -6 0 -12 M207 193 q4 -6 0 -12" stroke="#f5c27a" stroke-width="1.8" fill="none"/>
+<text class="s10-firepit-lab" x="260" y="221">charcoal fire</text><path class="s10-firepit-lead" d="M258 215 L216 204"/>
+</g>
+<path d="M176 128 H224 M176 124 v8 M224 124 v8" stroke="#2a2118" stroke-width="1.8"/>
+<text class="s10-firepit-lab" x="200" y="120" text-anchor="middle">3 ft (1 m)</text>
+<g data-layer="people">
+<g><path d="M180 184 L178 152" stroke="#c49a66" stroke-width="6" stroke-linecap="round"/><path d="M176 147 L154 146" stroke="#c49a66" stroke-width="7" stroke-linecap="round"/><path d="M154 144 L112 144" stroke="#8c3b2a" stroke-width="13" stroke-linecap="round"/><circle cx="104" cy="143" r="6" fill="#7a5638" stroke="#3a2c20"/><path d="M101 138 l-6 -2" stroke="#3a2c20" stroke-width="3" stroke-linecap="round"/><ellipse cx="181" cy="187" rx="5" ry="3" fill="#e0c79a" stroke="#2a1d12"/></g>
+<g><path d="M220 184 L222 152" stroke="#c49a66" stroke-width="6" stroke-linecap="round"/><path d="M224 147 L246 146" stroke="#c49a66" stroke-width="7" stroke-linecap="round"/><path d="M246 144 L288 144" stroke="#3f5a6b" stroke-width="13" stroke-linecap="round"/><circle cx="296" cy="143" r="6" fill="#7a5638" stroke="#3a2c20"/><path d="M299 138 l6 -2" stroke="#3a2c20" stroke-width="3" stroke-linecap="round"/><ellipse cx="219" cy="187" rx="5" ry="3" fill="#e0c79a" stroke="#2a1d12"/></g>
+<text class="s10-firepit-lab" x="4" y="233">feet over the coals</text><path class="s10-firepit-lead" d="M120 225 L180 188"/>
+<g transform="translate(330 44)"><circle r="40" fill="#f7f4ea" stroke="#8a7a5c" stroke-width="1.5"/>
+<circle r="9" fill="#3a2a1c"/><circle r="4" fill="#e8742a"/>
+<path d="M12.4 3.8 L28.7 8.9" stroke="#8c3b2a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="32.5" cy="10.0" r="3.6" fill="#7a5638"/>
+<path d="M2.9 12.7 L6.7 29.3" stroke="#3f5a6b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="7.5" cy="33.2" r="3.6" fill="#7a5638"/>
+<path d="M-9.5 8.8 L-22.0 20.4" stroke="#6b6b3a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="-24.9" cy="23.1" r="3.6" fill="#7a5638"/>
+<path d="M-12.4 -3.8 L-28.7 -8.9" stroke="#8c3b2a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="-32.5" cy="-10.0" r="3.6" fill="#7a5638"/>
+<path d="M-2.9 -12.7 L-6.7 -29.3" stroke="#3f5a6b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="-7.5" cy="-33.2" r="3.6" fill="#7a5638"/>
+<path d="M9.5 -8.8 L22.0 -20.4" stroke="#6b6b3a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="24.9" cy="-23.1" r="3.6" fill="#7a5638"/>
+</g><text class="s10-firepit-lab" x="330" y="106" text-anchor="middle">from above</text>
+</g>
+</svg>

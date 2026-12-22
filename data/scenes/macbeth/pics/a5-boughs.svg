@@ -1,0 +1,85 @@
+<!-- later: labels dropped -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Soldiers marching toward Dunsinane Hill, each holding a cut leafy branch in front of him, so that from far off the army looks like a moving wood; later the branches lie on the ground and the soldiers with spears are seen">
+<!-- src: Macbeth V.4 'Let every soldier hew him down a bough / And bear't before him'; V.6 'your leavy screens throw down'. Clothes, helmets and spears are generic 11th-century style, not from a source. Dunsinane Hill: 310 m with a hill fort on top (Canmore 30660). People about 1.7 m tall. -->
+<defs>
+ <g id="a5-boughs-man">
+  <path d="M-6 160 L-11 190 M6 160 L11 190" stroke="#2b1d12" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M-13 120 H13 L17 164 H-17 Z" fill="#7d5b48" stroke="#2b1d12" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M12 128 L22 142" stroke="#2b1d12" stroke-width="6" stroke-linecap="round"/>
+  <path d="M12 128 L22 142" stroke="#7d5b48" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 60 L20 190" stroke="#4a3220" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 50 L20 64 L28 64 Z" fill="#9aa0a6" stroke="#2b1d12" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="0" cy="108" r="10" fill="#e2c3a0" stroke="#2b1d12" stroke-width="2"/>
+  <path d="M-11 107 Q0 88 11 107 Z" fill="#9aa0a6" stroke="#2b1d12" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M3 106 V115" stroke="#2b1d12" stroke-width="2"/>
+ </g>
+ <g id="a5-boughs-bough">
+  <path d="M6 186 Q4 168 0 150" stroke="#5b3a22" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g stroke="#1f3a1a" stroke-width="2">
+   <ellipse cx="-14" cy="132" rx="18" ry="14" fill="#3f7a34"/>
+   <ellipse cx="15" cy="128" rx="18" ry="15" fill="#4d8c3c"/>
+   <ellipse cx="2" cy="116" rx="17" ry="13" fill="#5b9a45"/>
+   <ellipse cx="-14" cy="156" rx="16" ry="13" fill="#4d8c3c"/>
+   <ellipse cx="15" cy="154" rx="16" ry="14" fill="#3f7a34"/>
+   <ellipse cx="2" cy="170" rx="14" ry="11" fill="#5b9a45"/>
+   <ellipse cx="0" cy="142" rx="13" ry="12" fill="#6aa94f"/>
+  </g>
+ </g>
+ <g id="a5-boughs-flat">
+  <path d="M-34 0 H30" stroke="#5b3a22" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#1f3a1a" stroke-width="2">
+   <ellipse cx="-20" cy="-6" rx="14" ry="8" fill="#4d8c3c"/>
+   <ellipse cx="0" cy="-8" rx="15" ry="9" fill="#5b9a45"/>
+   <ellipse cx="18" cy="-5" rx="13" ry="8" fill="#3f7a34"/>
+  </g>
+ </g>
+</defs>
+<style>
+.a5-boughs-lab{font-family:Georgia,serif;font-size:19px;fill:#2b1d12;paint-order:stroke;stroke:#fffaf0;stroke-width:4px;stroke-linejoin:round}
+.a5-boughs-lead{fill:none;stroke:#2b1d12;stroke-width:1.8}
+@media (prefers-reduced-motion: no-preference){
+ .a5-boughs-walk{animation:a5-boughs-step 0.9s ease-in-out infinite alternate}
+ .a5-boughs-walk2{animation:a5-boughs-step 0.9s ease-in-out infinite alternate-reverse}
+ .a5-boughs-leaf{transform-box:fill-box;transform-origin:50% 100%;animation:a5-boughs-sway 2.2s ease-in-out infinite alternate}
+ .a5-boughs-flag{transform-box:fill-box;transform-origin:0% 50%;animation:a5-boughs-wave 1.4s ease-in-out infinite alternate}
+}
+@keyframes a5-boughs-step{from{transform:translate(0,0)}to{transform:translate(2px,-3px)}}
+@keyframes a5-boughs-sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes a5-boughs-wave{from{transform:scaleX(1)}to{transform:scaleX(.8)}}
+</style>
+<rect width="400" height="240" fill="#e3e6d6"/>
+<!-- Dunsinane Hill with its fort, far off -->
+<path d="M240 192 Q300 120 340 112 Q372 108 400 130 V192 Z" fill="#a9b48a" stroke="#2b1d12" stroke-width="2" stroke-linejoin="round"/>
+<path d="M318 118 Q340 104 366 114" fill="none" stroke="#6b5a3a" stroke-width="3"/>
+<path d="M340 110 V92" stroke="#2b1d12" stroke-width="2"/>
+<path class="a5-boughs-flag" d="M340 92 L356 96 L340 101 Z" fill="#a3303a" stroke="#2b1d12" stroke-width="1.5" stroke-linejoin="round"/>
+<rect y="190" width="400" height="50" fill="#c8b994"/>
+<line x1="0" y1="190" x2="400" y2="190" stroke="#2b1d12" stroke-width="2"/>
+<!-- the soldiers, walking right -->
+<g class="a5-boughs-walk"><use href="#a5-boughs-man" x="48" y="0"/></g>
+<g class="a5-boughs-walk2"><use href="#a5-boughs-man" x="122" y="2"/></g>
+<g class="a5-boughs-walk"><use href="#a5-boughs-man" x="196" y="0"/></g>
+<g class="a5-boughs-walk2"><use href="#a5-boughs-man" x="268" y="4"/></g>
+<!-- the branches, held in front -->
+<g data-layer="boughs">
+ <g class="a5-boughs-walk"><g class="a5-boughs-leaf"><use href="#a5-boughs-bough" x="64" y="0"/></g></g>
+ <g class="a5-boughs-walk2"><g class="a5-boughs-leaf"><use href="#a5-boughs-bough" x="138" y="2"/></g></g>
+ <g class="a5-boughs-walk"><g class="a5-boughs-leaf"><use href="#a5-boughs-bough" x="212" y="0"/></g></g>
+ <g class="a5-boughs-walk2"><g class="a5-boughs-leaf"><use href="#a5-boughs-bough" x="284" y="4"/></g></g>
+</g>
+<!-- branches thrown down -->
+<g data-layer="dropped">
+ <use href="#a5-boughs-flat" x="70" y="214"/>
+ <use href="#a5-boughs-flat" x="150" y="222"/>
+ <use href="#a5-boughs-flat" x="232" y="212"/>
+ <use href="#a5-boughs-flat" x="312" y="224"/>
+ <text x="200" y="30" class="a5-boughs-lab" text-anchor="middle">branches down: an army</text>
+</g>
+<g data-layer="labels">
+ <text x="12" y="30" class="a5-boughs-lab">one branch per man</text>
+ <path d="M44 36 L54 104" class="a5-boughs-lead"/>
+ <text x="394" y="64" class="a5-boughs-lab" text-anchor="end">Dunsinane</text>
+ <path d="M356 70 L346 88" class="a5-boughs-lead"/>
+ <text x="200" y="232" class="a5-boughs-lab" text-anchor="middle">from afar: a moving wood</text>
+</g>
+</svg>

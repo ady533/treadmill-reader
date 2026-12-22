@@ -1,0 +1,81 @@
+<!-- later: banquo mac-hall dagger lab-king grooms snore lab-bell bellring owl lady mac-up blood mac-stair lab-stair second lab-second lady-up knock lab-gate dawn porter visitors macduff-up killed sons -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Macbeth's castle cut open at night: the king's room with Duncan and two grooms, the second room, the stair down to the hall, the bell, and the south gate">
+<!-- src: Macbeth II.1-II.3. The text names: the king's chamber with two drugged grooms (II.2), "the second chamber" where Donalbain lies, "two lodged together" (II.2), Macbeth "descended" (a stair), the bell Lady Macbeth strikes (II.1), the owl (II.2), knocking "at the south entry" (II.2), the alarum bell (II.3). The layout is a guess: the play gives no plan of the castle. Not to scale. -->
+<style>.a2-castle-lab{font-family:Georgia,serif;font-size:18px;fill:#22180e;paint-order:stroke;stroke:#fff6e0;stroke-width:4px;stroke-linejoin:round}.a2-castle-z{font-family:Georgia,serif;font-size:18px;font-style:italic;fill:#3a3a6a}.a2-castle-st{stroke:#15151d;stroke-width:1.6}@media (prefers-reduced-motion: no-preference){.a2-castle-flame{animation:a2-castle-flick 1s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}.a2-castle-ring{animation:a2-castle-pulse .7s ease-in-out infinite}.a2-castle-zz{animation:a2-castle-float 2.4s ease-in-out infinite}.a2-castle-glow{animation:a2-castle-pulse 1.6s ease-in-out infinite}.a2-castle-bang{animation:a2-castle-pulse .5s steps(2) infinite}}@keyframes a2-castle-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(.8,1.25)}}@keyframes a2-castle-pulse{0%,100%{opacity:1}50%{opacity:.25}}@keyframes a2-castle-float{0%{transform:translate(0,3px);opacity:0}40%{opacity:1}100%{transform:translate(4px,-8px);opacity:0}}</style>
+<rect width="400" height="240" fill="#151b33"/>
+<g data-layer="dawn"><rect width="400" height="222" fill="#6d7894" opacity=".55"/></g>
+<rect y="222" width="400" height="18" fill="#2b3226"/>
+<!-- keep -->
+<g fill="#6c6873" class="a2-castle-st">
+<rect x="36" y="78" width="254" height="144"/>
+<rect x="36" y="68" width="12" height="11"/><rect x="58" y="68" width="12" height="11"/><rect x="80" y="68" width="12" height="11"/><rect x="102" y="68" width="12" height="11"/><rect x="124" y="68" width="12" height="11"/><rect x="146" y="68" width="12" height="11"/><rect x="212" y="68" width="12" height="11"/><rect x="234" y="68" width="12" height="11"/><rect x="256" y="68" width="12" height="11"/><rect x="278" y="68" width="12" height="11"/>
+<rect x="290" y="120" width="98" height="102"/>
+<rect x="290" y="110" width="11" height="11"/><rect x="309" y="110" width="11" height="11"/><rect x="328" y="110" width="11" height="11"/><rect x="347" y="110" width="11" height="11"/><rect x="366" y="110" width="11" height="11"/><rect x="377" y="110" width="11" height="11"/>
+<rect x="170" y="46" width="32" height="33"/>
+</g>
+<path d="M164,47 L186,24 L208,47 Z" fill="#4b3a33" class="a2-castle-st"/>
+<path d="M178,79 V60 a8,8 0 0 1 16,0 V79 Z" fill="#15151d"/>
+<path d="M180,72 Q180,61 186,60 Q192,61 192,72 Z" fill="#c9a040" stroke="#15151d" stroke-width="1.2"/><circle cx="186" cy="74" r="2" fill="#c9a040"/>
+<!-- gate -->
+<path d="M322,222 V186 A18,18 0 0 1 358,186 V222 Z" fill="#5a3a22" class="a2-castle-st"/>
+<path d="M334,222 V170 M346,222 V170" stroke="#3a2414" stroke-width="1.6"/>
+<!-- interior cutaway -->
+<rect x="46" y="88" width="234" height="124" fill="#e4cd98"/>
+<rect x="126" y="88" width="6" height="52" fill="#6c6873"/>
+<rect x="232" y="88" width="6" height="20" fill="#6c6873"/>
+<rect x="46" y="140" width="204" height="8" fill="#4a3a2c"/>
+<rect x="46" y="212" width="234" height="10" fill="#57535c"/>
+<!-- stair -->
+<path d="M190,212 V200 H202 V188 H214 V176 H226 V164 H238 V152 H250 V140 H280 V212 Z" fill="#9c7a52" class="a2-castle-st"/>
+<!-- candles -->
+<rect x="140" y="108" width="3" height="8" fill="#fff6e0"/><path class="a2-castle-flame" d="M141.5,107 q-3,-4 0,-8 q3,4 0,8 z" fill="#f0a23a"/>
+<rect x="60" y="174" width="3" height="10" fill="#fff6e0"/><path class="a2-castle-flame" d="M61.5,173 q-3,-4 0,-8 q3,4 0,8 z" fill="#f0a23a"/>
+<!-- duncan's bed -->
+<rect x="186" y="124" width="44" height="14" fill="#7a4a2a" class="a2-castle-st"/>
+<rect x="186" y="118" width="34" height="8" fill="#8a2433"/>
+<rect x="218" y="116" width="11" height="7" rx="2" fill="#fff6e0"/>
+<circle cx="223" cy="114" r="4.5" fill="#f0d2b0" class="a2-castle-st"/>
+<path d="M219,110 l1,-5 l2,3 l1,-4 l2,4 l2,-3 l1,5 z" fill="#e0b030" stroke="#15151d" stroke-width="1"/>
+<!-- second room bed -->
+<rect x="56" y="124" width="60" height="14" fill="#7a4a2a" class="a2-castle-st"/>
+<rect x="56" y="119" width="48" height="7" fill="#4f6a8a"/>
+<g data-layer="lab-king"><text class="a2-castle-lab" x="180" y="106" text-anchor="middle">Duncan</text></g>
+<g data-layer="lab-second"><text class="a2-castle-lab" x="86" y="106" text-anchor="middle">2nd room</text></g>
+<g data-layer="lab-bell"><text class="a2-castle-lab" x="212" y="40">Bell</text></g>
+<g data-layer="lab-stair"><text class="a2-castle-lab" x="234" y="204">Stair</text></g>
+<g data-layer="lab-gate"><text class="a2-castle-lab" x="339" y="152" text-anchor="middle">South gate</text></g>
+<g data-layer="second">
+<rect x="104" y="116" width="11" height="7" rx="2" fill="#fff6e0"/><circle cx="108" cy="116" r="4.5" fill="#f0d2b0" class="a2-castle-st"/><circle cx="99" cy="118" r="4.5" fill="#f0d2b0" class="a2-castle-st"/>
+</g>
+<g data-layer="grooms">
+<g transform="translate(150,131)"><rect x="-16" y="-4" width="28" height="8" rx="4" fill="#5b6b4a" class="a2-castle-st"/><circle cx="16" cy="-1" r="4.5" fill="#f0d2b0" class="a2-castle-st"/></g>
+<g transform="translate(164,138)"><rect x="-16" y="-4" width="28" height="8" rx="4" fill="#6b5a3a" class="a2-castle-st"/><circle cx="16" cy="-1" r="4.5" fill="#f0d2b0" class="a2-castle-st"/></g>
+</g>
+<g data-layer="snore"><text class="a2-castle-z a2-castle-zz" x="160" y="124">z</text><text class="a2-castle-z a2-castle-zz" x="172" y="118" style="animation-delay:1.2s">z</text></g>
+<g data-layer="blood"><path d="M196,121 q3,-3 6,0 q2,3 -2,4 q-5,0 -4,-4 z M206,122 q2,-2 4,0 q1,2 -2,2 z" fill="#c01818"/></g>
+<g data-layer="killed"><path d="M142,128 q3,-3 6,0 q1,3 -3,3 z M170,135 q3,-3 6,0 q1,3 -3,3 z M156,130 l4,3 M176,138 l4,3" fill="#c01818" stroke="#c01818" stroke-width="1.5"/></g>
+<g data-layer="owl"><ellipse cx="64" cy="59" rx="6" ry="8" fill="#8a6a42" class="a2-castle-st"/><circle cx="62" cy="56" r="1.8" fill="#f0d040"/><circle cx="66.5" cy="56" r="1.8" fill="#f0d040"/><path class="a2-castle-ring" d="M52,50 l-8,-5 M50,58 h-10 M52,66 l-8,5" stroke="#fff6e0" stroke-width="2" fill="none"/></g>
+<g data-layer="bellring"><path class="a2-castle-ring" d="M212,54 q6,8 0,16 M218,50 q9,12 0,24 M160,54 q-6,8 0,16 M154,50 q-9,12 0,24" stroke="#f0d060" stroke-width="2.4" fill="none"/></g>
+<g data-layer="knock"><path class="a2-castle-bang" d="M318,196 l-8,-4 M318,204 h-10 M318,212 l-8,4 M362,196 l8,-4 M362,204 h10 M362,212 l8,4" stroke="#f0d060" stroke-width="2.6" fill="none"/></g>
+<!-- people (feet at the given point) -->
+<g data-layer="banquo">
+<g transform="translate(74,212)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#34508a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g>
+<g transform="translate(96,212)"><path d="M-5,0 L-4,-16 Q0,-18 4,-16 L5,0 Z" fill="#5a78a8" class="a2-castle-st"/><circle cx="0" cy="-21" r="4.2" fill="#f0d2b0" class="a2-castle-st"/><path d="M6,-14 L9,-26" stroke="#5a3a22" stroke-width="2.4"/><path class="a2-castle-flame" d="M9.5,-26 q-4,-5 0,-10 q4,5 0,10 z" fill="#f0a23a"/></g>
+</g>
+<g data-layer="mac-hall"><g transform="translate(140,212)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#8e2a2a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g></g>
+<g data-layer="dagger"><g class="a2-castle-glow"><path d="M166,166 L168,186 L170,166 Z" fill="#dfe6ee" stroke="#15151d" stroke-width="1"/><path d="M162,166 h12" stroke="#5a3a22" stroke-width="2.4"/><path d="M168,166 v-7" stroke="#5a3a22" stroke-width="3"/></g></g>
+<g data-layer="lady"><g transform="translate(108,212)"><path d="M-9,0 L-4,-22 Q0,-25 4,-22 L9,0 Z" fill="#3f6a4a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g></g>
+<g data-layer="mac-up"><g transform="translate(262,140)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#8e2a2a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g></g>
+<g data-layer="mac-stair"><g transform="translate(208,188)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#8e2a2a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/><path d="M6,-14 l6,4 M8,-12 l2,-3" stroke="#c01818" stroke-width="2.4"/></g></g>
+<g data-layer="lady-up"><g transform="translate(266,140)"><path d="M-9,0 L-4,-22 Q0,-25 4,-22 L9,0 Z" fill="#3f6a4a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g></g>
+<g data-layer="macduff-up"><g transform="translate(258,140)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#3d4f6e" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g></g>
+<g data-layer="sons">
+<g transform="translate(74,212)"><path d="M-6,0 L-5,-21 Q0,-24 5,-21 L6,0 Z" fill="#4f6a8a" class="a2-castle-st"/><circle cx="0" cy="-27" r="5" fill="#f0d2b0" class="a2-castle-st"/></g>
+<g transform="translate(92,212)"><path d="M-6,0 L-5,-20 Q0,-23 5,-20 L6,0 Z" fill="#6a84a4" class="a2-castle-st"/><circle cx="0" cy="-26" r="5" fill="#f0d2b0" class="a2-castle-st"/></g>
+</g>
+<g data-layer="porter"><g transform="translate(306,222)"><path d="M-8,0 L-6,-21 Q0,-24 6,-21 L8,0 Z" fill="#7a5a32" class="a2-castle-st"/><circle cx="0" cy="-27" r="5" fill="#f0b8a0" class="a2-castle-st"/><path d="M7,-14 l7,-2" stroke="#c9a040" stroke-width="2.4"/></g></g>
+<g data-layer="visitors">
+<g transform="translate(372,222)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#3d4f6e" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g>
+<g transform="translate(390,222)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#6a5a7a" class="a2-castle-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-castle-st"/></g>
+</g>
+</svg>

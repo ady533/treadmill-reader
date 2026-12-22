@@ -1,0 +1,59 @@
+<!-- later: gate horses walkers murderers mile rain attack fleance -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Dusk in a park near the palace: Banquo and Fleance walk the last mile to the palace gate with a torch while three murderers wait by a tree">
+<!-- src: Macbeth III.3: "A park near the palace"; "The west yet glimmers with some streaks of day"; horses led round, and men usually walk "almost a mile" from here to the palace gate; Fleance carries a torch; "It will be rain to-night"; the light is struck out and Fleance escapes. The place itself is not real; drawn as a guess. Not to scale. -->
+<defs>
+<linearGradient id="a2-ambush-sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b3a5a"/><stop offset=".5" stop-color="#1e2442"/><stop offset="1" stop-color="#141a32"/></linearGradient>
+<radialGradient id="a2-ambush-glow" cx="0" cy="1" r="1"><stop offset="0" stop-color="#e8904a"/><stop offset=".35" stop-color="#a0505a" stop-opacity=".6"/><stop offset="1" stop-color="#1e2442" stop-opacity="0"/></radialGradient>
+<radialGradient id="a2-ambush-torch"><stop offset="0" stop-color="#ffd080" stop-opacity=".75"/><stop offset="1" stop-color="#ffd080" stop-opacity="0"/></radialGradient>
+</defs>
+<style>.a2-ambush-lab{font-family:Georgia,serif;font-size:18px;fill:#22180e;paint-order:stroke;stroke:#fff6e0;stroke-width:4px;stroke-linejoin:round}.a2-ambush-st{stroke:#0e0e14;stroke-width:1.6}@media (prefers-reduced-motion: no-preference){.a2-ambush-flame{animation:a2-ambush-flick 1s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}.a2-ambush-drops{animation:a2-ambush-fall .8s linear infinite}.a2-ambush-run{animation:a2-ambush-dash 1.4s ease-in-out infinite}}@keyframes a2-ambush-flick{0%,100%{transform:scale(1,1)}50%{transform:scale(.8,1.25)}}@keyframes a2-ambush-fall{0%{transform:translate(0,-12px)}100%{transform:translate(-4px,12px)}}@keyframes a2-ambush-dash{0%,100%{transform:translate(0,0)}50%{transform:translate(-6px,0)}}</style>
+<rect width="400" height="240" fill="url(#a2-ambush-sky)"/>
+<rect width="400" height="240" fill="url(#a2-ambush-glow)"/>
+<path d="M0,176 Q90,164 200,172 T400,168 V240 H0 Z" fill="#26301f"/>
+<path d="M0,206 Q160,198 330,188 L400,186 V196 Q200,210 0,220 Z" fill="#6b5e48"/>
+<!-- trees -->
+<g fill="#16221a" class="a2-ambush-st">
+<rect x="24" y="150" width="7" height="36"/><circle cx="28" cy="140" r="20"/>
+<rect x="196" y="140" width="10" height="56"/><circle cx="201" cy="126" r="28"/><circle cx="182" cy="140" r="16"/>
+<rect x="268" y="156" width="6" height="28"/><circle cx="271" cy="148" r="15"/>
+</g>
+<!-- palace -->
+<g data-layer="gate">
+<g fill="#4a4652" class="a2-ambush-st"><rect x="336" y="134" width="64" height="54"/><rect x="336" y="126" width="9" height="9"/><rect x="352" y="126" width="9" height="9"/><rect x="368" y="126" width="9" height="9"/><rect x="384" y="126" width="9" height="9"/></g>
+<path d="M356,188 V168 a8,8 0 0 1 16,0 V188 Z" fill="#e8b060"/>
+<rect x="382" y="146" width="6" height="9" fill="#e8b060"/>
+<text class="a2-ambush-lab" x="396" y="116" text-anchor="end">Palace gate</text>
+</g>
+<g data-layer="mile">
+<path d="M120,230 H350 M120,224 V236 M350,224 V236" stroke="#fff6e0" stroke-width="2" fill="none"/>
+<text class="a2-ambush-lab" x="235" y="224" text-anchor="middle">almost a mile</text>
+</g>
+<g data-layer="horses">
+<g transform="translate(66,206)">
+<path d="M-22,-14 q0,-9 12,-9 h16 l8,-10 l6,2 l-4,10 v8 q0,4 -6,4 h-26 q-6,0 -6,-5 z" fill="#5e4026" class="a2-ambush-st"/>
+<path d="M-18,-6 v6 M-12,-6 v6 M4,-6 v6 M10,-6 v6" stroke="#5e4026" stroke-width="3"/>
+</g>
+<g transform="translate(18,212)">
+<path d="M-7,0 L-5,-20 Q0,-23 5,-20 L7,0 Z" fill="#5a5a48" class="a2-ambush-st"/><circle cx="0" cy="-25" r="4.5" fill="#f0d2b0" class="a2-ambush-st"/><path d="M5,-14 L26,-26" stroke="#c8b890" stroke-width="1.5"/>
+</g>
+</g>
+<g data-layer="murderers">
+<g transform="translate(212,196)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#4a4a56" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/></g>
+<g transform="translate(226,197)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#3e3e48" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/></g>
+<g transform="translate(184,198)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#55505e" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/></g>
+</g>
+<g data-layer="walkers">
+<circle cx="138" cy="176" r="26" fill="url(#a2-ambush-torch)"/>
+<g transform="translate(118,208)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#34508a" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#f0d2b0" class="a2-ambush-st"/></g>
+<g transform="translate(136,207)"><path d="M-5,0 L-4,-16 Q0,-18 4,-16 L5,0 Z" fill="#5a78a8" class="a2-ambush-st"/><circle cx="0" cy="-21" r="4.2" fill="#f0d2b0" class="a2-ambush-st"/><path d="M5,-13 L8,-26" stroke="#5a3a22" stroke-width="2.4"/><path class="a2-ambush-flame" d="M8.5,-26 q-4,-5 0,-10 q4,5 0,10 z" fill="#f0a23a"/></g>
+</g>
+<g data-layer="attack">
+<g transform="translate(168,204)"><rect x="-18" y="-5" width="30" height="9" rx="4" fill="#34508a" class="a2-ambush-st"/><circle cx="16" cy="-1" r="5" fill="#f0d2b0" class="a2-ambush-st"/></g>
+<path d="M150,196 l-8,6" stroke="#5a3a22" stroke-width="2.4"/>
+<g transform="translate(150,202)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#4a4a56" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/><path d="M5,-16 l12,6" stroke="#dfe6ee" stroke-width="2.2"/></g>
+<g transform="translate(194,200)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#3e3e48" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/><path d="M-5,-16 l-12,6" stroke="#dfe6ee" stroke-width="2.2"/></g>
+<g transform="translate(210,199)"><path d="M-7,0 L-5,-22 Q0,-25 5,-22 L7,0 Z" fill="#55505e" class="a2-ambush-st"/><circle cx="0" cy="-28" r="5" fill="#c8a890" class="a2-ambush-st"/></g>
+</g>
+<g data-layer="fleance"><g transform="translate(70,212)"><g class="a2-ambush-run"><path d="M-5,0 L-4,-16 Q0,-18 4,-16 L5,0 Z" fill="#5a78a8" class="a2-ambush-st"/><circle cx="0" cy="-21" r="4.2" fill="#f0d2b0" class="a2-ambush-st"/><path d="M10,-16 h10 M10,-10 h14 M10,-4 h10" stroke="#fff6e0" stroke-width="2"/></g></g></g>
+<g data-layer="rain"><path class="a2-ambush-drops" d="M40,30 l-3,9 M90,60 l-3,9 M140,20 l-3,9 M190,70 l-3,9 M240,36 l-3,9 M290,64 l-3,9 M340,24 l-3,9 M380,80 l-3,9 M60,110 l-3,9 M120,96 l-3,9 M170,110 l-3,9 M230,100 l-3,9 M310,96 l-3,9 M20,80 l-3,9" stroke="#9fb0d0" stroke-width="1.6"/></g>
+</svg>

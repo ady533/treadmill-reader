@@ -1,0 +1,1001 @@
+#!/usr/bin/env python3
+"""treadmill on [hours] | local | off | status | link | add | substack | article | rebuild | chat | backfill | restart
+          | archive | ship | pull | remote | service
+
+Serve the book from THIS laptop through a public HTTPS tunnel (Cloudflare quick
+tunnel) and print short links that go straight to it. The book never touches
+GitHub. The tunnel address changes every run, so every `on` makes new short
+links (the usual shorteners - is.gd, v.gd, TinyURL, da.gd - blacklist
+trycloudflare.com; clck.ru and ulvis.net accepted it until 2026-11-24, spoo.me does now).
+
+  on [hours]   start server + tunnel + short links, auto-off after N hours
+               (default 3). Running it again just extends the timer.
+  local        serve on this laptop only (http://127.0.0.1:8777/), no tunnel,
+               no internet needed, no auto-off
+  off          stop everything (off tunnel: stop only the public tunnel, keep reading locally)
+  restart      restart the reader (the tunnel, if any, stays up) - after changing serve.py
+  status       what is running right now (status --json: the same as data)
+  link         show the short links for the tunnel that is running now (link --new: make new ones)
+  add BOOK.epub [--id ID] [--title T] [--author A] [--note TEXT] [--web]
+               add a book to the library (converted into site/ID/, listed in books/library.json);
+               a running server picks it up at once. Move it to the reading list from the
+               Bookshelf page. --web is for an article saved from the web (see fetch_substack.py):
+               it keeps the pictures and the http(s) links.
+  substack URL [--note TEXT]
+               save a free Substack post (text, pictures, links and all comments) as a book
+  article URL [--note TEXT]
+               save an article from any ordinary web page (text, pictures and links; no comments) as a book
+               (see fetch_article.py: only public addresses, and pages that show their text without scripts)
+  archive list [--json] | sort [--from FILE]
+               the ARCHIVE (books moved off the bookshelf into a deeper reserve, from the Bookshelf page):
+               `list` shows it; `sort` has Claude (the `claude` command) sort it into categories for the
+               "Sorted by Claude" view - only when you ask, never by itself. `sort --from FILE` takes the
+               categories as JSON from a file instead (see archive.py), e.g. from a Claude chat
+  rebuild [ID ...]
+               convert books in books/library.json again (all of them, or the named ones)
+  chat ID [--continue]
+               open Terminal in books/ID/ and start Claude Code there. That folder holds the book's text,
+               your notes and bookmarks, your reading record, and conversations/ for what you talked about
+  backfill [--force]
+               give every book without a reading record its starting point: pages up to its bookmark
+               count as read once (--force: do it again for every book)
+
+The control panel with all of this as buttons is at http://127.0.0.1:8777/admin (this laptop only).
+
+Moving to an always-on server (reached over Tailscale; the Cloudflare tunnel is only started when wanted):
+
+  ship [USER@]HOST [--dest DIR] [--dry-run] [--no-service]
+               copy the code, books and built site to HOST over ssh, set the reader up there as a service
+               that starts at boot and listens on the server's Tailscale address, and print where to open it.
+               The FIRST run also copies your bookmarks, notes and reading record; later runs never touch them
+               (the server owns them from then on). Run it again after every change here. `ship` alone
+               repeats the last one.
+  pull         copy the server's bookmarks, notes, reading record and Claude conversations back here (a backup)
+  remote CMD...  run a treadmill command on the server:  remote on 3 | remote link | remote off | remote status
+  service install|uninstall|start|stop|restart|status
+               (on the server itself) the systemd user service `ship` sets up. While it exists `off` only stops the
+               tunnel: the reader stays up. `service stop` stops it too.
+"""
+import importlib.util
+import json
+import os
+import re
+import shlex
+import shutil
+import signal
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+STATE = ROOT / ".treadmill"
+LAUNCHER = ROOT / "launcher"
+SITE = ROOT / "site"
+GH_USER = "ady533"
+REPO = "mill"
+NOREPLY = "65229304+ady533@users.noreply.github.com"
+PORT = 8777
+if os.environ.get("TREADMILL_PORT", "").isdigit() and 1024 <= int(os.environ["TREADMILL_PORT"]) <= 65535:
+    PORT = int(os.environ["TREADMILL_PORT"])      # for trying things out next to a running reader
+PAGES_URL = "https://%s.github.io/%s/" % (GH_USER, REPO)
+SHORT_URL = "%s.github.io/%s" % (GH_USER, REPO)
+TUNNEL_RE = re.compile(r"https://[a-z0-9-]+\.trycloudflare\.com")
+DEFAULT_HOURS = 3.0
+SERVE_CFG = STATE / "serve.json"        # {"tailnet": true, "admin_tailnet": true} - written by `service install` on a server
+SERVICE_MARK = STATE / "service"        # exists while systemd (the user manager) keeps the reader running
+UNIT = "treadmill"
+
+HEAD = """<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mill</title>
+<style type="text/css">
+body { font-family: Arial, Helvetica, sans-serif; font-size: 26px; line-height: 1.4; margin: 0; padding: 18px; background: #ffffff; color: #111111; }
+h1 { font-size: 34px; margin: 0 0 12px 0; }
+#st { margin: 10px 0 16px 0; }
+a.btn { display: block; margin: 14px 0; padding: 22px 4px; text-align: center; font-weight: bold; font-size: 28px; text-decoration: none; color: #111111; background: #e9e9e9; border: 2px solid #888888; }
+</style>
+</head>
+<body>
+<h1>Mill</h1>
+"""
+
+PAGE_ON = HEAD + """<div id="st">Checking the laptop...</div>
+<a class="btn" id="go" href="@@TARGET@@">Open the book</a>
+<a class="btn" href="#" onclick="window.location.href = '?r=' + new Date().getTime(); return false;">Reload</a>
+<!-- LAPTOP-ON -->
+<script type="text/javascript">
+var T = "@@TARGET@@";
+var st = document.getElementById("st");
+var gone = false;
+function say(m) { if (st) { st.innerHTML = m; } }
+function openIt() { if (!gone) { gone = true; say("Laptop is on. Opening..."); window.location.href = T; } }
+var img = new Image();
+img.onload = openIt;
+img.onerror = function () { say("Can't reach the laptop. It may be off or asleep, or this page is out of date. Tap Reload. If it keeps failing, tap Open the book to see the browser's error."); };
+window.setTimeout(function () { if (!gone) { say("No answer from the laptop yet. Tap Reload, or Open the book."); } }, 10000);
+img.src = T + "_probe.gif?" + new Date().getTime();
+</script>
+</body>
+</html>
+"""
+
+PAGE_OFF = HEAD + """<div id="st">The laptop is off right now.</div>
+<a class="btn" href="#" onclick="window.location.href = '?r=' + new Date().getTime(); return false;">Reload</a>
+<!-- LAPTOP-OFF -->
+</body>
+</html>
+"""
+
+
+# ----------------------------------------------------------------- helpers
+def die(msg):
+    print("error: " + msg, file=sys.stderr)
+    sys.exit(1)
+
+
+def pidfile(name):
+    return STATE / (name + ".pid")
+
+
+def cmdline(pid):
+    r = subprocess.run(["ps", "-p", str(pid), "-o", "command="], capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def alive(name, needle):
+    """pid of a process we started, only if it is still really that process."""
+    try:
+        pid = int(pidfile(name).read_text())
+    except (OSError, ValueError):
+        return None
+    c = cmdline(pid)
+    return pid if (c and needle in c) else None
+
+
+def spawn(name, argv, log, truncate=False):
+    f = open(STATE / log, "wb" if truncate else "ab")
+    p = subprocess.Popen(argv, stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT,
+                         start_new_session=True)
+    pidfile(name).write_text(str(p.pid))
+    return p.pid
+
+
+def stop(name, needle):
+    pid = alive(name, needle)
+    if pid:
+        try:
+            os.kill(pid, signal.SIGTERM)
+            for _ in range(50):
+                if not cmdline(pid):
+                    break
+                time.sleep(0.1)
+            else:
+                os.kill(pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+    try:
+        pidfile(name).unlink()
+    except OSError:
+        pass
+    return bool(pid)
+
+
+def curl_code(url, timeout=8):
+    r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "--max-time", str(timeout), url],
+                       capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+def curl_text(url, timeout=15):
+    r = subprocess.run(["curl", "-s", "--max-time", str(timeout), url], capture_output=True, text=True)
+    return r.stdout
+
+
+def git(*args, check=True):
+    return subprocess.run(["git", "-C", str(LAUNCHER), "-c", "user.name=" + GH_USER,
+                           "-c", "user.email=" + NOREPLY] + list(args),
+                          capture_output=True, text=True, check=check)
+
+
+def publish(html, marker, message, wait=True):
+    """Write the launcher page, push it, and (optionally) wait until GitHub Pages serves it."""
+    LAUNCHER.mkdir(exist_ok=True)
+    if not (LAUNCHER / ".git").exists():
+        die("launcher/ is not a git repo yet (set it up once, see README notes)")
+    (LAUNCHER / "index.html").write_text(html)
+    (LAUNCHER / ".nojekyll").write_text("")
+    git("add", "-A")
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        print("  launcher already up to date")
+        return True
+    git("commit", "-q", "-m", message)
+    r = subprocess.run(["git", "-C", str(LAUNCHER), "-c", "credential.helper=",
+                        "-c", "credential.helper=!gh auth git-credential", "push", "-q", "origin", "main"],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print("  push failed: " + r.stderr.strip())
+        return False
+    if not wait:
+        return True
+    print("  waiting for GitHub Pages to publish (usually 20-60s)...", flush=True)
+    deadline = time.time() + 180
+    while time.time() < deadline:
+        body = curl_text(PAGES_URL + "?_=%d" % int(time.time()))
+        if marker in body:
+            return True
+        time.sleep(4)
+    print("  warning: Pages did not show the new launcher within 3 minutes")
+    return False
+
+
+def serve_config():
+    try:
+        d = json.loads(SERVE_CFG.read_text())
+        return d if isinstance(d, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def server_argv(cfg=None):
+    """The reader's command line. On a server (see `service install`) it also listens on the Tailscale address."""
+    cfg = serve_config() if cfg is None else cfg
+    argv = [sys.executable, "-I", str(ROOT / "serve.py"), "--dir", str(SITE), "--state", str(STATE / "state.json"),
+            "--root", str(ROOT), "--bind", "127.0.0.1", "--port", str(PORT)]
+    if cfg.get("tailnet"):
+        argv += ["--bind", "tailscale"]
+        if cfg.get("admin_tailnet"):
+            argv.append("--admin-tailnet")
+    return argv
+
+
+def managed():
+    """True on a server where systemd keeps the reader running (then this CLI never stops or starts it itself)."""
+    return SERVICE_MARK.exists()
+
+
+def systemctl(*args):
+    env = dict(os.environ)
+    run = "/run/user/%d" % os.getuid()
+    if os.path.isdir(run):                       # a plain ssh command may not have these set
+        env.setdefault("XDG_RUNTIME_DIR", run)
+        env.setdefault("DBUS_SESSION_BUS_ADDRESS", "unix:path=" + run + "/bus")
+    try:
+        return subprocess.run(["systemctl", "--user"] + list(args), capture_output=True, text=True, env=env, timeout=60)
+    except (OSError, subprocess.SubprocessError) as e:
+        return subprocess.CompletedProcess(args, 1, "", str(e))
+
+
+def reader_pid():
+    """pid of the reader: the one systemd runs on a server, otherwise the one this CLI started."""
+    if managed():
+        try:
+            return int(systemctl("show", "-p", "MainPID", "--value", UNIT).stdout.strip()) or None
+        except ValueError:
+            return None
+    return alive("server", "serve.py")
+
+
+def keep_awake(pid):
+    """macOS: keep the laptop from sleeping while the reader runs (a server does not sleep)."""
+    if managed() or not shutil.which("caffeinate") or alive("awake", "caffeinate"):
+        return
+    spawn("awake", ["caffeinate", "-i", "-w", str(pid)], "awake.log", truncate=True)
+
+
+def start_server():
+    """Start the reader (serve.py) and wait until it answers; returns its pid. On a server that is the systemd service."""
+    if managed():
+        r = systemctl("start", UNIT)
+        if r.returncode:
+            raise RuntimeError("could not start the service: %s" % (r.stderr.strip() or r.stdout.strip()))
+        pid = reader_pid()
+    else:
+        pid = spawn("server", server_argv(), "server.log", truncate=True)
+    if not wait_http("http://127.0.0.1:%d/_probe.gif" % PORT, 10):
+        if not managed():
+            stop("server", "serve.py")
+        raise RuntimeError("the reader did not start (see %s)" % (
+            "journalctl --user -u " + UNIT if managed() else ".treadmill/server.log"))
+    return pid
+
+
+def tailscale_exe():
+    return next((c for c in (shutil.which("tailscale"), "/usr/bin/tailscale", "/usr/local/bin/tailscale",
+                             "/Applications/Tailscale.app/Contents/MacOS/Tailscale") if c and os.access(c, os.X_OK)), None)
+
+
+def tailnet_urls():
+    """Where the reader can be opened on the tailnet (name first, then address); [] when Tailscale is off or not used here."""
+    exe = tailscale_exe()
+    if not exe or not serve_config().get("tailnet"):
+        return []
+    try:
+        me = json.loads(subprocess.run([exe, "status", "--json"], capture_output=True, text=True,
+                                       timeout=8).stdout).get("Self") or {}
+    except (OSError, ValueError, subprocess.SubprocessError, AttributeError):
+        return []
+    dns = (me.get("DNSName") or "").rstrip(".").lower()
+    out = ["http://%s:%d/" % (dns.split(".")[0], PORT)] if re.fullmatch(r"[a-z0-9.-]+", dns) else []
+    return out + ["http://%s:%d/" % (a, PORT) for a in me.get("TailscaleIPs") or [] if re.fullmatch(r"[0-9.]+", a)]
+
+
+def load_module_here(name):
+    spec = importlib.util.spec_from_file_location(name, str(ROOT / (name + ".py")))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def load_companion():
+    return load_module_here("companion")
+
+
+def wait_http(url, seconds, want="200"):
+    deadline = time.time() + seconds
+    while time.time() < deadline:
+        if curl_code(url) == want:
+            return True
+        time.sleep(1.5)
+    return False
+
+
+def _try(args):
+    return subprocess.run(["curl", "-s", "--max-time", "20"] + args, capture_output=True, text=True).stdout.strip()
+
+
+def shorten(url):
+    """Short links for url from every shortener that accepts it, shortest first ('clck.ru/Ab12Cd', ...)."""
+    found = []
+    out = _try(["-G", "https://clck.ru/--", "--data-urlencode", "url=" + url])
+    if re.fullmatch(r"https://clck\.ru/[A-Za-z0-9]+", out):
+        found.append(out[len("https://"):])
+    out = _try(["-G", "https://ulvis.net/API/write/get", "--data-urlencode", "url=" + url])
+    try:
+        u = json.loads(out)["data"]["url"]
+        if re.fullmatch(r"https://ulvis\.net/[A-Za-z0-9]+", u):
+            found.append(u[len("https://"):])
+    except (ValueError, KeyError, TypeError):
+        pass
+    # spoo.me (clck.ru has blacklisted trycloudflare.com since 2026-11-24, ulvis.net sits behind a bot check)
+    out = _try(["-X", "POST", "https://spoo.me/", "-H", "Accept: application/json", "--data-urlencode", "url=" + url])
+    try:
+        u = json.loads(out)["short_url"]
+        if re.fullmatch(r"https?://spoo\.me/[A-Za-z0-9_-]+", u):
+            found.append("spoo.me/" + u.rsplit("/", 1)[1])
+    except (ValueError, KeyError, TypeError):
+        pass
+    return found
+
+
+def make_links():
+    f = STATE / "url.txt"
+    if not f.exists():
+        return []
+    links = shorten(f.read_text().strip() + "/")
+    if links:
+        (STATE / "short.txt").write_text("\n".join(links) + "\n")
+    return links
+
+
+def saved_links():
+    f = STATE / "short.txt"
+    return f.read_text().split() if f.exists() else []
+
+
+def cmd_link(fresh=False):
+    if not alive("tunnel", "cloudflared"):
+        die("not running - use: treadmill on")
+    if fresh:
+        try:
+            (STATE / "short.txt").unlink()
+        except OSError:
+            pass
+    links = saved_links() or make_links()
+    if not links:
+        die("every shortener refused the address; use the long one: %s/" % (STATE / "url.txt").read_text().strip())
+    for i, l in enumerate(links):
+        print("%s%s" % (l, "" if i else "   <- try this first"))
+
+
+# ---------------------------------------------------------------- commands
+def status_data():
+    """What is running, as data (for the control panel)."""
+    srv, tun = reader_pid(), alive("tunnel", "cloudflared")
+    url = (STATE / "url.txt").read_text().strip() if (STATE / "url.txt").exists() else None
+    left = None
+    if alive("timer", "treadmill") and (STATE / "until.txt").exists():
+        try:
+            left = max(0, int((float((STATE / "until.txt").read_text()) - time.time()) / 60))
+        except ValueError:
+            pass
+    return {"server": srv, "tunnel": tun, "url": url if tun else None, "left_min": left if tun else None,
+            "short": saved_links() if tun else [], "local": "http://127.0.0.1:%d/" % PORT,
+            "managed": managed(), "tailnet": tailnet_urls() if srv else []}
+
+
+def cmd_status(as_json=False):
+    if as_json:
+        print(json.dumps(status_data()))
+        return 0
+    srv = reader_pid()
+    tun = alive("tunnel", "cloudflared")
+    tmr = alive("timer", "treadmill")
+    url = (STATE / "url.txt").read_text().strip() if (STATE / "url.txt").exists() else None
+    print("server : %s" % ("running (pid %d%s)" % (srv, ", systemd service" if managed() else "") if srv else "stopped"))
+    if srv:
+        for u in tailnet_urls():
+            print("tailnet: " + u)
+    print("tunnel : %s" % ("running (pid %d)" % tun if tun else "stopped"))
+    if url and tun:
+        print("backend: %s  (probe via tunnel: %s)" % (url, curl_code(url + "/_probe.gif")))
+    if tmr and (STATE / "until.txt").exists():
+        left = float((STATE / "until.txt").read_text()) - time.time()
+        print("auto-off in %d min" % max(0, int(left / 60)))
+    if srv and tun:
+        links = saved_links()
+        print("open on the treadmill: %s" % (" or ".join(links) if links else (url or "?") + "/"))
+    return 0 if (srv and (tun or managed())) else 1
+
+
+def cmd_on(hours):
+    STATE.mkdir(exist_ok=True)
+    if not shutil.which("cloudflared"):
+        die("cloudflared not found (macOS: brew install cloudflared; Linux: https://pkg.cloudflare.com/ or "
+            "https://github.com/cloudflare/cloudflared/releases)")
+    if not any(SITE.glob("*/book.json")):
+        die("no books in site/ - add one with: ./treadmill add BOOK.epub")
+
+    srv, tun = reader_pid(), alive("tunnel", "cloudflared")
+    url_file = STATE / "url.txt"
+    if srv and tun and url_file.exists():
+        print("already on - extending the timer")
+        arm_timer(hours)
+        if not saved_links():
+            make_links()
+        cmd_status()
+        return
+
+    print("starting...")
+    try:
+        # a reader that is already answering stays as it is (the control panel is served by it and
+        # people may be reading); anything stale is cleared and started again
+        stop("tunnel", "cloudflared")
+        if srv and wait_http("http://127.0.0.1:%d/_probe.gif" % PORT, 3):
+            keep_awake(srv)
+        else:
+            stop("awake", "caffeinate")
+            if not managed():
+                stop("server", "serve.py")
+            keep_awake(start_server())
+        print("  server up on 127.0.0.1:%d" % PORT)
+
+        spawn("tunnel", [shutil.which("cloudflared"), "tunnel", "--no-autoupdate",
+                         "--url", "http://127.0.0.1:%d" % PORT], "tunnel.log", truncate=True)
+        url = None
+        for _ in range(60):
+            m = TUNNEL_RE.search((STATE / "tunnel.log").read_text(errors="replace"))
+            if m:
+                url = m.group(0)
+                break
+            time.sleep(1)
+        if not url:
+            raise RuntimeError("tunnel gave no URL (see .treadmill/tunnel.log)")
+        print("  tunnel: " + url)
+        print("  waiting for the tunnel to become reachable...", flush=True)
+        if not wait_http(url + "/_probe.gif", 90):
+            raise RuntimeError("tunnel URL not reachable from here after 90s")
+        url_file.write_text(url)
+
+        if not re.fullmatch(r"https://[a-z0-9-]+\.trycloudflare\.com", url):
+            raise RuntimeError("unexpected tunnel URL")
+    except Exception as e:  # leave nothing half-running and public
+        print("failed: %s" % e)
+        cmd_off(quiet=True, publish_off=False)
+        sys.exit(1)
+
+    arm_timer(hours)
+    links = make_links()
+    if links:
+        print("\nREADY. On the treadmill open:  %s   (backup: %s)" % (links[0], links[1] if len(links) > 1 else "-"))
+    else:
+        print("\nREADY (short links failed - use the long address):  %s/" % url)
+    cmd_status()
+
+
+def cmd_local():
+    """Serve on this laptop only (127.0.0.1): no tunnel, no short links, no internet needed."""
+    STATE.mkdir(exist_ok=True)
+    if not any(SITE.glob("*/book.json")):
+        die("no books in site/ - add one with: ./treadmill add BOOK.epub")
+    if not reader_pid():
+        try:
+            keep_awake(start_server())
+        except RuntimeError as e:
+            die(str(e))
+    if alive("tunnel", "cloudflared"):
+        print("note: the public tunnel is running too ('treadmill off' stops %s)" % (
+            "it; the reader stays up" if managed() else "both"))
+    print("Reading locally (this machine only, no internet needed):")
+    print("  http://127.0.0.1:%d/" % PORT)
+    for u in tailnet_urls():
+        print("  %s   (on your tailnet)" % u)
+    print("Stop it any time with: treadmill %s" % ("service stop" if managed() else "off"))
+
+
+LIBRARY = ROOT / "books" / "library.json"   # {"book-id": {"title":.., "author":.., "note":..}}
+BOOK_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+RESERVED_IDS = {"stats", "notes", "admin", "shelf", "img", "archive", "listen"}      # URL parts the reader itself uses
+
+
+def library():
+    try:
+        return json.loads(LIBRARY.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def build_book(book_id):
+    """Convert books/<id>.epub into site/<id>/. Built next to it and swapped in, so a reader
+    who is turning pages right now never hits a half-written book."""
+    opts = library().get(book_id, {})
+    tmp, old = SITE / (".tmp-" + book_id), SITE / (".old-" + book_id)
+    for d in (tmp, old):
+        shutil.rmtree(d, ignore_errors=True)
+    cmd = [sys.executable, "-I", str(ROOT / "build.py"), str(ROOT / "books" / (book_id + ".epub")),
+           str(tmp), "--id", book_id]
+    for key in ("title", "author", "note"):
+        if opts.get(key):
+            cmd += ["--" + key, opts[key]]
+    for key in ("cast", "modern"):               # a play's characters / modern rendering: books/<file>
+        if opts.get(key):
+            cmd += ["--" + key, str(ROOT / "books" / opts[key])]
+    if opts.get("web"):                          # an article saved from the web: keep pictures and links
+        cmd.append("--web")
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode:
+        shutil.rmtree(tmp, ignore_errors=True)
+        die("converting %s failed:\n%s" % (book_id, (r.stdout + r.stderr).strip()))
+    final = SITE / book_id
+    if final.exists():
+        final.rename(old)
+    tmp.rename(final)
+    shutil.rmtree(old, ignore_errors=True)
+    pages = json.loads((final / "book.json").read_text())["pages"]
+    print("  %-26s %d pages" % (book_id, pages))
+
+
+def keep_reading_list(ids):
+    """Until a reading list has been saved, every book counts as being read; pin the books that
+    were there before, so a new book starts out on the bookshelf only."""
+    f = STATE / "state.json"
+    try:
+        data = json.loads(f.read_text()) if f.exists() else {}
+    except ValueError:
+        return                                  # unreadable state file: leave it alone
+    if isinstance(data, dict) and "reading" not in data:
+        data["reading"] = ids
+        tmp = f.with_name("state.json.tmp")
+        STATE.mkdir(exist_ok=True)
+        tmp.write_text(json.dumps(data))
+        tmp.replace(f)
+
+
+def cmd_add(args):
+    opts, epub, i = {}, None, 0
+    while i < len(args):
+        if args[i] in ("--id", "--title", "--author", "--note") and i + 1 < len(args):
+            opts[args[i][2:]] = args[i + 1]
+            i += 2
+        elif args[i] == "--web":
+            opts["web"] = True
+            i += 1
+        elif epub is None and not args[i].startswith("--"):
+            epub = Path(args[i]).expanduser()
+            i += 1
+        else:
+            die("usage: treadmill add BOOK.epub [--id ID] [--title T] [--author A] [--note TEXT] [--web]")
+    if epub is None or not epub.is_file():
+        die("usage: treadmill add BOOK.epub [--id ID] [--title T] [--author A] [--note TEXT] [--web]")
+    book_id = opts.pop("id", None) or re.sub(r"[^a-z0-9]+", "-", epub.stem.lower()).strip("-")[:48]
+    if not BOOK_ID.fullmatch(book_id) or book_id in RESERVED_IDS:
+        die("book id must be lowercase letters, digits and hyphens, and not one of %s: %r" % (
+            ", ".join(sorted(RESERVED_IDS)), book_id))
+    dest = ROOT / "books" / (book_id + ".epub")
+    dest.parent.mkdir(exist_ok=True)
+    if epub.resolve() != dest.resolve():
+        shutil.copyfile(epub, dest)
+    lib = library()
+    lib[book_id] = opts
+    LIBRARY.write_text(json.dumps(lib, indent=1, sort_keys=True) + "\n")
+    SITE.mkdir(exist_ok=True)
+    before = sorted(p.parent.name for p in SITE.glob("*/book.json") if p.parent.name != book_id)
+    print("converting...")
+    try:
+        build_book(book_id)
+    except SystemExit:
+        if not (SITE / book_id / "book.json").exists():        # never built: do not leave a dead entry that blocks `rebuild`
+            lib = library()
+            lib.pop(book_id, None)
+            LIBRARY.write_text(json.dumps(lib, indent=1, sort_keys=True) + "\n")
+        raise
+    keep_reading_list(before)
+    print("added to the bookshelf. Open the Bookshelf page to put it on the reading list.")
+
+
+def book_meta(book_id):
+    try:
+        return json.loads((SITE / book_id / "book.json").read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def bookmark_page(book_id):
+    try:
+        mark = json.loads((STATE / "state.json").read_text()).get("p", {}).get(book_id, "")
+        return int(mark.partition("|")[2])
+    except (OSError, ValueError, AttributeError):
+        return 0
+
+
+def cmd_chat(args):
+    ids = [a for a in args if not a.startswith("--")]
+    if len(ids) != 1 or not BOOK_ID.fullmatch(ids[0]):
+        die("usage: treadmill chat BOOK-ID [--continue]")
+    book_id, cont = ids[0], "--continue" in args
+    meta = book_meta(book_id)
+    if not meta:
+        die("no such book: %s" % book_id)
+    folder = load_companion().prepare_folder(str(ROOT), book_id, meta.get("title", book_id),
+                                             meta.get("authors", ""), int(meta.get("pages", 0)),
+                                             bookmark_page(book_id))
+    claude = shutil.which("claude") or str(Path.home() / ".local" / "bin" / "claude")
+    shell = "cd %s && %s%s" % (shlex.quote(folder), shlex.quote(claude), " --continue" if cont else "")
+    print("folder: %s" % folder)
+    if sys.platform != "darwin" or not shutil.which("osascript"):
+        print("run this in a terminal:\n  %s" % shell)
+        return
+    quoted = shell.replace("\\", "\\\\").replace('"', '\\"')
+    r = subprocess.run(["osascript", "-e", 'tell application "Terminal"', "-e", "activate",
+                        "-e", 'do script "%s"' % quoted, "-e", "end tell"], capture_output=True, text=True)
+    if r.returncode:
+        print("could not open Terminal (%s)\nrun this yourself:\n  %s" % (r.stderr.strip(), shell))
+        sys.exit(1)
+    print("opened Terminal and started Claude Code in the book's folder")
+    if cont:
+        print("(--continue: the last conversation about this book, if there is one)")
+
+
+def cmd_backfill(args):
+    force = "--force" in args
+    comp = load_companion()
+    books = ROOT / "books"
+    done = 0
+    for f in sorted(SITE.glob("*/book.json")):
+        bid = f.parent.name
+        meta = book_meta(bid) or {}
+        pages = int(meta.get("pages", 0))
+        rec = books / bid / "reading.json"
+        if rec.exists() and not force:
+            print("  %-28s already has a reading record (base %d) - left alone" % (bid, comp.get_base(str(books), bid)))
+            continue
+        n = comp.set_base(str(books), bid, bookmark_page(bid), pages)
+        print("  %-28s pages 1-%d of %d counted as read once" % (bid, n, pages))
+        done += 1
+    print("done: %d book%s" % (done, "" if done == 1 else "s"))
+
+
+def cmd_substack(args):
+    urls = [a for a in args if not a.startswith("--")]
+    note = None
+    if "--note" in args:
+        i = args.index("--note")
+        note = args[i + 1] if i + 1 < len(args) else None
+        urls = [u for u in urls if u != note]
+    if len(urls) != 1 or not re.fullmatch(r"https://[A-Za-z0-9.-]+/p/[A-Za-z0-9-]+/?(?:\?[^\s]*)?", urls[0]):
+        die("usage: treadmill substack https://NAME.substack.com/p/SLUG [--note TEXT]")
+    (ROOT / "books").mkdir(exist_ok=True)
+    r = subprocess.run([sys.executable, "-I", str(ROOT / "fetch_substack.py"), urls[0], str(ROOT / "books")],
+                       capture_output=True, text=True)
+    print((r.stdout + r.stderr).strip())
+    epub = books_epub_from(r.stdout)
+    if r.returncode or not epub:
+        die("could not save that post")
+    if not note:
+        note = ("Saved from %s on %s for personal reading, with its pictures, links and the comments as they "
+                "stood then. Text by its author, comments by their writers." % (urls[0].split("?")[0], time.strftime("%B %-d, %Y")))
+    cmd_add([str(epub), "--web", "--note", note])
+
+
+def books_epub_from(output):
+    """The EPUB a fetch script says it wrote: its LAST 'wrote ...' line, and only a file directly in books/ (the text
+    of a web page can end up in the lines before it, so nothing else is trusted)."""
+    found = re.findall(r"^wrote (.+?\.epub)\b", output, re.M)
+    if not found:
+        return None
+    path = Path(found[-1])
+    books = (ROOT / "books").resolve()
+    return path if path.is_file() and path.resolve().parent == books else None
+
+
+def cmd_article(args):
+    usage = "usage: treadmill article https://SITE/PATH [--title T] [--author A] [--note TEXT]"
+    opts, urls, i = {}, [], 0
+    while i < len(args):
+        if args[i] in ("--note", "--title", "--author") and i + 1 < len(args):
+            opts[args[i][2:]] = args[i + 1]
+            i += 2
+        elif not args[i].startswith("--"):
+            urls.append(args[i])
+            i += 1
+        else:
+            die(usage)
+    if len(urls) != 1 or not re.fullmatch(r"https?://[^\s]+", urls[0]):
+        die(usage)
+    (ROOT / "books").mkdir(exist_ok=True)
+    cmd = [sys.executable, "-I", str(ROOT / "fetch_article.py"), urls[0], str(ROOT / "books")]
+    for key in ("title", "author"):
+        if opts.get(key):
+            cmd += ["--" + key, opts[key]]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    print((r.stdout + r.stderr).strip())
+    epub = books_epub_from(r.stdout)
+    if r.returncode or not epub:
+        die("could not save that article")
+    note = opts.get("note") or ("Saved from %s on %s for personal reading, with its pictures and links (comments are not saved). "
+                                "Text and pictures by their authors." % (urls[0].split("?")[0].split("#")[0], time.strftime("%B %-d, %Y")))
+    cmd_add([str(epub), "--web", "--note", note])
+
+
+def cmd_rebuild(ids):
+    lib = library()
+    if not lib:
+        die("books/library.json is empty - add books with: ./treadmill add BOOK.epub")
+    unknown = [i for i in ids if i not in lib]
+    if unknown:
+        die("not in books/library.json: %s" % ", ".join(unknown))
+    SITE.mkdir(exist_ok=True)
+    todo = sorted(ids or lib)
+    print("converting %d book%s..." % (len(todo), "" if len(todo) == 1 else "s"))
+    for book_id in todo:
+        build_book(book_id)
+
+
+def arm_timer(hours):
+    stop("timer", "treadmill")
+    secs = int(hours * 3600)
+    spawn("timer", [sys.executable, str(Path(__file__).resolve()), "_timer", str(secs)],
+          "timer.log", truncate=True)
+    (STATE / "until.txt").write_text(str(time.time() + secs))
+    print("  auto-off in %.1f h  (run 'treadmill on N' to change, 'treadmill off' to stop now)" % hours)
+
+
+def cmd_restart():
+    """Restart the reader; the tunnel (if any) keeps pointing at the same local port."""
+    if managed():
+        r = systemctl("restart", UNIT)
+        if r.returncode:
+            die("could not restart the service: %s" % (r.stderr.strip() or r.stdout.strip()))
+        if not wait_http("http://127.0.0.1:%d/_probe.gif" % PORT, 15):
+            die("the reader did not come back (journalctl --user -u %s)" % UNIT)
+        print("restarted (pid %s)" % reader_pid())
+        return
+    if not alive("server", "serve.py"):
+        die("the reader is not running - use: treadmill local")
+    stop("awake", "caffeinate")
+    stop("server", "serve.py")
+    keep_awake(start_server())
+    print("restarted (pid %d)" % reader_pid())
+
+
+def cmd_off(quiet=False, publish_off=True, from_timer=False, tunnel_only=False):
+    if not from_timer:
+        stop("timer", "treadmill")
+    if managed() and not tunnel_only:
+        tunnel_only = True
+        if not quiet:
+            print("(the reader runs as a service here and stays up; 'treadmill service stop' stops it too)")
+    t = stop("tunnel", "cloudflared")
+    s = False
+    if not tunnel_only:
+        stop("awake", "caffeinate")
+        s = stop("server", "serve.py")
+    for f in ("url.txt", "until.txt", "short.txt"):
+        try:
+            (STATE / f).unlink()
+        except OSError:
+            pass
+    if not quiet:
+        print("stopped: tunnel=%s server=%s" % (t, s) if not tunnel_only else
+              "stopped the public tunnel; the reader keeps running")
+    marker = STATE / "launcher_on"  # present only while the old GitHub launcher still points at a tunnel
+    if publish_off and marker.exists() and (LAUNCHER / ".git").exists():
+        if publish(PAGE_OFF, "LAPTOP-OFF", "launcher: off", wait=not quiet):
+            marker.unlink()
+    if not quiet and not tunnel_only:
+        print("off. The book is no longer reachable from the internet.")
+
+
+# ----------------------------------------------------------------- the server side
+UNIT_FILE = Path.home() / ".config" / "systemd" / "user" / (UNIT + ".service")
+
+
+def unit_quote(v):
+    """A word in a systemd unit file (quotes, % and $ have a meaning there)."""
+    if re.fullmatch(r"[A-Za-z0-9_./:=@+,-]+", v):
+        return v
+    return '"' + v.replace("\\", "\\\\").replace('"', '\\"').replace("%", "%%").replace("$", "$$") + '"'
+
+
+def unit_text(cfg):
+    path = os.pathsep.join(dict.fromkeys(p for p in os.environ.get("PATH", "").split(os.pathsep) +
+                                         [str(Path.home() / ".local" / "bin"), "/usr/local/bin", "/usr/bin", "/bin"] if p))
+    return "\n".join([
+        "[Unit]",
+        "Description=Treadmill reader (books, bookmarks, reading tracker)",
+        "",
+        "[Service]",
+        "Type=simple",
+        "WorkingDirectory=" + str(ROOT).replace("%", "%%"),
+        "Environment=" + unit_quote("PATH=" + path),
+        "ExecStart=" + " ".join(unit_quote(a) for a in server_argv(cfg)),
+        "Restart=on-failure",
+        "RestartSec=3",
+        "",
+        "[Install]",
+        "WantedBy=default.target",
+        ""])
+
+
+def linger_on():
+    try:
+        r = subprocess.run(["loginctl", "show-user", str(os.getuid()), "-p", "Linger", "--value"],
+                           capture_output=True, text=True, timeout=15)
+        return r.stdout.strip() == "yes"
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def need_systemd():
+    if not sys.platform.startswith("linux") or not shutil.which("systemctl"):
+        die("this machine has no systemd. Start the reader after each boot with 'treadmill local' instead "
+            "(for example from cron:  @reboot cd %s && ./treadmill local)" % shlex.quote(str(ROOT)))
+    if systemctl("show-environment").returncode:
+        die("there is no systemd user manager to talk to. Ask it to start without a login, once, as root:\n"
+            "  sudo loginctl enable-linger %s\nthen run this again" % (os.environ.get("USER") or os.getuid()))
+
+
+def service_install(flags):
+    cfg = {"tailnet": "--no-tailnet" not in flags}
+    cfg["admin_tailnet"] = cfg["tailnet"] and "--no-admin-tailnet" not in flags
+    unit = unit_text(cfg)
+    if "--print" in flags:
+        print(unit)
+        return
+    need_systemd()
+    if not tailscale_exe() and cfg["tailnet"]:
+        print("note: tailscale is not installed here - the reader only listens on 127.0.0.1 until it is")
+    STATE.mkdir(exist_ok=True)
+    SERVE_CFG.write_text(json.dumps(cfg) + "\n")
+    old = UNIT_FILE.read_text() if UNIT_FILE.exists() else None
+    if not managed():                            # a reader this CLI started earlier: systemd takes over
+        stop("awake", "caffeinate")
+        stop("server", "serve.py")
+    UNIT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    UNIT_FILE.write_text(unit)
+    for step in (("daemon-reload",), ("enable", UNIT)):
+        r = systemctl(*step)
+        if r.returncode:
+            die("systemctl --user %s failed: %s" % (" ".join(step), (r.stderr or r.stdout).strip()))
+    SERVICE_MARK.write_text("systemd user unit %s\n" % UNIT)
+    active = systemctl("is-active", "--quiet", UNIT).returncode == 0
+    r = systemctl("restart" if active and (unit != old or "--restart" in flags) else "start", UNIT)
+    if r.returncode:
+        die("could not start the service: %s" % (r.stderr or r.stdout).strip())
+    if not wait_http("http://127.0.0.1:%d/_probe.gif" % PORT, 20):
+        die("the reader did not answer after starting (journalctl --user -u %s -n 30)" % UNIT)
+    print("reader: running as the systemd user service '%s' (pid %s)" % (UNIT, reader_pid()))
+    if not linger_on():                          # without this a user service stops at logout and does not start at boot
+        subprocess.run(["loginctl", "enable-linger"], capture_output=True, timeout=30)
+    if not linger_on():
+        print("NEEDS: sudo loginctl enable-linger %s    (until then the reader stops when you log out and "
+              "does not start at boot)" % (os.environ.get("USER") or os.getuid()))
+    else:
+        print("starts at boot: yes")
+    urls = tailnet_urls()
+    if cfg["tailnet"]:
+        print("tailnet: %s" % ("  ".join(urls) if urls else "(Tailscale is not running here yet - the reader joins it as soon as it is)"))
+
+
+def cmd_service(args):
+    sub = args[0] if args else "status"
+    flags = [a for a in args[1:] if a.startswith("--")]
+    if sub == "install":
+        return service_install(flags)
+    if sub in ("start", "stop", "restart"):
+        need_systemd()
+        if not managed():
+            die("there is no service yet - set it up with: treadmill service install")
+        r = systemctl(sub, UNIT)
+        if r.returncode:
+            die("could not %s the service: %s" % (sub, (r.stderr or r.stdout).strip()))
+        print("%s: done" % sub)
+    elif sub == "uninstall":
+        need_systemd()
+        systemctl("disable", "--now", UNIT)
+        for f in (UNIT_FILE, SERVICE_MARK):
+            try:
+                f.unlink()
+            except OSError:
+                pass
+        systemctl("daemon-reload")
+        print("removed the service. Start the reader by hand with: treadmill local")
+    elif sub == "status":
+        print("service: %s" % ("installed" if managed() else "not installed (treadmill service install)"))
+        if managed():
+            print("active : %s" % systemctl("is-active", UNIT).stdout.strip())
+            print("enabled: %s" % systemctl("is-enabled", UNIT).stdout.strip())
+            print("boot   : %s" % ("starts at boot" if linger_on() else "NOT at boot: sudo loginctl enable-linger"))
+            for u in tailnet_urls():
+                print("tailnet: " + u)
+    else:
+        die("usage: treadmill service install [--no-tailnet] [--no-admin-tailnet] [--restart] [--print] | "
+            "uninstall | start | stop | restart | status")
+
+
+def main():
+    a = sys.argv[1:]
+    if not a or a[0] in ("-h", "--help", "help"):
+        print(__doc__)
+        return
+    STATE.mkdir(exist_ok=True)
+    if a[0] == "on":
+        try:
+            hours = float(a[1]) if len(a) > 1 else DEFAULT_HOURS
+        except ValueError:
+            die("hours must be a number, e.g. treadmill on 2")
+        if not 0.1 <= hours <= 24:
+            die("hours must be between 0.1 and 24")
+        cmd_on(hours)
+    elif a[0] == "local":
+        cmd_local()
+    elif a[0] == "add":
+        cmd_add(a[1:])
+    elif a[0] == "substack":
+        cmd_substack(a[1:])
+    elif a[0] == "article":
+        cmd_article(a[1:])
+    elif a[0] == "archive":
+        sys.exit(load_module_here("archive").cli(str(ROOT), a[1:]))
+    elif a[0] == "chat":
+        cmd_chat(a[1:])
+    elif a[0] == "backfill":
+        cmd_backfill(a[1:])
+    elif a[0] == "restart":
+        cmd_restart()
+    elif a[0] == "rebuild":
+        cmd_rebuild(a[1:])
+    elif a[0] == "off":
+        cmd_off(tunnel_only=a[1:2] == ["tunnel"])
+    elif a[0] == "link":
+        cmd_link(fresh="--new" in a[1:])
+    elif a[0] == "status":
+        sys.exit(cmd_status(as_json="--json" in a[1:]))
+    elif a[0] == "service":
+        cmd_service(a[1:])
+    elif a[0] in ("ship", "pull", "remote"):
+        load_module_here("ship").run(ROOT, a[0], a[1:])
+    elif a[0] == "_timer":  # internal: sleep, then switch everything off
+        time.sleep(int(a[1]))
+        cmd_off(from_timer=True)
+    else:
+        die("unknown command %r (use on / local / off / restart / status / link / add / substack / article / archive / rebuild / chat / "
+            "backfill / ship / pull / remote / service)" % a[0])
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+{
+ "franklin-autobiography": {
+  "note": "Standard Ebooks edition. Public domain (CC0)."
+ },
+ "macbeth": {
+  "cast": "macbeth.cast.json",
+  "modern": "macbeth.modern.json",
+  "note": "Standard Ebooks edition, public domain (CC0). Modern-English rendering written for this reader by Claude (Fable 5.2), line for line beside the original."
+ }
+}

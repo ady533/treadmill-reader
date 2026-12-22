@@ -1,0 +1,84 @@
+<!-- later: labels -->
+<!-- src: Franklin, Autobiography p126 (fog lifts about nine "like the curtain at a playhouse": the town of Falmouth, the vessels in its harbour, the fields round it). Pendennis Castle (1540s) on its headland at the harbour mouth (Wikipedia). Town, hills and ships are a sketch, not a view drawn from life. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="Georgia, serif">
+<style>.s11-fog-lab{font-size:18px;fill:#2a2118;paint-order:stroke;stroke:#f7f3e8;stroke-width:4px;stroke-linejoin:round}.s11-fog-lead{stroke:#2a2118;stroke-width:1.5;fill:none}@media (prefers-reduced-motion: no-preference){.s11-fog-wv{animation:s11-fog-w 3s linear infinite}@keyframes s11-fog-w{to{transform:translateX(24px)}}.s11-fog-drift{animation:s11-fog-d 6s ease-in-out infinite alternate}@keyframes s11-fog-d{to{transform:translate(-14px,-4px)}}.s11-fog-bob{animation:s11-fog-b 3s ease-in-out infinite alternate}@keyframes s11-fog-b{to{transform:translateY(1.5px) rotate(.6deg)}}}</style>
+<defs><filter id="s11-fog-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter><clipPath id="s11-fog-land"><path d="M0 98 C40 90 70 80 110 90 C150 96 170 84 210 80 C250 76 300 70 340 78 C370 82 390 76 400 74 V150 H0 Z"/></clipPath></defs>
+<rect width="400" height="240" fill="#e7e8e3"/>
+<path d="M0 98 C40 90 70 80 110 90 C150 96 170 84 210 80 C250 76 300 70 340 78 C370 82 390 76 400 74 V150 H0 Z" fill="#9fb27a"/>
+<g clip-path="url(#s11-fog-land)" stroke="#5d6b3e" stroke-width="1.6">
+<path d="M130 100 l69 -4 l4 30 l-73 4 Z" fill="#b7c58a"/>
+<path d="M190 91 l53 -4 l4 23 l-57 4 Z" fill="#cfc07a"/>
+<path d="M250 90 l67 -4 l4 28 l-71 4 Z" fill="#a3b874"/>
+<path d="M310 86 l64 -4 l4 24 l-68 4 Z" fill="#c4cf96"/>
+<path d="M360 87 l63 -4 l4 27 l-67 4 Z" fill="#d8c98a"/>
+<path d="M150 119 l62 -4 l4 23 l-66 4 Z" fill="#93a96a"/>
+<path d="M220 117 l60 -4 l4 25 l-64 4 Z" fill="#b7c58a"/>
+<path d="M290 120 l65 -4 l4 30 l-69 4 Z" fill="#cfc07a"/>
+<path d="M350 118 l69 -4 l4 26 l-73 4 Z" fill="#a3b874"/>
+<path d="M0 104 l60 -4 l4 24 l-64 4 Z" fill="#c4cf96"/>
+<path d="M60 94 l53 -4 l4 22 l-57 4 Z" fill="#d8c98a"/>
+</g>
+<path d="M0 104 C30 92 70 90 104 104 L120 150 H0 Z" fill="#8c9d66" stroke="#5d6b3e" stroke-width="1.6"/>
+<g stroke="#2a2118" stroke-width="1.6"><rect x="42" y="76" width="36" height="22" fill="#cfc6b0"/><rect x="52" y="64" width="16" height="14" fill="#d9d1bc"/><path d="M42 76 v-4 h6 v4 h6 v-4 h6 v4 h6 v-4 h6 v4 h6 v-4 h0 M52 64 v-3 h4 v3 h4 v-3 h4 v3 h4 v-3" fill="none"/></g>
+<g stroke="#2a2118" stroke-width="1.5">
+<rect x="236" y="136" width="14" height="11" fill="#efe6d2"/><path d="M235 136 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="253" y="136" width="14" height="11" fill="#efe6d2"/><path d="M252 136 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="270" y="136" width="16" height="11" fill="#efe6d2"/><path d="M269 136 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="288" y="136" width="16" height="11" fill="#efe6d2"/><path d="M287 136 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="306" y="136" width="12" height="11" fill="#efe6d2"/><path d="M305 136 l7 -7 l7 7 Z" fill="#8a5a43"/>
+<rect x="320" y="136" width="12" height="11" fill="#efe6d2"/><path d="M319 136 l7 -7 l7 7 Z" fill="#8a5a43"/>
+<rect x="334" y="136" width="14" height="11" fill="#efe6d2"/><path d="M333 136 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="350" y="136" width="12" height="11" fill="#efe6d2"/><path d="M349 136 l7 -7 l7 7 Z" fill="#8a5a43"/>
+<rect x="366" y="136" width="16" height="11" fill="#efe6d2"/><path d="M365 136 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="385" y="136" width="16" height="11" fill="#efe6d2"/><path d="M384 136 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="250" y="122" width="16" height="11" fill="#efe6d2"/><path d="M249 122 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="268" y="122" width="14" height="11" fill="#efe6d2"/><path d="M267 122 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="285" y="122" width="16" height="11" fill="#efe6d2"/><path d="M284 122 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="305" y="122" width="14" height="11" fill="#efe6d2"/><path d="M304 122 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="323" y="122" width="14" height="11" fill="#efe6d2"/><path d="M322 122 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="340" y="122" width="14" height="11" fill="#efe6d2"/><path d="M339 122 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="356" y="122" width="14" height="11" fill="#efe6d2"/><path d="M355 122 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="374" y="122" width="16" height="11" fill="#efe6d2"/><path d="M373 122 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="272" y="108" width="16" height="11" fill="#efe6d2"/><path d="M271 108 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="292" y="108" width="12" height="11" fill="#efe6d2"/><path d="M291 108 l7 -7 l7 7 Z" fill="#8a5a43"/>
+<rect x="324" y="108" width="16" height="11" fill="#efe6d2"/><path d="M323 108 l9 -7 l9 7 Z" fill="#8a5a43"/>
+<rect x="344" y="108" width="14" height="11" fill="#efe6d2"/><path d="M343 108 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="362" y="108" width="14" height="11" fill="#efe6d2"/><path d="M361 108 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="379" y="108" width="14" height="11" fill="#efe6d2"/><path d="M378 108 l8 -7 l8 7 Z" fill="#8a5a43"/>
+<rect x="296" y="84" width="12" height="35" fill="#d9d1bc"/><path d="M296 84 v-4 h3 v4 h3 v-4 h3 v4 h3 v-4" fill="none"/>
+</g>
+<rect y="148" width="400" height="92" fill="#8fadb9"/>
+<path d="M120 150 H400" stroke="#5b7a87" stroke-width="1.6"/>
+<path d="M228 150 H400 V146 H232 Z" fill="#a89a80" stroke="#2a2118" stroke-width="1.5"/>
+<g transform="translate(142 152) scale(0.62)" stroke="#2a2118" stroke-width="2"><path d="M-22 -8 H22 L16 2 H-17 Z" fill="#6b4a32"/><path d="M-6 -8 V-50 M10 -8 V-44" fill="none"/><path d="M-14 -40 H2 M2 -34 H18 M-12 -24 H0 M4 -22 H16" stroke-width="3"/></g><g transform="translate(178 152) scale(0.70)" stroke="#2a2118" stroke-width="2"><path d="M-22 -8 H22 L16 2 H-17 Z" fill="#6b4a32"/><path d="M-6 -8 V-50 M10 -8 V-44" fill="none"/><path d="M-14 -40 H2 M2 -34 H18 M-12 -24 H0 M4 -22 H16" stroke-width="3"/></g><g transform="translate(212 152) scale(0.58)" stroke="#2a2118" stroke-width="2"><path d="M-22 -8 H22 L16 2 H-17 Z" fill="#6b4a32"/><path d="M-6 -8 V-50 M10 -8 V-44" fill="none"/><path d="M-14 -40 H2 M2 -34 H18 M-12 -24 H0 M4 -22 H16" stroke-width="3"/></g><g transform="translate(254 152) scale(0.55)" stroke="#2a2118" stroke-width="2"><path d="M-22 -8 H22 L16 2 H-17 Z" fill="#6b4a32"/><path d="M-6 -8 V-50 M10 -8 V-44" fill="none"/><path d="M-14 -40 H2 M2 -34 H18 M-12 -24 H0 M4 -22 H16" stroke-width="3"/></g><g transform="translate(352 152) scale(0.50)" stroke="#2a2118" stroke-width="2"><path d="M-22 -8 H22 L16 2 H-17 Z" fill="#6b4a32"/><path d="M-6 -8 V-50 M10 -8 V-44" fill="none"/><path d="M-14 -40 H2 M2 -34 H18 M-12 -24 H0 M4 -22 H16" stroke-width="3"/></g>
+<g class="s11-fog-wv" stroke="#e8f0f3" stroke-width="1.6" fill="none">
+<path d="M10 170 q6 -4 12 0 t12 0"/>
+<path d="M90 186 q6 -4 12 0 t12 0"/>
+<path d="M180 176 q6 -4 12 0 t12 0"/>
+<path d="M260 192 q6 -4 12 0 t12 0"/>
+<path d="M330 172 q6 -4 12 0 t12 0"/>
+<path d="M40 214 q6 -4 12 0 t12 0"/>
+<path d="M140 226 q6 -4 12 0 t12 0"/>
+<path d="M240 218 q6 -4 12 0 t12 0"/>
+<path d="M340 230 q6 -4 12 0 t12 0"/>
+<path d="M380 200 q6 -4 12 0 t12 0"/>
+</g>
+<g data-layer="fog"><g class="s11-fog-drift" filter="url(#s11-fog-blur)" fill="#f1f2ef">
+<rect x="-30" y="-20" width="460" height="196"/>
+<ellipse cx="60" cy="180" rx="90" ry="22"/>
+<ellipse cx="200" cy="186" rx="110" ry="20"/>
+<ellipse cx="340" cy="178" rx="90" ry="24"/>
+<ellipse cx="140" cy="168" rx="120" ry="20"/>
+<ellipse cx="380" cy="192" rx="60" ry="14"/>
+</g></g>
+<g class="s11-fog-bob" stroke="#2a2118" stroke-width="2">
+<path d="M6 206 H112 L124 196 L120 214 C110 226 30 228 16 220 Z" fill="#7a5030"/><path d="M40 206 V136 M80 206 V128 M108 202 V146" fill="none" stroke-width="3"/><path d="M26 148 H56 L58 178 Q42 182 24 178 Z M64 138 H98 L100 172 Q82 176 62 172 Z M96 156 H120 L120 184 Q108 186 96 184 Z" fill="#f7f0de" stroke-width="1.6"/><path d="M6 206 L2 192" fill="none" stroke-width="2"/><path d="M2 192 L14 194 L13 200 L3 199 Z" fill="#b0352b" stroke-width="1.5"/>
+</g>
+<g data-layer="labels">
+<path class="s11-fog-lead" d="M34 46 L52 66 M230 48 L222 82 M318 46 L302 80 M190 196 L178 150"/>
+<text class="s11-fog-lab" x="4" y="42">Pendennis Castle</text>
+<text class="s11-fog-lab" x="214" y="44">fields</text>
+<text class="s11-fog-lab" x="300" y="42">Falmouth</text>
+<text class="s11-fog-lab" x="160" y="212">harbour</text>
+</g>
+</svg>

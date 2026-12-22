@@ -1,0 +1,105 @@
+<!-- later: smoke air -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Cutaway of Franklin's Pennsylvania fireplace: outside air warms in an iron box behind the fire; smoke goes over and behind it to the chimney">
+<!-- src: Franklin, "An Account of the New-Invented Pennsylvanian Fire-Places" (Philadelphia 1744), its Profile figure and directions (archive.org: accountofnewinve00fran). Fresh outer air enters a hollow under the hearth, rises through an air-hole into the air-box behind the fire, warms in its winding passages and leaves by holes in the side plates; smoke strikes the top plate, turns over the air-box, descends between it and the back plate, passes under a brick "false back" and rises up the chimney; the chimney is closed above the false back, so warm room air rises to the ceiling instead. Stove about 30 in (76 cm) tall (Wikipedia, Franklin stove). Scale: 1 m = 115 px; the person is 1.67 m. The air-box, its gap and the smoke channel are drawn wider than life so they can be seen. -->
+<style>
+.s8-stove-ink{stroke:#2b2118;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s8-stove-lab{font-family:Georgia,serif;font-size:19px;fill:#2b2118;paint-order:stroke;stroke:#fffaf0;stroke-width:5px;stroke-linejoin:round}
+.s8-stove-lead{fill:none;stroke:#2b2118;stroke-width:1.8}
+.s8-stove-flow{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.s8-stove-dash{fill:none;stroke:#fffaf0;stroke-width:2;stroke-dasharray:5 11;stroke-linecap:round;opacity:.9}
+@media (prefers-reduced-motion: no-preference){
+ .s8-stove-dash{animation:s8-stove-run 1.3s linear infinite}
+ .s8-stove-flame{transform-box:fill-box;transform-origin:50% 100%;animation:s8-stove-flick .7s ease-in-out infinite alternate}
+ .s8-stove-flame2{transform-box:fill-box;transform-origin:50% 100%;animation:s8-stove-flick 1.1s ease-in-out infinite alternate-reverse}
+}
+@keyframes s8-stove-run{to{stroke-dashoffset:-32}}
+@keyframes s8-stove-flick{from{transform:scaleY(.82) scaleX(1.04)}to{transform:scaleY(1.08) scaleX(.95)}}
+</style>
+<defs>
+ <pattern id="s8-stove-brick" width="20" height="10" patternUnits="userSpaceOnUse">
+  <rect width="20" height="10" fill="#b4664c"/>
+  <path d="M0 .5H20M0 5.5H20M5 .5V5.5M15 5.5V10" stroke="#8a4532" stroke-width="1.2"/>
+ </pattern>
+ <marker id="s8-stove-hr" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c8412b"/></marker>
+ <marker id="s8-stove-hg" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6f6a64"/></marker>
+</defs>
+<!-- room wall -->
+<rect width="400" height="240" fill="#efe5cf"/>
+<!-- floor, the space between the joists, the ceiling of the room below -->
+<rect x="0" y="200" width="400" height="40" fill="#5a4330"/>
+<rect x="0" y="200" width="262" height="5" fill="#c9a36b"/>
+<rect x="14" y="205" width="190" height="21" fill="#3a2b20"/>
+<rect x="0" y="229" width="400" height="11" fill="#e2d6bc"/>
+<path d="M14 200H200M14 205H200M14 226H204" class="s8-stove-ink" fill="none" stroke-width="1.5"/>
+<!-- outer wall of the house (cut), with a hole into the joist space -->
+<rect x="0" y="0" width="14" height="240" fill="#a89a84"/>
+<path d="M14 0V207M14 224V240" class="s8-stove-ink" fill="none"/>
+<rect x="0" y="207" width="14" height="17" fill="#3a2b20"/>
+<path d="M4 207V224M9 207V224" stroke="#9a9a9a" stroke-width="1.5"/>
+<!-- chimney: breast, mantel, closing, false back, flue -->
+<rect x="262" y="0" width="138" height="200" fill="url(#s8-stove-brick)"/>
+<rect x="290" y="0" width="98" height="62" fill="#2f2924"/>
+<rect x="262" y="68" width="126" height="132" fill="#3a332c"/>
+<rect x="318" y="62" width="12" height="138" fill="url(#s8-stove-brick)"/>
+<rect x="290" y="62" width="40" height="7" fill="url(#s8-stove-brick)"/>
+<rect x="330" y="62" width="58" height="138" fill="#2f2924"/>
+<path d="M262 0V68M290 0V62H330V200M388 0V200" class="s8-stove-ink" fill="none"/>
+<rect x="252" y="60" width="24" height="9" fill="#8a6239" class="s8-stove-ink"/>
+<!-- hearth over the hollow; the hollow under it, split by a brick partition -->
+<rect x="200" y="200" width="130" height="5" fill="#9c5a43"/>
+<rect x="200" y="205" width="188" height="20" fill="#241d18"/>
+<rect x="258" y="205" width="5" height="20" fill="#9c5a43"/>
+<path d="M204 226H388M330 200V205" class="s8-stove-ink" fill="none" stroke-width="1.5"/>
+<!-- the iron fireplace, cut open -->
+<g>
+ <rect x="200" y="113" width="78" height="85" fill="#58534c"/>
+ <rect x="206" y="128" width="34" height="66" fill="#2d2925"/>
+ <path d="M209 192l26-8M211 184l26 8" stroke="#5b3a1e" stroke-width="5" stroke-linecap="round"/>
+ <path class="s8-stove-flame" d="M212 188c-4-13 5-18 4-31 8 8 12 16 10 31z" fill="#e8772e"/>
+ <path class="s8-stove-flame2" d="M221 189c-3-16 8-23 6-39 9 12 12 23 8 39z" fill="#f2a53a"/>
+ <path class="s8-stove-flame" d="M217 189c0-8 4-11 5-18 4 6 5 12 3 18z" fill="#ffd86b"/>
+ <rect x="240" y="132" width="18" height="62" fill="#8b847a" class="s8-stove-ink" stroke-width="1.6"/>
+ <path d="M244 186h10M244 176h10M244 166h10M244 156h10M244 146h10" stroke="#4a4540" stroke-width="1.6"/>
+ <circle cx="249" cy="138" r="3.4" fill="#1d1a17"/>
+ <path d="M196 110H282V118H196z" fill="#3d3a36" class="s8-stove-ink" stroke-width="1.6"/>
+ <path d="M199 118H206V146C204 147 201 148 199 148z" fill="#3d3a36" class="s8-stove-ink" stroke-width="1.6"/>
+ <rect x="272" y="118" width="7" height="78" fill="#3d3a36" class="s8-stove-ink" stroke-width="1.6"/>
+ <path d="M195 194H281V200H195zM195 194V189H199V194" fill="#3d3a36" class="s8-stove-ink" stroke-width="1.6"/>
+ <circle cx="200" cy="107" r="2.6" fill="#3d3a36"/><circle cx="278" cy="107" r="2.6" fill="#3d3a36"/>
+</g>
+<!-- a person for scale, 1.67 m tall, warming his hands -->
+<g transform="translate(48 200) scale(1.28) translate(-133 -200)">
+ <path d="M127 150l-2 46h-7l1 4h12l2-50zM139 150l2 46h7v4h-12l-1-50z" fill="#ece6da" class="s8-stove-ink" stroke-width="1.3"/>
+ <path d="M119 196h12v4h-13zM136 196h12v4h-12z" fill="#2b2118"/>
+ <path d="M121 132h24l1 22h-26z" fill="#8a6a3a" class="s8-stove-ink" stroke-width="1.3"/>
+ <path d="M122 76c8-4 16-4 22 0l4 34 3 44h-14l-4-30-4 30h-14l3-44z" fill="#5e3d2a" class="s8-stove-ink" stroke-width="1.4"/>
+ <path d="M141 84c8 8 14 14 26 20l-2 5c-12-4-20-10-27-16z" fill="#5e3d2a" class="s8-stove-ink" stroke-width="1.3"/>
+ <circle cx="169" cy="107" r="3.4" fill="#e9c4a2" class="s8-stove-ink" stroke-width="1.2"/>
+ <path d="M129 70h8v8h-8z" fill="#e9c4a2"/>
+ <circle cx="133" cy="61" r="10" fill="#e9c4a2" class="s8-stove-ink" stroke-width="1.4"/>
+ <path d="M123 60c0-8 6-12 12-11 5 1 8 4 8 7-5-1-9-1-12 2l-1 6c-3 0-5-2-7-4z" fill="#d8d2c4" class="s8-stove-ink" stroke-width="1.2"/>
+ <circle cx="139" cy="60" r="1.2" fill="#2b2118"/>
+</g>
+<!-- label there from the start -->
+<g data-layer="labels">
+ <path class="s8-stove-lead" d="M178 132L242 150"/>
+ <text class="s8-stove-lab" x="106" y="137">Air box</text>
+</g>
+<!-- smoke: up from the fire, over the air box, down behind it, under the false back, up the chimney -->
+<g data-layer="smoke">
+ <path class="s8-stove-flow" stroke="#6f6a64" d="M222 160V125H265V214H359V14" marker-end="url(#s8-stove-hg)"/>
+ <path class="s8-stove-dash" d="M222 160V125H265V214H359V20"/>
+ <text class="s8-stove-lab" x="392" y="96" text-anchor="end">Smoke</text>
+</g>
+<!-- fresh air: from outside, under the floor, up into the air box, out warm into the room -->
+<g data-layer="air">
+ <path class="s8-stove-flow" stroke="#3b78b5" d="M4 215H249V196"/>
+ <path class="s8-stove-dash" d="M4 215H249V196"/>
+ <path class="s8-stove-flow" stroke="#fffaf0" stroke-width="11" d="M249 150V140C236 124 232 110 233 92V30C233 14 226 10 210 10H150C128 10 118 18 115 36"/>
+ <path class="s8-stove-flow" stroke="#c8412b" d="M249 190V140C236 124 232 110 233 92V30C233 14 226 10 210 10H150C128 10 118 18 115 36" marker-end="url(#s8-stove-hr)"/>
+ <path class="s8-stove-dash" d="M249 190V140C236 124 232 110 233 92V30C233 14 226 10 210 10H150C128 10 118 18 115 42"/>
+ <path class="s8-stove-lead" d="M150 196L150 212"/>
+ <text class="s8-stove-lab" x="100" y="190">Outside air</text>
+ <text class="s8-stove-lab" x="126" y="58">Warm air</text>
+</g>
+</svg>

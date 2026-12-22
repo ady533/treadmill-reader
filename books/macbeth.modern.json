@@ -1,0 +1,3613 @@
+{
+"meta": {
+"what": "Modern-English rendering of Macbeth, one modern line per original line, for the treadmill reader",
+"written_by": "Claude (Fable 5.2), two passes, each checked line by line by independent Claude reviewers",
+"date": "2026-11-23",
+"original": "Standard Ebooks edition of Macbeth (public domain, CC0); the original text is unchanged",
+"ids": "row ids are <act file>:<row number> as counted by build.py (see --units-out)"
+},
+"rows": {
+"act-1:002": [
+"When shall we three meet again",
+"In thunder, lightning, or in rain?"
+],
+"act-1:003": [
+"When the turmoil’s over and done,",
+"When the battle’s lost and won."
+],
+"act-1:004": [
+"That will be before the setting of the sun."
+],
+"act-1:005": [
+"Where’s the place?"
+],
+"act-1:006": [
+"Upon the heath."
+],
+"act-1:007": [
+"There we’ll meet with Macbeth."
+],
+"act-1:008": [
+"I’m coming, Graymalkin, my grey cat!"
+],
+"act-1:009": [
+"Paddock, my toad, is calling."
+],
+"act-1:010": [
+"Coming at once!"
+],
+"act-1:011": [
+"Fair is foul, and foul is fair:",
+"Hover through the fog and filthy air. <i>Exeunt.</i>"
+],
+"act-1:013": [
+"Who is that man covered in blood? He can tell us,",
+"Judging by the state he is in, the latest news",
+"Of the rebellion."
+],
+"act-1:014": [
+"This is the sergeant",
+"Who fought like a good, tough soldier",
+"To save me from being captured. Hail, brave friend!",
+"Tell the king what you know of the battle",
+"As it stood when you left it."
+],
+"act-1:015": [
+"It hung in the balance,",
+"Like two exhausted swimmers who cling together",
+"And drag each other under. The merciless Macdonwald—",
+"Fit to be a rebel, since every kind of evil",
+"That nature breeds, multiplying,",
+"Swarms over him—has been supplied from the Western Isles",
+"With lightly armed Irish foot soldiers and heavy axemen;",
+"And Fortune, smiling on his damned cause,",
+"Looked like the rebel’s whore. But it was all too weak:",
+"For brave Macbeth—and well he deserves that name—",
+"Scorning Fortune, with his sword held high,",
+"Which steamed with the blood of the men it had killed,",
+"Like the darling of Courage itself, carved out a path",
+"Until he faced the wretch;",
+"And Macbeth never shook his hand or said goodbye to him",
+"Till he had ripped him open from the navel to the jaw,",
+"And fixed his head upon our battlements."
+],
+"act-1:016": [
+"O valiant cousin! Worthy gentleman!"
+],
+"act-1:017": [
+"Just as from the east, where the sun begins to shine,",
+"Come storms that wreck ships and terrible thunder,",
+"So from the very source that seemed to promise comfort",
+"Trouble came swelling up. Listen, king of Scotland, listen:",
+"No sooner had justice, armed with courage,",
+"Forced those nimble foot soldiers to run for their lives,",
+"Than the Norwegian lord, seeing his chance,",
+"With polished weapons and fresh troops",
+"Began a new attack."
+],
+"act-1:018": [
+"Did this not frighten",
+"Our captains, Macbeth and Banquo?"
+],
+"act-1:019": [
+"Yes—",
+"As much as sparrows frighten eagles, or a hare a lion.",
+"To tell the truth, I must report that they were",
+"Like cannons loaded with a double charge of powder; so they",
+"Rained blows, doubled and doubled again, upon the enemy.",
+"Whether they meant to bathe in steaming wounds,",
+"Or make that field a second Golgotha, a place of skulls,",
+"I cannot tell.",
+"But I am faint; my gashes cry out for help."
+],
+"act-1:020": [
+"Your words suit you as well as your wounds do;",
+"Both speak of honour. Go, fetch him surgeons. <i>Exit <b>Sergeant</b>, attended.</i>",
+"Who comes here?"
+],
+"act-1:022": [
+"The worthy thane of Ross."
+],
+"act-1:023": [
+"What haste shows in his eyes! That is how a man looks",
+"Who is about to tell of strange things."
+],
+"act-1:024": [
+"God save the king!"
+],
+"act-1:025": [
+"Where have you come from, worthy thane?"
+],
+"act-1:026": [
+"From Fife, great king,",
+"Where the Norwegian banners insult the sky",
+"And fan our people cold with fear. The king of Norway himself,",
+"With a terrifying number of men,",
+"Assisted by that most disloyal traitor",
+"The thane of Cawdor, began a fearful battle;",
+"Until that husband of the war goddess Bellona, in tested armour,",
+"Met him face to face, matching him blow for blow,",
+"Sword-point against rebellious sword-point, arm against arm,",
+"And tamed his reckless spirit; and, in short,",
+"The victory fell to us."
+],
+"act-1:027": [
+"Great happiness!"
+],
+"act-1:028": [
+"So that now",
+"Sweno, Norway’s king, begs for a peace treaty;",
+"And we would not allow him to bury his men",
+"Until he had paid, at Saint Colme’s Inch,",
+"Ten thousand dollars into our public treasury."
+],
+"act-1:029": [
+"No more shall that thane of Cawdor betray",
+"Our closest trust. Go, order his immediate execution,",
+"And with his former title greet Macbeth."
+],
+"act-1:030": [
+"I’ll see it done."
+],
+"act-1:031": [
+"What he has lost, noble Macbeth has won. <i>Exeunt.</i>"
+],
+"act-1:033": [
+"Where have you been, sister?"
+],
+"act-1:034": [
+"Killing pigs."
+],
+"act-1:035": [
+"Sister, where were you?"
+],
+"act-1:036": [
+"A sailor’s wife had chestnuts in her lap,",
+"And munched, and munched, and munched. “Give me some,” said I.",
+"“Get away from me, witch!” the fat-bottomed, mangy hag cries.",
+"Her husband’s sailed to Aleppo, as captain of the Tiger:",
+"But there in a sieve I mean to sail,",
+"And, like a rat without a tail,",
+"I’ll work, I’ll work, I’ll work him harm."
+],
+"act-1:037": [
+"I’ll give you a wind."
+],
+"act-1:038": [
+"You’re kind."
+],
+"act-1:039": [
+"And I another."
+],
+"act-1:040": [
+"I myself have all the others,",
+"And every port to which they blow,",
+"Every direction that they know",
+"On the sailor’s compass card.",
+"I will drain him dry as hay:",
+"Sleep shall neither night nor day",
+"Hang upon his drooping eyelid;",
+"He shall live a man under a curse:",
+"Weary weeks, nine times nine,",
+"Shall he shrink, grow thin and pine:",
+"Though his ship cannot be lost,",
+"Yet it shall be tempest-tossed.",
+"Look what I have."
+],
+"act-1:041": [
+"Show me, show me."
+],
+"act-1:042": [
+"Here I have a ship pilot’s thumb,",
+"Wrecked as homeward he did come. <i>Drum within.</i>"
+],
+"act-1:043": [
+"A drum, a drum!",
+"Macbeth has come."
+],
+"act-1:044": [
+"The weird sisters, hand in hand,",
+"Swift travellers over sea and land,",
+"Thus go round and round about:",
+"Three times your way, three times mine,",
+"And three again, to make up nine.",
+"Hush! The spell is wound up and ready."
+],
+"act-1:046": [
+"So foul and fair a day I have not seen."
+],
+"act-1:047": [
+"How far is it said to be to Forres? What are these,",
+"So withered and so wildly dressed,",
+"That do not look like creatures of this earth,",
+"And yet are standing on it? Are you alive? Or are you anything",
+"A man may speak to? You seem to understand me,",
+"Since each of you at once lays a chapped finger",
+"Upon her skinny lips. You must be women,",
+"And yet your beards forbid me to believe",
+"That you are."
+],
+"act-1:048": [
+"Speak, if you can: what are you?"
+],
+"act-1:049": [
+"All hail, Macbeth! Hail to you, thane of Glamis!"
+],
+"act-1:050": [
+"All hail, Macbeth! Hail to you, thane of Cawdor!"
+],
+"act-1:051": [
+"All hail, Macbeth, you shall be king in days to come!"
+],
+"act-1:052": [
+"Good sir, why do you flinch, and seem to fear",
+"Things that sound so fair? In the name of truth,",
+"Are you illusions, or are you really",
+"What you appear to be? My noble partner",
+"You greet with present honour and great predictions",
+"Of noble gains to come and hope of royalty,",
+"So that he seems entranced by it. To me you say nothing.",
+"If you can look into the seeds of time,",
+"And say which grain will grow and which will not,",
+"Speak then to me, who neither beg your favours",
+"Nor fear your hatred."
+],
+"act-1:053": [
+"Hail!"
+],
+"act-1:054": [
+"Hail!"
+],
+"act-1:055": [
+"Hail!"
+],
+"act-1:056": [
+"Lesser than Macbeth, and greater."
+],
+"act-1:057": [
+"Not so fortunate, yet far more fortunate."
+],
+"act-1:058": [
+"You shall father kings, though you will not be one:",
+"So all hail, Macbeth and Banquo!"
+],
+"act-1:059": [
+"Banquo and Macbeth, all hail!"
+],
+"act-1:060": [
+"Stay, you have told only part of it; tell me more.",
+"By my father Sinel’s death I know I am thane of Glamis;",
+"But how of Cawdor? The thane of Cawdor lives,",
+"A prosperous gentleman; and that I should be king",
+"Is no more within the reach of belief",
+"Than that I should be Cawdor. Tell me where",
+"You got this strange information, or why",
+"On this bleak, blighted heath you block our way",
+"With such prophetic greetings. Speak, I command you. <i><b>Witches</b> vanish.</i>"
+],
+"act-1:061": [
+"The earth has bubbles, as the water has,",
+"And these are some of them. Where have they vanished to?"
+],
+"act-1:062": [
+"Into the air; and what seemed solid flesh melted",
+"Like breath into the wind. I wish they had stayed!"
+],
+"act-1:063": [
+"Were the things we are speaking of really here?",
+"Or have we eaten of that root that drives men mad",
+"And takes the reason prisoner?"
+],
+"act-1:064": [
+"Your children shall be kings."
+],
+"act-1:065": [
+"You shall be king."
+],
+"act-1:066": [
+"And thane of Cawdor too: was that not how it went?"
+],
+"act-1:067": [
+"In those very words, to the very same tune. Who’s here?"
+],
+"act-1:069": [
+"The king has been glad to receive, Macbeth,",
+"The news of your victory; and when he reads of",
+"The risks you took yourself in the fight with the rebels,",
+"His wonder and his praise fight within him:",
+"To stand amazed, or to speak your praise. Left speechless by that,",
+"And looking over the rest of that same day,",
+"He finds you in the thick of the tough Norwegian ranks,",
+"Not in the least afraid of what you yourself were making:",
+"Strange and terrible shapes of death. As thick as hail",
+"Came messenger after messenger; and every one carried",
+"Praise of you for your great defence of his kingdom,",
+"And poured it out before him."
+],
+"act-1:070": [
+"We are sent",
+"To give you thanks from our royal master;",
+"Only to escort you into his presence,",
+"Not to pay you your reward."
+],
+"act-1:071": [
+"And, as a pledge of a greater honour to come,",
+"He told me to call you, in his name, thane of Cawdor:",
+"By that new title, hail, most worthy thane!",
+"For it is yours."
+],
+"act-1:072": [
+"What, can the devil speak the truth?"
+],
+"act-1:073": [
+"The thane of Cawdor lives: why do you dress me",
+"In borrowed robes?"
+],
+"act-1:074": [
+"The man who was the thane is still alive;",
+"But under sentence of death he holds that life",
+"Which he deserves to lose. Whether he was in league",
+"With the Norwegians, or supported the rebel",
+"With secret help and advantage, or whether with both",
+"He worked for his country’s ruin, I do not know;",
+"But treasons punishable by death, confessed and proved,",
+"Have brought him down."
+],
+"act-1:075": [
+"<i>Aside.</i> Glamis, and thane of Cawdor!",
+"The greatest is still to come. <i>To <b>Ross</b> and <b>Angus</b>.</i> Thanks for your trouble.",
+"<i>To <b>Banquo</b>.</i> Do you not hope your children shall be kings,",
+"When those who gave me the title of Cawdor",
+"Promised no less to them?"
+],
+"act-1:076": [
+"That, if you trust it fully,",
+"Might yet set you burning for the crown,",
+"On top of thane of Cawdor. But it is strange:",
+"And often, to lead us to our harm,",
+"The agents of darkness tell us truths,",
+"Win us over with small honest things, only to betray us",
+"In matters of the gravest importance.",
+"My friends, a word with you, please."
+],
+"act-1:077": [
+"<i>Aside.</i> Two truths are told,",
+"Like promising prologues to the swelling drama",
+"Whose theme is kingship.—I thank you, gentlemen.",
+"<i>Aside.</i> This supernatural temptation",
+"Cannot be evil, cannot be good. If evil,",
+"Why has it given me a foretaste of success,",
+"Beginning with a truth? I am thane of Cawdor.",
+"If good, why do I give way to that thought",
+"Whose horrid image makes my hair stand on end",
+"And makes my steady heart pound at my ribs,",
+"Against all that is natural? Real dangers before us",
+"Are less frightening than horrors we imagine.",
+"My thought, in which murder is still only a fantasy,",
+"So shakes my whole being that my power to act",
+"Is smothered by imaginings, and nothing is real to me",
+"But what is not."
+],
+"act-1:078": [
+"Look how our partner is lost in thought."
+],
+"act-1:079": [
+"<i>Aside.</i> If chance will have me king, why, chance may crown me,",
+"Without my lifting a hand."
+],
+"act-1:080": [
+"New honours come upon him",
+"Like new clothes: they do not fit the body’s shape",
+"Until we have worn them a while."
+],
+"act-1:081": [
+"<i>Aside.</i> Come what may,",
+"Time still runs on through the roughest day."
+],
+"act-1:082": [
+"Worthy Macbeth, we are waiting until you are ready."
+],
+"act-1:083": [
+"Forgive me: my dull brain was busy",
+"With things I had forgotten. Kind gentlemen, your efforts",
+"Are written down where every day I turn",
+"The page to read them. Let us go to the king.",
+"Think about what has happened, and, when there is more time,",
+"Having weighed it in the meantime, let us speak",
+"Our minds openly to each other."
+],
+"act-1:084": [
+"Very gladly."
+],
+"act-1:085": [
+"Till then, enough. Come, friends. <i>Exeunt.</i>"
+],
+"act-1:087": [
+"Has Cawdor been executed? Have",
+"Those charged with it not yet returned?"
+],
+"act-1:088": [
+"My lord,",
+"They have not yet come back. But I have spoken",
+"With a man who saw him die, who reported",
+"That he very openly confessed his treasons,",
+"Begged your highness’s pardon and showed",
+"A deep repentance. Nothing in his life",
+"Suited him so well as the way he left it; he died",
+"Like a man who had rehearsed his death,",
+"To throw away the dearest thing he owned",
+"As if it were a worthless trifle."
+],
+"act-1:089": [
+"There is no art",
+"That reads the mind’s true nature in the face:",
+"He was a gentleman on whom I built",
+"An absolute trust."
+],
+"act-1:091": [
+"O worthiest cousin!",
+"The sin of my ingratitude was just now",
+"Weighing on me. You are so far ahead",
+"That the swiftest wing of reward is too slow",
+"To catch up with you. I wish you had deserved less,",
+"So that I could have given thanks and payment",
+"In fair proportion! I have only this left to say:",
+"You are owed more than all I have could ever pay."
+],
+"act-1:092": [
+"The service and the loyalty I owe you",
+"Are their own reward in the doing. Your highness’s part",
+"Is to receive our duties; and our duties",
+"Are to your throne and state like children and servants,",
+"Who do only what they should when they do everything",
+"They can to protect your love and honour."
+],
+"act-1:093": [
+"Welcome here.",
+"I have begun to plant you, and will work",
+"To make you grow and flourish. Noble Banquo,",
+"You have deserved no less, and it must be known",
+"That you have done no less; let me embrace you",
+"And hold you to my heart."
+],
+"act-1:094": [
+"If I grow there,",
+"The harvest is your own."
+],
+"act-1:095": [
+"My joys are so plentiful,",
+"So wildly overflowing, that they try to hide",
+"In tears, like drops of sorrow. Sons, kinsmen, thanes,",
+"And you whose places are nearest to the throne, know",
+"That we name as heir to our kingdom",
+"Our eldest son, Malcolm, who from now on is called",
+"The Prince of Cumberland. Yet that honour must",
+"Not be given to him alone, with no others honoured:",
+"Signs of nobility, like stars, shall shine",
+"On all who deserve them. Now, on to your castle at Inverness,",
+"And put us deeper in your debt."
+],
+"act-1:096": [
+"Rest itself is hard work when it is not spent serving you.",
+"I’ll be the messenger myself, and gladden",
+"My wife’s ears with the news that you are coming;",
+"So I humbly take my leave."
+],
+"act-1:097": [
+"My worthy Cawdor!"
+],
+"act-1:098": [
+"<i>Aside.</i> The Prince of Cumberland! That is a step",
+"On which I must fall down, or else leap over it,",
+"For it lies in my way. Stars, hide your fires;",
+"Let not light see my black and deep desires:",
+"Let the eye not see what the hand does; yet let it come to be—",
+"The deed the eye will fear, once it is done, to see. <i>Exit.</i>"
+],
+"act-1:099": [
+"True, worthy Banquo; he is every bit that brave,",
+"And hearing him praised is food to me;",
+"It is a banquet to me. Let us follow him,",
+"Who has thoughtfully ridden ahead to prepare our welcome:",
+"He is a kinsman without equal. <i>Flourish. Exeunt.</i>"
+],
+"act-1:101": [
+"“They met me on the day of my victory; and I have learned from the most reliable source that they know more than any mortal can. When I burned with desire to question them further, they turned into air and vanished into it. While I stood amazed at the wonder of it, messengers came from the king and hailed me as ‘Thane of Cawdor’, the very title by which these weird sisters had greeted me before, when they also pointed me to the future with ‘Hail, king that shall be!’ I thought it right to tell you this, my dearest partner in greatness, so that you would not lose your share of the joy by not knowing what greatness is promised you. Keep it close to your heart, and farewell.”",
+"Glamis you are, and Cawdor; and you shall be",
+"What you are promised. Yet I fear your nature;",
+"It is too full of the milk of human kindness",
+"To take the shortest way. You want to be great;",
+"You are not without ambition, but you lack",
+"The ruthlessness that should go with it. What you want badly,",
+"You want to win virtuously; you would not cheat,",
+"And yet you want what must be wrongly won. You want, great Glamis,",
+"The thing that cries “This is what you must do, if you would have me;",
+"And it is a deed you are more afraid to do",
+"Than you would wish undone once done.” Hurry home,",
+"So I may pour my spirit into your ear,",
+"And with the boldness of my tongue beat down",
+"All that keeps you from the golden crown",
+"Which fate and supernatural help both seem",
+"To have set upon your head already."
+],
+"act-1:103": [
+"What is your news?"
+],
+"act-1:104": [
+"The king comes here tonight."
+],
+"act-1:105": [
+"You’re mad to say it!",
+"Is your master not with him? If it were so, he",
+"Would have sent word so we could prepare."
+],
+"act-1:106": [
+"If you please, it is true: our thane is coming.",
+"One of my fellow servants raced ahead of him,",
+"And, almost dead for lack of breath, had hardly enough",
+"To get his message out."
+],
+"act-1:107": [
+"Look after him;",
+"He brings great news. <i>Exit <b>Messenger</b>.</i>",
+"Even the raven is hoarse",
+"That croaks to announce Duncan’s fatal entrance",
+"Under my battlements. Come, you spirits",
+"That serve murderous thoughts, unsex me here,",
+"And fill me from head to toe, brim-full,",
+"With the most dreadful cruelty! Make my blood thick;",
+"Block every path by which pity could reach me,",
+"So that no natural pangs of conscience",
+"Shake my deadly purpose, or come between",
+"That purpose and the deed! Come to my woman’s breasts,",
+"And turn my milk to bitter bile, you spirits of murder,",
+"Wherever in your invisible forms",
+"You wait to aid nature’s evils! Come, thick night,",
+"And shroud yourself in the blackest smoke of hell,",
+"So that my sharp knife may not see the wound it makes,",
+"Nor heaven peep through the blanket of the dark",
+"To cry “Stop, stop!”"
+],
+"act-1:109": [
+"Great Glamis! Worthy Cawdor!",
+"Greater than both, by the “All hail” still to come!",
+"Your letter has carried me beyond",
+"This unknowing present, and I feel now",
+"The future in this very instant."
+],
+"act-1:110": [
+"My dearest love,",
+"Duncan comes here tonight."
+],
+"act-1:111": [
+"And when does he leave?"
+],
+"act-1:112": [
+"Tomorrow, so he intends."
+],
+"act-1:113": [
+"O, never",
+"Shall the sun see that tomorrow!",
+"Your face, my thane, is like a book where people",
+"Can read strange things. To deceive the world,",
+"Look as the world expects: carry welcome in your eye,",
+"Your hand, your tongue. Look like the innocent flower,",
+"But be the serpent under it. The man who is coming",
+"Must be taken care of; and you shall put",
+"This night’s great business into my hands,",
+"Which shall, for all our nights and days to come,",
+"Give us alone a king’s power and mastery."
+],
+"act-1:114": [
+"We will speak further."
+],
+"act-1:115": [
+"Only keep your face clear;",
+"To change expression always betrays fear:",
+"Leave all the rest to me. <i>Exeunt.</i>"
+],
+"act-1:117": [
+"This castle stands in a pleasant spot; the air,",
+"Fresh and sweet, pleases",
+"Our soothed senses."
+],
+"act-1:118": [
+"This summer guest,",
+"The martin that nests in churches, proves,",
+"By building his beloved nests here, that heaven’s breath",
+"Smells invitingly here. There is no jutting ledge, no frieze,",
+"Buttress, or handy corner where this bird",
+"Has not hung his bed, a cradle for his young.",
+"Where they most breed and gather, I have noticed,",
+"The air is soft and pure."
+],
+"act-1:120": [
+"See, see, our honoured hostess!",
+"The love that follows us is sometimes a nuisance to us,",
+"Yet we still give thanks for it as love. So let me teach you",
+"To ask God to reward us for the trouble we give you,",
+"And to thank us for putting you to it."
+],
+"act-1:121": [
+"All our service,",
+"Done twice over in every part, and then doubled again,",
+"Would be a poor and feeble thing to set",
+"Against those honours, deep and broad, with which",
+"Your majesty loads our house. For those you gave before,",
+"And the new titles heaped on top of them,",
+"We remain bound to pray for you, like hermits."
+],
+"act-1:122": [
+"Where’s the thane of Cawdor?",
+"We chased close at his heels, and meant",
+"To get here first and prepare for him; but he rides well,",
+"And his great love, sharp as his spur, has helped him",
+"Reach his home before us. Fair and noble hostess,",
+"We are your guest tonight."
+],
+"act-1:123": [
+"Your servants always",
+"Hold their households, themselves, and all they own, as a loan from you,",
+"Ready to account for it whenever your highness pleases,",
+"And always to give back what is yours."
+],
+"act-1:124": [
+"Give me your hand;",
+"Lead me to my host: we love him dearly,",
+"And shall continue to show him our favour.",
+"With your permission, hostess. <i>Exeunt.</i>"
+],
+"act-1:126": [
+"If it were finished once the deed is done, then it would be best",
+"To do it quickly. If the murder could trap",
+"Every consequence in a net, and Duncan’s death",
+"Bring me success; if this one blow could be",
+"The be-all and the end-all of it, here—",
+"Here, on this narrow sandbank in the sea of time—",
+"We’d risk the life to come. But in these cases",
+"We are still judged here on earth: we only teach",
+"Lessons in bloodshed, which, once taught, return",
+"To plague the teacher. This even-handed justice",
+"Raises the poisoned cup that we have mixed",
+"To our own lips. He is here in double trust:",
+"First, I am his kinsman and his subject,",
+"Both strong reasons against the deed; then, I am his host,",
+"Who should shut the door against his murderer,",
+"Not carry the knife myself. Besides, this Duncan",
+"Has used his powers so gently, has been",
+"So blameless in his great office, that his virtues",
+"Will plead like angels, with voices like trumpets, against",
+"The deep damnation of his murder;",
+"And pity, like a naked newborn babe",
+"Riding the storm wind, or heaven’s cherubs, mounted",
+"On the invisible steeds of the air,",
+"Shall blow the horrid deed into every eye,",
+"Until tears drown the wind. I have no spur",
+"To prick the sides of my purpose, only",
+"Vaulting ambition, which leaps too high",
+"And falls on the other side."
+],
+"act-1:128": [
+"Well? What news?"
+],
+"act-1:129": [
+"He has almost finished supper. Why have you left the room?"
+],
+"act-1:130": [
+"Has he asked for me?"
+],
+"act-1:131": [
+"Don’t you know he has?"
+],
+"act-1:132": [
+"We will go no further with this business.",
+"He has honoured me lately; and I have earned",
+"Golden opinions from all sorts of people,",
+"Which should be worn now, while they are new and shining,",
+"Not thrown aside so soon."
+],
+"act-1:133": [
+"Was the hope drunk",
+"That you dressed yourself in? Has it slept since,",
+"And does it wake now, looking so green and sickly",
+"At what it did so boldly? From this moment",
+"That is how I’ll value your love too. Are you afraid",
+"To be the same man in action and courage",
+"As you are in desire? Would you have the crown,",
+"Which you count the greatest prize in life,",
+"And yet live a coward in your own eyes,",
+"Letting “I dare not” always follow “I would,”",
+"Like the cat in the proverb, who wanted fish but not wet paws?"
+],
+"act-1:134": [
+"Please, no more:",
+"I dare do all that is fitting for a man;",
+"Whoever dares do more is no man at all."
+],
+"act-1:135": [
+"What beast was it, then,",
+"That made you reveal this plan to me?",
+"When you dared to do it, then you were a man;",
+"And by being more than what you were, you would",
+"Be so much more the man. Neither time nor place",
+"Was right then, and yet you wanted to make them right:",
+"Now they have made themselves, and their very rightness",
+"Unmakes you. I have nursed a child, and know",
+"How tender it is to love the babe that feeds at my breast:",
+"I would, while it was smiling in my face,",
+"Have pulled my nipple from its toothless gums",
+"And dashed its brains out, if I had sworn as you",
+"Have sworn to do this."
+],
+"act-1:136": [
+"If we should fail?"
+],
+"act-1:137": [
+"We fail!",
+"Only screw your courage tight, to the sticking-place,",
+"And we’ll not fail. When Duncan is asleep—",
+"And his day’s hard journey will all the more",
+"Soundly invite him to it—his two chamber guards",
+"I will so overpower with wine and drinking",
+"That memory, the watchman of the brain,",
+"Will be mere fumes, and the vessel that holds their reason",
+"Only a flask full of vapour. When in pig-like sleep",
+"Their drink-soaked bodies lie as if dead,",
+"What cannot you and I do to",
+"The unguarded Duncan? What can we not blame on",
+"His wine-soaked officers, who shall bear the guilt",
+"Of our great murder?"
+],
+"act-1:138": [
+"Give birth to sons only;",
+"For your fearless spirit should produce",
+"Nothing but males. Will it not be believed,",
+"When we have smeared with blood those two sleepers",
+"In his own bedchamber, and used their very daggers,",
+"That they have done it?"
+],
+"act-1:139": [
+"Who will dare believe otherwise,",
+"When we make our grief and wailing roar",
+"Over his death?"
+],
+"act-1:140": [
+"I am decided, and I strain",
+"Every muscle of my body to this terrible deed.",
+"Come, and fool the world with the fairest show:",
+"A false face must hide what the false heart does know. <i>Exeunt.</i>"
+],
+"act-2:002": [
+"How late is it, boy?"
+],
+"act-2:003": [
+"The moon has set; I have not heard the clock strike."
+],
+"act-2:004": [
+"And the moon sets at twelve."
+],
+"act-2:005": [
+"I take it, it’s later than that, sir."
+],
+"act-2:006": [
+"Here, take my sword. Heaven is saving on light tonight;",
+"Its candles, the stars, are all out. Take this as well.",
+"A heavy sleepiness weighs on me like lead,",
+"And yet I do not want to sleep. Merciful powers,",
+"Hold back in me the cursed thoughts that our nature",
+"Gives in to when we sleep!"
+],
+"act-2:008": [
+"Give me my sword.",
+"Who’s there?"
+],
+"act-2:009": [
+"A friend."
+],
+"act-2:010": [
+"What, sir, not yet in bed? The king’s asleep.",
+"He has been in unusually good spirits, and",
+"Has sent generous gifts to your servants’ quarters.",
+"With this diamond he greets your wife,",
+"Calling her his most kind hostess; and he has ended the day",
+"Content beyond all measure."
+],
+"act-2:011": [
+"Since we were unprepared for him,",
+"Our wish to welcome him well was limited by what we lacked;",
+"Otherwise we would have done far more."
+],
+"act-2:012": [
+"All’s well.",
+"I dreamt last night of the three weird sisters.",
+"For you, part of what they said has come true."
+],
+"act-2:013": [
+"I don’t think about them.",
+"Still, when we can find an hour to spare,",
+"We could spend it talking over that business,",
+"If you would give me the time."
+],
+"act-2:014": [
+"Whenever suits you best."
+],
+"act-2:015": [
+"If you will stand with me, when the time comes,",
+"It will bring you honour."
+],
+"act-2:016": [
+"So long as I lose no honour",
+"In trying to gain more, but still keep",
+"My conscience clean and my loyalty to the king unstained,",
+"I will listen to your advice."
+],
+"act-2:017": [
+"Sleep well in the meantime!"
+],
+"act-2:018": [
+"Thank you, sir: the same to you! <i>Exeunt <b>Banquo</b> and <b>Fleance</b>.</i>"
+],
+"act-2:019": [
+"Go tell your mistress, when my drink is ready,",
+"To ring the bell. Then get to bed. <i>Exit Servant.</i>",
+"Is this a dagger which I see before me,",
+"The handle toward my hand? Come, let me clutch you.",
+"I cannot grasp you, and yet I see you still.",
+"Deadly vision, can you not be",
+"Touched as well as seen? Or are you only",
+"A dagger of the mind, a false creation,",
+"Rising from a fevered brain?",
+"I see you still, looking as solid",
+"As this one which I now draw.",
+"You lead me the way that I was already going,",
+"And a dagger like you is just what I meant to use.",
+"My eyes are either the fools of my other senses,",
+"Or else worth all the rest of them. I see you still,",
+"And on your blade and handle thick drops of blood,",
+"Which were not there before. There’s no such thing.",
+"It is the bloody deed I plan that takes this shape",
+"Before my eyes. Now over half the world",
+"Nature seems dead, and wicked dreams deceive",
+"The sleeper behind his bed-curtains; witches celebrate",
+"The rites of pale Hecate, their goddess; and withered Murder,",
+"Roused by his sentinel, the wolf,",
+"Whose howl tells him the hour, with this stealthy pace,",
+"Like the rapist Tarquin, striding silently, towards his goal",
+"Moves like a ghost. You sure and solid earth,",
+"Do not hear my steps, or which way they walk, for fear",
+"Your very stones will chatter of where I am,",
+"And break the dreadful silence of this moment,",
+"Which fits what I must do. While I make threats, he lives:",
+"Talk only cools the heat of deeds with its cold breath. <i>A bell rings.</i>",
+"I go, and it is done; the bell invites me.",
+"Do not hear it, Duncan; for it is a death knell",
+"That summons you to heaven or to hell. <i>Exit.</i>"
+],
+"act-2:021": [
+"The drink that has made them drunk has made me bold;",
+"What has put them out has set me on fire. Listen! Quiet!",
+"It was the owl that shrieked, death’s own bellman,",
+"Who gives the grimmest good-night. Macbeth is doing it now.",
+"The doors are open, and the drunken, overfed servants",
+"Make a mockery of their guard duty with snores. I have drugged their bedtime drinks,",
+"So that death and life fight over them,",
+"Whether they live or die."
+],
+"act-2:022": [
+"<i>Within.</i> Who’s there? Ho, there!"
+],
+"act-2:023": [
+"Oh no, I am afraid they have woken up,",
+"And it is not done. To attempt it and not do the deed",
+"Is what ruins us. Listen! I laid their daggers ready;",
+"He could not miss them. Had he not looked like",
+"My father as he slept, I would have done it myself."
+],
+"act-2:025": [
+"My husband!"
+],
+"act-2:026": [
+"I have done the deed. Did you not hear a noise?"
+],
+"act-2:027": [
+"I heard the owl scream and the crickets cry.",
+"Did you not speak?"
+],
+"act-2:028": [
+"When?"
+],
+"act-2:029": [
+"Now."
+],
+"act-2:030": [
+"As I came down?"
+],
+"act-2:031": [
+"Yes."
+],
+"act-2:032": [
+"Listen!",
+"Who sleeps in the second bedroom?"
+],
+"act-2:033": [
+"Donalbain."
+],
+"act-2:034": [
+"This is a sorry sight. <i>Looking on his hands.</i>"
+],
+"act-2:035": [
+"A foolish thought, to call it a sorry sight."
+],
+"act-2:036": [
+"One of them laughed in his sleep, and one cried “Murder!”",
+"So that they woke each other. I stood and heard them.",
+"But they said their prayers, and settled down",
+"To sleep again."
+],
+"act-2:037": [
+"Two are sleeping in the same room."
+],
+"act-2:038": [
+"One cried “God bless us!” and the other “Amen,”",
+"As if they had seen me with these executioner’s hands.",
+"Hearing their fear, I could not say “Amen”",
+"When they said “God bless us!”"
+],
+"act-2:039": [
+"Do not think about it so deeply."
+],
+"act-2:040": [
+"But why could I not say “Amen”?",
+"I needed a blessing most of all, and “Amen”",
+"Stuck in my throat."
+],
+"act-2:041": [
+"Deeds like these must not be thought about",
+"In this way; if we do, it will drive us mad."
+],
+"act-2:042": [
+"I thought I heard a voice cry “Sleep no more!",
+"Macbeth is murdering sleep”—innocent sleep,",
+"Sleep that knits up the tangled threads of worry,",
+"The death of each day’s life, a bath after hard labour,",
+"Balm for hurt minds, the main course of nature’s meal,",
+"The chief nourishment in life’s feast—"
+],
+"act-2:043": [
+"What do you mean?"
+],
+"act-2:044": [
+"Still it cried “Sleep no more!” to all the house:",
+"“Glamis has murdered sleep, and therefore Cawdor",
+"Shall sleep no more; Macbeth shall sleep no more.”"
+],
+"act-2:045": [
+"Who was it that cried out like that? Why, worthy thane,",
+"You weaken your noble strength when you think",
+"So feverishly about things. Go and get some water,",
+"And wash this filthy evidence from your hand.",
+"Why did you bring these daggers from the place?",
+"They must stay there. Go, carry them back, and smear",
+"The sleeping servants with blood."
+],
+"act-2:046": [
+"I won’t go back.",
+"I am afraid to think about what I have done;",
+"I dare not look at it again."
+],
+"act-2:047": [
+"So weak of will!",
+"Give me the daggers. The sleeping and the dead",
+"Are no more than pictures; only a child’s eye",
+"Fears a painted devil. If he is still bleeding,",
+"I’ll gild the servants’ faces with his blood,",
+"For the guilt must seem to be theirs. <i>Exit. Knocking within.</i>"
+],
+"act-2:048": [
+"Where is that knocking coming from?",
+"What is wrong with me, when every noise terrifies me?",
+"What hands are these? Ha! They tear out my eyes.",
+"Will all the sea-god Neptune’s great ocean wash this blood",
+"Clean from my hand? No, this hand of mine would sooner",
+"Stain the countless seas blood-red,",
+"Turning all the green to red."
+],
+"act-2:050": [
+"My hands are the same colour as yours, but I would be ashamed",
+"To have a heart as white and cowardly as yours. <i>Knocking within.</i> I hear knocking",
+"At the south entrance. Let us go to our bedroom.",
+"A little water washes us clean of this deed:",
+"See how easy it is, then! Your nerve",
+"Has deserted you. <i>Knocking within.</i> Listen! More knocking.",
+"Put on your nightgown, in case we are called for",
+"And it shows that we have been awake. Do not stay lost",
+"So miserably in your thoughts."
+],
+"act-2:051": [
+"To face what I have done, I would be better off not knowing myself. <i>Knocking within.</i>",
+"Wake Duncan with your knocking! I wish you could! <i>Exeunt.</i>"
+],
+"act-2:053": [
+"Now that’s what I call knocking! If a man were gatekeeper of hell, he’d be worn out turning the key. <i>Knocking within.</i> Knock, knock, knock! Who’s there, in the devil Beelzebub’s name? Here’s a farmer who hoarded his grain and hanged himself when a good harvest brought the prices down: you’ve come at the right time; bring plenty of handkerchiefs; you’ll sweat for it here. <i>Knocking within.</i> Knock, knock! Who’s there, in the other devil’s name? Well, here’s an equivocator, a man of slippery half-truths, who could swear an oath on either side of the scales against the other; who committed plenty of treason in God’s name, yet could not talk his way into heaven: oh, come in, equivocator. <i>Knocking within.</i> Knock, knock, knock! Who’s there? Well, here’s an English tailor, sent here for stealing cloth while making tight French breeches: come in, tailor; here you can heat your pressing iron. <i>Knocking within.</i> Knock, knock; never any peace! Who are you? But this place is too cold for hell. I’ll play the devil’s gatekeeper no longer: I had meant to let in someone from every profession that takes the flowery path to the everlasting bonfire. <i>Knocking within.</i> Coming, coming! Please, don’t forget to tip the porter. <i>Opens the gate.</i>"
+],
+"act-2:055": [
+"Was it so late, friend, when you went to bed,",
+"That you are lying in so late?"
+],
+"act-2:056": [
+"Truly, sir, we were drinking and making merry until the second cockcrow; and drink, sir, is a great provoker of three things."
+],
+"act-2:057": [
+"What three things does drink especially provoke?"
+],
+"act-2:058": [
+"Why, sir, a red nose, sleep, and urine. Lust, sir, it provokes and un-provokes: it stirs up the desire, but it takes away the performance. So heavy drinking may be called an equivocator, a double-dealer, with lust: it makes him, and it ruins him; it eggs him on, and it puts him off; it encourages him, and disheartens him; makes him stand up, and not stand up; in the end, it tricks him into a sleep and, having laid him out flat with its lies, leaves him."
+],
+"act-2:059": [
+"I think drink laid you out flat last night."
+],
+"act-2:060": [
+"That it did, sir, it went straight for my throat. But I paid him back for it; and, I think, being too strong for him, though he took my legs out from under me for a while, I still managed to heave him off."
+],
+"act-2:061": [
+"Is your master up?"
+],
+"act-2:063": [
+"Our knocking has woken him; here he comes."
+],
+"act-2:064": [
+"Good morning, noble sir."
+],
+"act-2:065": [
+"Good morning to you both."
+],
+"act-2:066": [
+"Is the king awake, worthy thane?"
+],
+"act-2:067": [
+"Not yet."
+],
+"act-2:068": [
+"He ordered me to call on him early;",
+"I have almost missed the time."
+],
+"act-2:069": [
+"I’ll take you to him."
+],
+"act-2:070": [
+"I know this is a trouble you are glad to take,",
+"But it is a trouble all the same."
+],
+"act-2:071": [
+"The work we enjoy cures its own pain.",
+"This is the door."
+],
+"act-2:072": [
+"I’ll be so bold as to call on him,",
+"For that is my appointed duty. <i>Exit.</i>"
+],
+"act-2:073": [
+"Is the king leaving today?"
+],
+"act-2:074": [
+"He is—or so he arranged."
+],
+"act-2:075": [
+"The night has been wild. Where we slept,",
+"Our chimneys were blown down; and, people say,",
+"Wailing was heard in the air, strange screams of death,",
+"And voices prophesying in terrifying tones",
+"Of fearful turmoil and chaotic events",
+"Newly hatched for these sorrowful times. The owl, bird of darkness,",
+"Shrieked the whole night long. Some say the earth",
+"Was feverish and shook."
+],
+"act-2:076": [
+"It was a rough night."
+],
+"act-2:077": [
+"In my young life I cannot remember",
+"Another like it."
+],
+"act-2:079": [
+"O horror, horror, horror! Neither tongue nor heart",
+"Can grasp you or put a name to you!"
+],
+"act-2:080": [
+"What’s the matter?"
+],
+"act-2:081": [
+"Chaos has now made its masterpiece!",
+"Most unholy murder has broken open",
+"The Lord’s anointed temple, the king’s body, and stolen from it",
+"The life of the building!"
+],
+"act-2:082": [
+"What are you saying? The life?"
+],
+"act-2:083": [
+"Do you mean his majesty?"
+],
+"act-2:084": [
+"Go to his chamber, and let your eyes be destroyed",
+"By a sight to turn you to stone, a new Gorgon. Do not ask me to speak;",
+"See, and then speak yourselves. <i>Exeunt <b>Macbeth</b> and <b>Lennox</b>.</i> Awake, awake!",
+"Ring the alarm bell. Murder and treason!",
+"Banquo and Donalbain! Malcolm! Awake!",
+"Shake off this soft sleep, which only imitates death,",
+"And look on death itself! Up, up, and see",
+"A picture of Judgement Day! Malcolm! Banquo!",
+"Rise up as if from your graves, and walk like ghosts,",
+"To match this scene of horror! Ring the bell. <i>Bell rings.</i>"
+],
+"act-2:086": [
+"What is going on,",
+"That such a hideous trumpet call summons",
+"The sleepers of the house to gather? Speak, speak!"
+],
+"act-2:087": [
+"O gentle lady,",
+"It is not for you to hear what I could tell you:",
+"To repeat it in a woman’s ear",
+"Would kill her as she heard it."
+],
+"act-2:089": [
+"O Banquo, Banquo,",
+"Our royal master’s murdered!"
+],
+"act-2:090": [
+"Woe, alas!",
+"What, in our house?"
+],
+"act-2:091": [
+"It would be too cruel anywhere.",
+"Dear Duff, I beg you, take it back,",
+"And say it is not so."
+],
+"act-2:093": [
+"Had I only died an hour before this happened,",
+"I would have lived a blessed life; for, from this moment,",
+"There is nothing worth caring about in human life:",
+"Everything is a mere toy. Honour and grace are dead;",
+"The wine of life has been poured out, and only the dregs",
+"Are left for this world, this wine-cellar, to boast of."
+],
+"act-2:095": [
+"What is wrong?"
+],
+"act-2:096": [
+"You are, and you do not know it:",
+"The spring, the head, the fountain of your family’s blood",
+"Has stopped flowing; its very source is stopped."
+],
+"act-2:097": [
+"Your royal father’s murdered."
+],
+"act-2:098": [
+"Oh, by whom?"
+],
+"act-2:099": [
+"His own chamber servants, it seems, had done it:",
+"Their hands and faces were all marked with blood, like badges;",
+"So were their daggers, which we found unwiped",
+"On their pillows.",
+"They stared, and were dazed and confused; no man’s life",
+"Should have been trusted to them."
+],
+"act-2:100": [
+"Oh, and yet I regret the fury",
+"That made me kill them."
+],
+"act-2:101": [
+"Why did you do that?"
+],
+"act-2:102": [
+"Who can be wise and shocked, calm and furious,",
+"Loyal and detached, all at the same moment? No man.",
+"The rush of my violent love",
+"Outran my reason, which would have made me pause. Here lay Duncan,",
+"His silver skin laced with his golden blood;",
+"And his gashed wounds looked like a breach in nature’s wall",
+"Where ruin could pour in and destroy; there, the murderers,",
+"Soaked in the red of their trade, their daggers",
+"Indecently clothed in gore. Who could hold back,",
+"If he had a heart to love, and in that heart",
+"The courage to show his love?"
+],
+"act-2:103": [
+"Help me out of here!"
+],
+"act-2:104": [
+"Look after the lady."
+],
+"act-2:105": [
+"<i>Aside to <b>Donalbain</b>.</i> Why do we stay silent,",
+"When this matter concerns us more than anyone?"
+],
+"act-2:106": [
+"<i>Aside to <b>Malcolm</b>.</i> What can we say here, where our doom,",
+"Hidden in some tiny hole, may rush out and seize us?",
+"Let’s get away;",
+"Our tears are not ready to flow yet."
+],
+"act-2:107": [
+"<i>Aside to <b>Donalbain</b>.</i> Nor is our deep grief",
+"Ready yet to turn into action."
+],
+"act-2:108": [
+"Look after the lady. <i><b>Lady Macbeth</b> is carried out.</i>",
+"And when we have covered our half-dressed bodies,",
+"Which suffer in this cold, let us meet",
+"And look into this most bloody piece of work,",
+"To understand it better. Fears and doubts shake us.",
+"I place myself in the great hand of God, and from there",
+"I will fight against the hidden purpose, not yet revealed,",
+"Of this treasonous malice."
+],
+"act-2:109": [
+"And so do I."
+],
+"act-2:110": [
+"So do we all."
+],
+"act-2:111": [
+"Let us quickly get dressed and ready ourselves like men,",
+"And meet in the hall together."
+],
+"act-2:112": [
+"Agreed. <i>Exeunt all but <b>Malcolm</b> and <b>Donalbain</b>.</i>"
+],
+"act-2:113": [
+"What will you do? Let’s not stay among them.",
+"To put on a grief he does not feel is a task",
+"The false man finds easy. I’ll go to England."
+],
+"act-2:114": [
+"And I to Ireland; taking separate paths",
+"Will keep us both safer. Where we are now,",
+"There are daggers in men’s smiles: the closer the blood relative,",
+"The more likely he is to shed our blood."
+],
+"act-2:115": [
+"This murderous arrow that’s been shot",
+"Has not yet landed, and our safest course",
+"Is to keep out of its path. So, to our horses;",
+"And let us not be fussy about polite goodbyes,",
+"But slip away. There’s nothing wrong in the theft",
+"Of stealing yourself away, when there’s no mercy left. <i>Exeunt.</i>"
+],
+"act-2:117": [
+"I can remember seventy years well,",
+"And in the course of that time I have seen",
+"Dreadful hours and strange things; but this terrible night",
+"Has made everything I knew before seem trivial."
+],
+"act-2:118": [
+"Ah, good old father,",
+"You see how the heavens, as if troubled by man’s deed,",
+"Threaten the bloody stage he acts on. By the clock it is day,",
+"And yet dark night strangles the sun, that travelling lamp.",
+"Is it because night is stronger, or because day is ashamed,",
+"That darkness buries the face of the earth,",
+"When living light should be kissing it?"
+],
+"act-2:119": [
+"It is unnatural,",
+"Just like the deed that has been done. Last Tuesday,",
+"A falcon, circling proudly at the top of her flight,",
+"Was attacked and killed by an owl that hunts mice."
+],
+"act-2:120": [
+"And Duncan’s horses—a thing most strange, yet certain—",
+"Beautiful and swift, the finest of their breed,",
+"Turned wild, broke out of their stalls, and bolted,",
+"Refusing all obedience, as if they meant to make",
+"War on mankind."
+],
+"act-2:121": [
+"It is said they ate each other."
+],
+"act-2:122": [
+"They did, to the astonishment of my own eyes,",
+"Which saw it happen. Here comes the good Macduff."
+],
+"act-2:124": [
+"How are things going now, sir?"
+],
+"act-2:125": [
+"Why, can you not see?"
+],
+"act-2:126": [
+"Is it known who did this worse-than-bloody deed?"
+],
+"act-2:127": [
+"The men Macbeth has killed."
+],
+"act-2:128": [
+"What a terrible day!",
+"What good could they hope to get from it?"
+],
+"act-2:129": [
+"They were bribed to do it.",
+"Malcolm and Donalbain, the king’s two sons,",
+"Have slipped away and fled, which throws on them",
+"Suspicion of the deed."
+],
+"act-2:130": [
+"Against nature again!",
+"Wasteful ambition, that will greedily devour",
+"The very source of your own life! Then it is most likely",
+"The crown will pass to Macbeth."
+],
+"act-2:131": [
+"He has already been chosen, and has gone to Scone",
+"To be crowned."
+],
+"act-2:132": [
+"Where is Duncan’s body?"
+],
+"act-2:133": [
+"Carried to Colmekill,",
+"The sacred tomb of the kings before him",
+"And guardian of their bones."
+],
+"act-2:134": [
+"Will you go to Scone?"
+],
+"act-2:135": [
+"No, cousin, I’ll go to Fife."
+],
+"act-2:136": [
+"Well, I will go to Scone."
+],
+"act-2:137": [
+"Well, I hope you see things done well there. Farewell!",
+"I fear our old robes may fit us better than our new ones!"
+],
+"act-2:138": [
+"Farewell, father."
+],
+"act-2:139": [
+"God’s blessing go with you, and with those",
+"Who would make good of bad, and friends of foes! <i>Exeunt.</i>"
+],
+"act-3:002": [
+"You have it all now: king, Cawdor, Glamis, everything,",
+"Just as the weird women promised; and I fear",
+"You played a very foul game to win it. Yet it was said",
+"The crown would not pass down to your descendants,",
+"But that I myself would be the root and father",
+"Of many kings. If they can speak the truth—",
+"As their words have so brightly come true for you, Macbeth—",
+"Then, judging by the promises they kept to you,",
+"Why should they not be my prophets as well,",
+"And give me cause to hope? But hush! No more."
+],
+"act-3:004": [
+"Here’s our chief guest."
+],
+"act-3:005": [
+"If he had been forgotten,",
+"It would have left a gap in our great feast,",
+"And altogether improper."
+],
+"act-3:006": [
+"Tonight we are holding a state banquet, sir,",
+"And I request your presence."
+],
+"act-3:007": [
+"Your highness need only",
+"Command me; my duty is tied to your commands",
+"By a knot that can never be undone,",
+"Bound forever."
+],
+"act-3:008": [
+"Are you riding this afternoon?"
+],
+"act-3:009": [
+"Yes, my good lord."
+],
+"act-3:010": [
+"Otherwise we would have wanted your good advice,",
+"Which has always been both wise and profitable,",
+"In today’s council; but we’ll hear it tomorrow.",
+"Are you riding far?"
+],
+"act-3:011": [
+"As far, my lord, as will fill up the time",
+"Between now and supper. Unless my horse is faster than I expect,",
+"I shall have to borrow from the night",
+"An hour or two of darkness."
+],
+"act-3:012": [
+"Do not miss our feast."
+],
+"act-3:013": [
+"My lord, I will not."
+],
+"act-3:014": [
+"We hear our bloodstained cousins have taken refuge",
+"In England and in Ireland, not confessing",
+"Their cruel murder of their father, and filling their listeners",
+"With strange lies. But more of that tomorrow,",
+"When we shall also have matters of state",
+"That need us both. Hurry to your horse: farewell,",
+"Till you return tonight. Is Fleance going with you?"
+],
+"act-3:015": [
+"Yes, my good lord. It is time we were going."
+],
+"act-3:016": [
+"I wish your horses swift and sure of foot;",
+"And so I entrust you to their backs.",
+"Farewell. <i>Exit <b>Banquo</b>.</i>",
+"Let every man do as he pleases with his time",
+"Till seven tonight. To make your company",
+"All the more welcome then, we will remain",
+"Alone till supper-time. Until then, God be with you! <i>Exeunt all but <b>Macbeth</b>, and an <b>Attendant</b>.</i>",
+"You there, a word with you: are those men waiting",
+"For our orders?"
+],
+"act-3:017": [
+"They are, my lord, outside the palace gate."
+],
+"act-3:018": [
+"Bring them before us. <i>Exit <b>Attendant</b>.</i> To be king is nothing,",
+"Unless I am safely king. My fears of Banquo",
+"Run deep; and in his kingly nature",
+"There reigns something to be feared. He dares a great deal;",
+"And, on top of that fearless spirit of his,",
+"He has a wisdom that guides his courage",
+"To act in safety. There is no one but him",
+"Whose existence I fear; and beside him",
+"My guardian spirit is cowed, just as, they say,",
+"Mark Antony’s spirit was by Caesar. He scolded the sisters",
+"When they first gave me the title of king,",
+"And ordered them to speak to him; then, like prophets,",
+"They hailed him father to a line of kings.",
+"On my head they placed a crown that bears no fruit,",
+"And put a barren sceptre in my grip,",
+"To be wrenched away by a hand not of my bloodline,",
+"With no son of mine to succeed me. If that is so,",
+"It is for Banquo’s children that I have defiled my mind;",
+"For them I have murdered the gracious Duncan;",
+"Poured bitterness into the cup of my peace",
+"Only for them; and my immortal soul, my jewel,",
+"I have given to the devil, the enemy of all mankind,",
+"To make them kings — the seed of Banquo kings!",
+"Rather than that, let fate come into the arena",
+"And fight me to the death! Who’s there?"
+],
+"act-3:020": [
+"Now go to the door, and stay there till we call. <i>Exit <b>Attendant</b>.</i>",
+"Was it not yesterday we spoke together?"
+],
+"act-3:021": [
+"It was, if it please your highness."
+],
+"act-3:022": [
+"Well then, now",
+"Have you thought over what I said? Understand",
+"That it was he who in times past kept you",
+"So down on your luck, though you believed it was",
+"I, who was innocent. I proved this to you",
+"At our last meeting; I went through the evidence with you:",
+"How you were tricked, how thwarted, what tools were used,",
+"Who worked with them, and everything else that would",
+"Tell even a half-wit or a crazed mind:",
+"“Banquo did this.”"
+],
+"act-3:023": [
+"You made it known to us."
+],
+"act-3:024": [
+"I did; and I went further, which is now",
+"The point of this second meeting. Do you find",
+"Patience so strong in your nature",
+"That you can let this go? Are you so devoutly Christian",
+"That you will pray for this good man and his children,",
+"Whose heavy hand has bent you towards the grave",
+"And made beggars of your families forever?"
+],
+"act-3:025": [
+"We are men, my liege."
+],
+"act-3:026": [
+"Yes, in the general list you count as men;",
+"As hounds and greyhounds, mongrels, spaniels, curs,",
+"Shaggy lapdogs, water-dogs and half-wolves are all called",
+"By the one name of dogs. But the list that ranks their worth",
+"Distinguishes the swift, the slow, the cunning,",
+"The watchdog, the hunter, each one",
+"According to the gift that generous nature",
+"Has placed in him, by which he earns",
+"A special title of his own, beyond the list",
+"That writes them all down alike. And so with men.",
+"Now, if you have a place in that ranking,",
+"And not in the lowest rank of manhood, say so;",
+"And I will confide to you a piece of business",
+"Which, carried out, removes your enemy,",
+"And binds you to my heart and my love;",
+"For I am only sickly in health while he lives,",
+"But would be in perfect health if he were dead."
+],
+"act-3:027": [
+"I am a man, my liege,",
+"Whom the vile blows and beatings of the world",
+"Have so enraged that I do not care what",
+"I do to spite the world."
+],
+"act-3:028": [
+"And I am another,",
+"So worn out by disasters, so battered by fortune,",
+"That I would stake my life on any chance",
+"To make it better or be rid of it."
+],
+"act-3:029": [
+"Both of you",
+"Know Banquo was your enemy."
+],
+"act-3:030": [
+"True, my lord."
+],
+"act-3:031": [
+"He is mine too; and at such deadly close quarters",
+"That every minute he lives is a sword-thrust",
+"Aimed at my very heart. And though I could",
+"Use my power openly to sweep him from my sight",
+"And justify it simply as my will, yet I must not,",
+"Because of certain friends who are both his and mine,",
+"Whose love I cannot afford to lose; instead I must mourn the fall",
+"Of the man I myself struck down. And that is why",
+"I come to you to win your help,",
+"Hiding the business from the public eye",
+"For various weighty reasons."
+],
+"act-3:032": [
+"We shall, my lord,",
+"Do what you command us."
+],
+"act-3:033": [
+"Though our lives—"
+],
+"act-3:034": [
+"Your courage shines through you. Within the hour at most",
+"I will tell you where to station yourselves,",
+"And let you know the exact and best time for it,",
+"The very moment; for it must be done tonight,",
+"And some distance from the palace; always remembering",
+"That I must be kept clear of suspicion. And with him—",
+"To leave no loose ends or bungling in the work—",
+"His son Fleance, who rides with him,",
+"And whose removal matters no less to me",
+"Than his father’s, must share the fate",
+"Of that dark hour. Make up your minds in private;",
+"I’ll come to you shortly."
+],
+"act-3:035": [
+"We have decided, my lord."
+],
+"act-3:036": [
+"I’ll call on you at once; wait inside. <i>Exeunt <b>Murderers</b>.</i>",
+"It is settled. Banquo, your soul’s flight,",
+"If it is to find heaven, must find it tonight. <i>Exit.</i>"
+],
+"act-3:038": [
+"Has Banquo left the court?"
+],
+"act-3:039": [
+"Yes, madam, but he returns tonight."
+],
+"act-3:040": [
+"Tell the king I will wait until he is free",
+"For a few words with him."
+],
+"act-3:041": [
+"Madam, I will. <i>Exit.</i>"
+],
+"act-3:042": [
+"Nothing is gained, and all is spent,",
+"When we get our desire but are not content.",
+"It is safer to be the one whom we destroy",
+"Than, by destroying, to live in fearful joy."
+],
+"act-3:044": [
+"What now, my lord! Why do you keep to yourself,",
+"With only the gloomiest imaginings for company,",
+"Dwelling on thoughts that should have died",
+"With the men they are about? Things that cannot be mended",
+"Should not be brooded on: what’s done is done."
+],
+"act-3:045": [
+"We have only wounded the snake, not killed it:",
+"She’ll heal and be herself again, while our feeble malice",
+"Is still in danger from her fangs, as before.",
+"But let the frame of the universe fall apart, and heaven and earth both perish,",
+"Before I will eat my meals in fear, and sleep",
+"Tormented by these terrible dreams",
+"That shake me every night. Better to be with the dead,",
+"Whom we, to win our own peace, have sent to their peace,",
+"Than to lie on the torture rack of the mind",
+"In a restless frenzy. Duncan is in his grave;",
+"After life’s fitful fever he sleeps well.",
+"Treason has done its worst: neither steel, nor poison,",
+"Rebellion at home, armies from abroad, nothing",
+"Can touch him further."
+],
+"act-3:046": [
+"Come now;",
+"My dear lord, smooth over that rough, troubled look;",
+"Be bright and cheerful among your guests tonight."
+],
+"act-3:047": [
+"I will, my love; and I ask you to be so too.",
+"Remember to pay special attention to Banquo;",
+"Show him the highest honour, in your looks and your words.",
+"We are not safe yet, and so we",
+"Must keep our honour clean by bathing it in flattery,",
+"And make our faces masks for our hearts,",
+"Disguising what they are."
+],
+"act-3:048": [
+"You must stop this."
+],
+"act-3:049": [
+"O, my mind is full of scorpions, dear wife!",
+"You know that Banquo and his Fleance are still alive."
+],
+"act-3:050": [
+"But the lease on life that nature gave them does not last forever."
+],
+"act-3:051": [
+"There’s comfort in that; they can be attacked.",
+"So be cheerful. Before the bat has flown",
+"His flight through the dark cloisters, before, at black Hecate’s summons,",
+"The hard-winged beetle with his drowsy hum",
+"Has rung the bell that tolls in sleepy night, there shall be done",
+"A dreadful, unforgettable deed."
+],
+"act-3:052": [
+"What is to be done?"
+],
+"act-3:053": [
+"Stay innocent of the knowledge, my dearest chick,",
+"Till you can applaud the deed. Come, blinding night,",
+"Blindfold the tender eye of pitying day,",
+"And with your bloody and invisible hand",
+"Cancel and tear to pieces that great bond of life",
+"That keeps me pale with fear! The light is thickening, and the crow",
+"Flies home to the wood full of rooks.",
+"The good things of day begin to droop and drowse,",
+"While night’s black agents wake and to their hunting rouse.",
+"You wonder at my words; but be patient still:",
+"Things begun in evil grow stronger through more ill.",
+"So, please, come with me. <i>Exeunt.</i>"
+],
+"act-3:055": [
+"But who told you to join us?"
+],
+"act-3:056": [
+"Macbeth."
+],
+"act-3:057": [
+"We need not distrust him, since he repeats",
+"Our duties and what we have to do",
+"Exactly as Macbeth instructed us."
+],
+"act-3:058": [
+"Then stand with us.",
+"The west still glimmers with some streaks of day.",
+"Now the late traveller spurs his horse on fast",
+"To reach the inn in good time; and now draws near",
+"The man we are watching for."
+],
+"act-3:059": [
+"Listen! I hear horses."
+],
+"act-3:060": [
+"<i>Within.</i> Bring us a light there, ho!"
+],
+"act-3:061": [
+"Then it’s him. The rest",
+"Who are on the list of expected guests",
+"Are already in the court."
+],
+"act-3:062": [
+"His horses are being led round."
+],
+"act-3:063": [
+"It is almost a mile; but he usually,",
+"As all men do, from here to the palace gate",
+"Walks the rest."
+],
+"act-3:064": [
+"A light, a light!"
+],
+"act-3:066": [
+"It’s him."
+],
+"act-3:067": [
+"Get ready."
+],
+"act-3:068": [
+"It will rain tonight."
+],
+"act-3:069": [
+"Let it come down. <i>They set upon <b>Banquo</b>.</i>"
+],
+"act-3:070": [
+"O, treachery! Run, good Fleance, run, run, run!",
+"You may avenge me. O, you villain! <i>Dies. <b>Fleance</b> escapes.</i>"
+],
+"act-3:071": [
+"Who put out the light?"
+],
+"act-3:072": [
+"Wasn’t that the plan?"
+],
+"act-3:073": [
+"There’s only one down; the son has fled."
+],
+"act-3:074": [
+"We have lost",
+"The better half of our task."
+],
+"act-3:075": [
+"Well, let’s go, and report how much is done. <i>Exeunt.</i>"
+],
+"act-3:077": [
+"You know your own ranks, so take your places. From first",
+"To last, a hearty welcome."
+],
+"act-3:078": [
+"Thanks to your majesty."
+],
+"act-3:079": [
+"I myself will move among the guests,",
+"And play the humble host.",
+"Our hostess keeps to her throne, but at the right moment",
+"We will ask her to welcome you."
+],
+"act-3:080": [
+"Say it for me, sir, to all our friends;",
+"For in my heart they are all welcome."
+],
+"act-3:082": [
+"See, they answer you with their heartfelt thanks.",
+"Both sides of the table are even: I’ll sit here in the middle.",
+"Enjoy yourselves freely; soon we’ll drink a toast",
+"All round the table. <i>Approaching the door.</i> There’s blood on your face."
+],
+"act-3:083": [
+"Then it’s Banquo’s."
+],
+"act-3:084": [
+"Better on your face than in his veins.",
+"Is he dead?"
+],
+"act-3:085": [
+"My lord, his throat is cut; I did that for him."
+],
+"act-3:086": [
+"You are the best of the cut-throats; yet he is just as good",
+"Who did the same for Fleance. If that was you,",
+"You have no equal."
+],
+"act-3:087": [
+"Most royal sir,",
+"Fleance has escaped."
+],
+"act-3:088": [
+"Then my fit of fear comes back. Otherwise I’d have been sound,",
+"Whole as marble, solid as rock,",
+"As free and unconfined as the air around us.",
+"But now I am caged, penned in, confined, chained up",
+"With taunting doubts and fears. But Banquo is safely out of the way?"
+],
+"act-3:089": [
+"Yes, my good lord: safe in a ditch he lies,",
+"With twenty deep gashes in his head,",
+"The smallest of them enough to kill a man."
+],
+"act-3:090": [
+"Thanks for that.",
+"There the full-grown serpent lies; the young snake that got away",
+"Has a nature that in time will breed venom,",
+"But has no fangs for now. Be off; tomorrow",
+"We’ll speak together again. <i>Exit <b>Murderer</b>.</i>"
+],
+"act-3:091": [
+"My royal lord,",
+"You do not play the host. A feast feels bought and paid for",
+"Unless the host keeps assuring his guests, while it lasts,",
+"That it is given gladly. For mere eating, home is best;",
+"Away from home, ceremony is the sauce that flavours the meat;",
+"A gathering would be bare without it."
+],
+"act-3:092": [
+"My sweet reminder!",
+"Now, may good digestion follow good appetite,",
+"And health follow both!"
+],
+"act-3:093": [
+"May it please your highness to sit. <i>The <b>Ghost of Banquo</b> enters, and sits in <b>Macbeth’s</b> place.</i>"
+],
+"act-3:094": [
+"Here we would now have all our country’s nobility under one roof,",
+"If only our gracious Banquo were present;",
+"And I hope I have cause to scold him for rudeness",
+"Rather than pity him for some accident!"
+],
+"act-3:095": [
+"His absence, sir,",
+"Puts him in the wrong for breaking his promise. Will your highness please",
+"Honour us with your royal company?"
+],
+"act-3:096": [
+"The table’s full."
+],
+"act-3:097": [
+"Here is a place reserved, sir."
+],
+"act-3:098": [
+"Where?"
+],
+"act-3:099": [
+"Here, my good lord. What is it that upsets your highness?"
+],
+"act-3:100": [
+"Which of you has done this?"
+],
+"act-3:101": [
+"What, my good lord?"
+],
+"act-3:102": [
+"You cannot say I did it. Do not shake",
+"Your blood-soaked hair at me."
+],
+"act-3:103": [
+"Gentlemen, rise; his highness is not well."
+],
+"act-3:104": [
+"Sit, worthy friends. My lord is often like this,",
+"And has been since his youth. Please, keep your seats.",
+"The fit soon passes; in a moment",
+"He will be well again. If you take much notice of him,",
+"You will offend him and make his fit last longer.",
+"Eat, and pay him no attention. Are you a man?"
+],
+"act-3:105": [
+"Yes, and a bold one, who dares to look at a thing",
+"That might terrify the devil."
+],
+"act-3:106": [
+"O, what nonsense!",
+"This is just a picture painted by your fear.",
+"This is like the dagger in the air which, you said,",
+"Led you to Duncan. O, these outbursts and flinches,",
+"Mere imitations of real fear, would better suit",
+"A woman telling a tale by a winter fire,",
+"Passed down from her grandmother. Shame on you!",
+"Why do you make such faces? When all is said and done,",
+"You are only looking at a stool."
+],
+"act-3:107": [
+"Please, look there! See! Look! There! What do you say now?",
+"Why, what do I care? If you can nod, then speak too.",
+"If burial vaults and our graves must send",
+"Those that we bury back to us, then our tombs",
+"Shall be the stomachs of carrion birds. <i><b>Ghost</b> vanishes.</i>"
+],
+"act-3:108": [
+"What, has this folly made you less than a man?"
+],
+"act-3:109": [
+"As sure as I stand here, I saw him."
+],
+"act-3:110": [
+"Shame on you!"
+],
+"act-3:111": [
+"Blood has been shed before now, in ancient times,",
+"Before humane laws cleansed society and made it gentle;",
+"Yes, and since then too, murders have been committed",
+"Too terrible to hear of. There was a time",
+"When, once his brains were out, a man would die,",
+"And that was the end of it; but now they rise again,",
+"With twenty fatal wounds upon their heads,",
+"And push us from our seats. This is stranger",
+"Than such a murder is."
+],
+"act-3:112": [
+"My worthy lord,",
+"Your noble friends miss your company."
+],
+"act-3:113": [
+"I had forgotten.",
+"Do not be amazed at me, my most worthy friends;",
+"I have a strange illness, which is nothing",
+"To those who know me. Come, love and health to all;",
+"Then I’ll sit down. Give me some wine; fill it full.",
+"I drink to the general joy of the whole table,",
+"And to our dear friend Banquo, whom we miss.",
+"I wish he were here! To all of you, and to him, we drink,",
+"And everyone drink to everyone."
+],
+"act-3:114": [
+"Our loyalty, and we join the toast."
+],
+"act-3:116": [
+"Away! Get out of my sight! Let the earth hide you!",
+"Your bones have no marrow, your blood is cold;",
+"There is no sight in those eyes",
+"That you glare with!"
+],
+"act-3:117": [
+"Think of this, good lords,",
+"As nothing but a habit of his; it is no more than that.",
+"It only spoils the pleasure of the evening."
+],
+"act-3:118": [
+"What any man dares, I dare.",
+"Come at me like the shaggy Russian bear,",
+"The armour-plated rhinoceros, or the fierce tiger of Hyrcania;",
+"Take any shape but that, and my firm nerves",
+"Shall never tremble. Or come alive again,",
+"And challenge me to fight in some wasteland with your sword;",
+"If I tremble and stay at home then, call me",
+"A little girl’s doll. Away, horrible shadow!",
+"Unreal illusion, away! <i><b>Ghost</b> vanishes.</i>",
+"There, now; with it gone,",
+"I am a man again. Please, stay seated."
+],
+"act-3:119": [
+"You have driven out the cheer and ruined the good gathering",
+"With this astonishing loss of control."
+],
+"act-3:120": [
+"Can such things be,",
+"And pass over us like a summer cloud,",
+"Without filling us with wonder? You make me feel a stranger",
+"Even to my own nature,",
+"When I see now that you can look on such sights,",
+"And keep the natural red in your cheeks,",
+"While mine are white with fear."
+],
+"act-3:121": [
+"What sights, my lord?"
+],
+"act-3:122": [
+"I beg you, do not speak; he grows worse and worse;",
+"Questions enrage him. Good night to you all, at once.",
+"Do not worry about leaving in order of rank,",
+"But go at once."
+],
+"act-3:123": [
+"Good night; and may better health",
+"Come to his majesty!"
+],
+"act-3:124": [
+"A kind good night to all! <i>Exeunt all but <b>Macbeth</b> and <b>Lady Macbeth</b>.</i>"
+],
+"act-3:125": [
+"It demands blood; they say blood will have blood.",
+"Stones have been known to move and trees to speak;",
+"Omens, and the hidden connections between things, have,",
+"Through magpies and crows and rooks, exposed",
+"The most secretive murderer. How late at night is it?"
+],
+"act-3:126": [
+"So late that night and morning are arguing over which is which."
+],
+"act-3:127": [
+"What do you make of it, that Macduff refuses to come",
+"At our royal command?"
+],
+"act-3:128": [
+"Did you send for him, sir?"
+],
+"act-3:129": [
+"I have heard it indirectly; but I will send for him.",
+"There is not one of these lords in whose house",
+"I do not keep a servant in my pay. Tomorrow I will go,",
+"And early too, to the weird sisters.",
+"They shall tell me more; for now I am determined to know,",
+"By the worst means, the worst that is to come. For my own good,",
+"Everything else must give way. I have waded",
+"So far into blood that, even if I waded no further,",
+"Going back would be as wearying as crossing over.",
+"I have strange plans in my head that my hands will carry out,",
+"And they must be acted on before they can be thought over."
+],
+"act-3:130": [
+"You lack the thing that keeps all creatures fresh: sleep."
+],
+"act-3:131": [
+"Come, we’ll go to sleep. My strange self-deception",
+"Is just a beginner’s fear, which needs hardening practice.",
+"We are still young in deeds like these. <i>Exeunt.</i>"
+],
+"act-3:133": [
+"Why, what’s the matter, Hecate? You look angry."
+],
+"act-3:134": [
+"Have I not reason, hags that you are,",
+"Insolent and overbold? How did you dare",
+"To trade and traffic with Macbeth",
+"In riddles and affairs of death;",
+"And I, the mistress of your charms,",
+"The secret plotter of all harms,",
+"Was never called to play my part,",
+"Or show the glory of our art?",
+"And, what is worse, all you have done",
+"Has only been for a wayward son,",
+"Spiteful and angry, who, as others do,",
+"Loves only his own ends, and cares nothing for you.",
+"But make amends now: get you gone,",
+"And at the hellish pit of Acheron",
+"Meet me in the morning: there he",
+"Will come to learn his destiny.",
+"Have your cauldrons and your spells supplied,",
+"Your charms and everything beside.",
+"I’m off into the air; tonight I’ll spend",
+"Working toward a deadly, fateful end.",
+"Great business must be done by noon.",
+"Upon the corner of the moon",
+"There hangs a misty drop, with powers profound;",
+"I’ll catch it before it comes to ground;",
+"And that, distilled by cunning magic rites,",
+"Shall raise such artificial, conjured sprites",
+"As, by the power of their illusion,",
+"Shall lead him on to his destruction.",
+"He shall defy fate, scorn death, and bear",
+"His hopes higher than wisdom, virtue, or fear;",
+"And you all know, a false sense of security",
+"Is mortals’ greatest enemy. <i>Music and a song within: “<em>Come away, come away,</em>” etc.</i>",
+"Listen! I am called; my little spirit, see,",
+"Sits in a foggy cloud, and waits for me. <i>Exit.</i>"
+],
+"act-3:135": [
+"Come, let’s hurry; she’ll soon be back again. <i>Exeunt.</i>"
+],
+"act-3:137": [
+"What I said before has only matched your own thoughts,",
+"And you can work out the rest. I only say",
+"Things have been strangely handled. The gracious Duncan",
+"Was pitied by Macbeth — of course, he was dead by then.",
+"And the brave Banquo was out walking too late;",
+"You may say, if you like, that Fleance killed him,",
+"Since Fleance fled. Men must not walk too late.",
+"Who can help thinking how monstrous",
+"It was of Malcolm and of Donalbain",
+"To kill their gracious father? A damnable crime!",
+"How it grieved Macbeth! Did he not at once,",
+"In righteous rage, tear apart the two culprits,",
+"Who were helpless slaves to drink and sleep?",
+"Was that not nobly done? Yes, and wisely too;",
+"For it would have angered any heart alive",
+"To hear the men deny it. So, I say,",
+"He has handled everything well; and I do think",
+"That if he had Duncan’s sons under lock and key—",
+"As, heaven willing, he never shall—they would find out",
+"What it means to kill a father; and so would Fleance.",
+"But hush! For because he spoke too freely, and failed",
+"To appear at the tyrant’s feast, I hear",
+"Macduff is out of favour. Sir, can you tell me",
+"Where he has gone?"
+],
+"act-3:138": [
+"The son of Duncan,",
+"From whom this tyrant keeps the crown that is his by birth,",
+"Lives at the English court, and is received",
+"By the saintly King Edward with such favour",
+"That his bad fortune takes nothing",
+"From the high respect he is shown. Macduff",
+"Has gone there to beg the holy king for help",
+"To rouse Northumberland and the warlike Siward;",
+"So that, with their help—and with Him above",
+"To approve the work—we may once again",
+"Put food on our tables, sleep in our nights,",
+"Rid our feasts and banquets of bloody knives,",
+"Pay loyal homage and receive honours freely given;",
+"All of which we long for now. And this news",
+"Has so enraged Macbeth that he",
+"Is preparing for some act of war."
+],
+"act-3:139": [
+"Did he send for Macduff?"
+],
+"act-3:140": [
+"He did; and when Macduff answered with a flat “Sir, not I,”",
+"The scowling messenger turned his back on him,",
+"And muttered, as if to say “You’ll regret the day",
+"You burdened me with this answer.”"
+],
+"act-3:141": [
+"And that might well",
+"Warn him to be careful, and to keep as far away",
+"As his wisdom can manage. May some holy angel",
+"Fly to the court of England and deliver",
+"His message before he arrives, so that a swift blessing",
+"May soon return to this our country, suffering",
+"Under a cursed hand!"
+],
+"act-3:142": [
+"I’ll send my prayers with him. <i>Exeunt.</i>"
+],
+"act-4:002": [
+"Three times the striped cat has mewed."
+],
+"act-4:003": [
+"Three times, and once more, the hedgehog whined."
+],
+"act-4:004": [
+"Our spirit Harpier cries, ‘It’s time, it’s time.’"
+],
+"act-4:005": [
+"Round about the cauldron go;",
+"In the poisoned entrails throw.",
+"Toad, that under a cold stone",
+"Thirty-one days and nights alone",
+"Has sweated out poison in its sleep,",
+"Be the first to boil in the enchanted pot."
+],
+"act-4:006": [
+"Double, double toil and trouble;",
+"Fire burn, and cauldron bubble."
+],
+"act-4:007": [
+"Fillet of a marshland snake,",
+"In the cauldron boil and bake;",
+"Eye of newt and toe of frog,",
+"Fur of bat and tongue of dog,",
+"Adder’s forked tongue and slow-worm’s sting,",
+"Lizard’s leg and young owl’s wing,",
+"For a charm of powerful trouble,",
+"Like a hell-broth boil and bubble."
+],
+"act-4:008": [
+"Double, double toil and trouble;",
+"Fire burn and cauldron bubble."
+],
+"act-4:009": [
+"Scale of dragon, tooth of wolf,",
+"Witch’s mummified flesh, the throat and gut",
+"Of the greedy salt-sea shark,",
+"Root of hemlock dug up in the dark,",
+"Liver of blaspheming Jew,",
+"Bile of goat, and twigs of yew",
+"Cut off in the moon’s eclipse,",
+"Nose of Turk and Tartar’s lips,",
+"Finger of a baby strangled at birth,",
+"Delivered in a ditch by a whore,",
+"Make the gruel thick and gluey:",
+"Add to that a tiger’s entrails,",
+"For the ingredients of our cauldron."
+],
+"act-4:010": [
+"Double, double toil and trouble;",
+"Fire burn and cauldron bubble."
+],
+"act-4:011": [
+"Cool it with a baboon’s blood,",
+"Then the charm is firm and good."
+],
+"act-4:013": [
+"Oh, well done! I praise your pains,",
+"And every one of you shall share in the gains.",
+"And now around the cauldron sing,",
+"Like elves and fairies in a ring,",
+"Enchanting all that you put in. <i>Music and a song: “<em>Black spirits,</em>” etc.</i> <i><b>Hecate</b> retires.</i>"
+],
+"act-4:014": [
+"By the pricking of my thumbs,",
+"Something wicked this way comes.",
+"Open, locks,",
+"Whoever knocks!"
+],
+"act-4:016": [
+"Well now, you secret, black, and midnight hags!",
+"What is it you are doing?"
+],
+"act-4:017": [
+"A deed without a name."
+],
+"act-4:018": [
+"I call on you, in the name of the dark art you practise,",
+"However you come by your knowledge, answer me:",
+"Even if you untie the winds and let them fight",
+"Against the churches; even if the foaming waves",
+"Wreck and swallow up all ships at sea;",
+"Though the unripe grain be flattened and trees blown down;",
+"Though castles topple on their guards’ heads;",
+"Though palaces and pyramids bow",
+"Their heads down to their foundations; though the treasury",
+"Of all nature’s seeds be spilled in one great heap,",
+"Until destruction itself is sick of destroying; answer me",
+"What I ask you."
+],
+"act-4:019": [
+"Speak."
+],
+"act-4:020": [
+"Ask."
+],
+"act-4:021": [
+"We’ll answer."
+],
+"act-4:022": [
+"Say whether you’d rather hear it from our mouths,",
+"Or from our masters?"
+],
+"act-4:023": [
+"Call them; let me see them."
+],
+"act-4:024": [
+"Pour in the blood of a sow that has eaten",
+"Her nine piglets; grease that has oozed",
+"From a murderer’s gallows, throw",
+"Into the flame."
+],
+"act-4:025": [
+"Come, high or low;",
+"Yourself and your powers skilfully show!"
+],
+"act-4:027": [
+"Tell me, you unknown power—"
+],
+"act-4:028": [
+"He knows what you are thinking:",
+"Listen to him, but say nothing."
+],
+"act-4:029": [
+"Macbeth! Macbeth! Macbeth! Beware Macduff;",
+"Beware the thane of Fife. Let me go. Enough. <i>Descends.</i>"
+],
+"act-4:030": [
+"Whatever you are, for your good warning, thanks;",
+"You have named exactly what I fear. But one word more—"
+],
+"act-4:031": [
+"He will not be commanded. Here’s another,",
+"More powerful than the first."
+],
+"act-4:033": [
+"Macbeth! Macbeth! Macbeth!"
+],
+"act-4:034": [
+"If I had three ears, I’d hear you with all three."
+],
+"act-4:035": [
+"Be bloody, bold, and resolute; laugh in scorn",
+"At the power of men, for no one of woman born",
+"Shall harm Macbeth. <i>Descends.</i>"
+],
+"act-4:036": [
+"Then live, Macduff: why should I fear you?",
+"But still, I’ll make doubly sure,",
+"And hold fate to its promise: you shall not live;",
+"So that I can tell my pale, cowardly fear that it lies,",
+"And sleep in spite of thunder."
+],
+"act-4:038": [
+"What is this",
+"That rises like the child of a king,",
+"And wears upon his baby brow the crown,",
+"The highest sign of kingship?"
+],
+"act-4:039": [
+"Listen, but do not speak to it."
+],
+"act-4:040": [
+"Be brave as a lion, proud; and do not care",
+"Who rages, who complains, or where plotters are:",
+"Macbeth shall never be defeated until",
+"Great Birnam Wood to high Dunsinane Hill",
+"Shall march against him. <i>Descends.</i>"
+],
+"act-4:041": [
+"That will never be:",
+"Who can enlist the forest as soldiers, order the tree",
+"To pull up its earth-bound root? Sweet prophecies! Good!",
+"Rebellion, never raise your head until the wood",
+"Of Birnam rises, and Macbeth, high on his throne,",
+"Shall live out his full natural life, and give up his breath",
+"Only to old age and the death that comes to all. Yet my heart",
+"Pounds to know one thing: tell me, if your magic",
+"Can tell that much: shall Banquo’s descendants ever",
+"Reign in this kingdom?"
+],
+"act-4:042": [
+"Seek to know no more."
+],
+"act-4:043": [
+"I will have my answer: deny me this,",
+"And may an eternal curse fall on you! Let me know.",
+"Why is that cauldron sinking? And what noise is this? <i>Hautboys.</i>"
+],
+"act-4:044": [
+"Show!"
+],
+"act-4:045": [
+"Show!"
+],
+"act-4:046": [
+"Show!"
+],
+"act-4:047": [
+"Show it to his eyes, and grieve his heart;",
+"Come like shadows, and like shadows depart!"
+],
+"act-4:049": [
+"You look too much like the ghost of Banquo; down!",
+"Your crown sears my eyeballs. And your hair,",
+"You second head ringed with gold, is just like the first’s.",
+"A third is like the one before. Filthy hags!",
+"Why do you show me this? A fourth! Burst from your sockets, eyes!",
+"What, will the line stretch out to the crack of doom?",
+"Yet another! A seventh! I’ll see no more:",
+"And yet the eighth appears, who carries a mirror",
+"Which shows me many more; and some I see",
+"Who carry double orbs and triple sceptres:",
+"Horrible sight! Now I see it is true;",
+"For Banquo, his hair matted with blood, smiles at me,",
+"And points at them as his descendants. <i><b>Apparitions</b> vanish.</i> What, is this really so?"
+],
+"act-4:050": [
+"Yes, sir, all this is so: but why",
+"Does Macbeth stand there so dumbfounded?",
+"Come, sisters, let us cheer his spirits,",
+"And show the best of our delights:",
+"I’ll charm the air to make a sound,",
+"While you dance your wild and whirling round;",
+"So that this great king may kindly say",
+"We welcomed him in the proper way. <i>Music. The <b>Witches</b> dance, and then vanish, with <b>Hecate</b>.</i>"
+],
+"act-4:051": [
+"Where are they? Gone? Let this evil hour",
+"Stand forever cursed in the calendar!",
+"Come in, you out there!"
+],
+"act-4:053": [
+"What does your grace wish?"
+],
+"act-4:054": [
+"Did you see the weird sisters?"
+],
+"act-4:055": [
+"No, my lord."
+],
+"act-4:056": [
+"Didn’t they pass you?"
+],
+"act-4:057": [
+"No indeed, my lord."
+],
+"act-4:058": [
+"May the air they ride on be infected,",
+"And damned be all who trust them! I heard",
+"The galloping of horses: who was it that came by?"
+],
+"act-4:059": [
+"Two or three men, my lord, bringing you word",
+"That Macduff has fled to England."
+],
+"act-4:060": [
+"Fled to England!"
+],
+"act-4:061": [
+"Yes, my good lord."
+],
+"act-4:062": [
+"Time, you get ahead of my dreadful deeds:",
+"A fleeting plan is never caught up with",
+"Unless the act is done the moment it is thought. From this moment",
+"The very first impulses of my heart shall be",
+"At once the first acts of my hand. And even now,",
+"To crown my thoughts with acts, let it be no sooner thought than done:",
+"I will take Macduff’s castle by surprise;",
+"Seize Fife; put to the sword",
+"His wife, his children, and all the unfortunate souls",
+"Who share his bloodline. No boasting like a fool;",
+"I’ll do this deed before my purpose cools.",
+"But no more visions!—Where are these gentlemen?",
+"Come, take me to them. <i>Exeunt.</i>"
+],
+"act-4:064": [
+"What had he done, to make him flee the country?"
+],
+"act-4:065": [
+"You must have patience, madam."
+],
+"act-4:066": [
+"He had none:",
+"His flight was madness. Even when our actions do not,",
+"Our fears make us look like traitors."
+],
+"act-4:067": [
+"You do not know",
+"Whether it was his wisdom or his fear."
+],
+"act-4:068": [
+"Wisdom! To leave his wife, to leave his children,",
+"His house and his estates in a place",
+"From which he himself flees? He does not love us;",
+"He lacks natural feeling: even the poor wren,",
+"The smallest of birds, will fight,",
+"To protect the young ones in her nest, against the owl.",
+"It is all fear and no love;",
+"And just as little wisdom, when his flight",
+"Goes so against all reason."
+],
+"act-4:069": [
+"My dearest cousin,",
+"I beg you, control yourself. As for your husband,",
+"He is noble, wise, judicious, and understands best",
+"The violent disorders of these times. I dare not say much more;",
+"But the times are cruel when we are branded traitors",
+"And do not know that we are; when our fears",
+"Make us believe rumours, though we do not know what it is we fear,",
+"But float upon a wild and violent sea,",
+"Tossed this way and that. I take my leave of you:",
+"It will not be long before I am here again.",
+"When things are at their worst they must stop, or else climb back up",
+"To what they were before. My pretty little cousin,",
+"Blessings upon you!"
+],
+"act-4:070": [
+"He has a father, and yet he’s fatherless."
+],
+"act-4:071": [
+"I am so soft a fool that, if I stayed longer,",
+"I would shame myself with tears and upset you:",
+"I take my leave at once. <i>Exit.</i>"
+],
+"act-4:072": [
+"Well, boy, your father’s dead:",
+"And what will you do now? How will you live?"
+],
+"act-4:073": [
+"As birds do, mother."
+],
+"act-4:074": [
+"What, on worms and flies?"
+],
+"act-4:075": [
+"On whatever I get, I mean; and so do they."
+],
+"act-4:076": [
+"Poor bird! You’d never fear the net or the sticky birdlime,",
+"The pitfall trap or the snare."
+],
+"act-4:077": [
+"Why should I, mother? Nobody sets traps for poor little birds.",
+"My father is not dead, whatever you say."
+],
+"act-4:078": [
+"Yes, he is dead: what will you do for a father?"
+],
+"act-4:079": [
+"No—what will you do for a husband?"
+],
+"act-4:080": [
+"Why, I can buy myself twenty at any market."
+],
+"act-4:081": [
+"Then you’ll be buying them to sell again."
+],
+"act-4:082": [
+"You are using all the cleverness you have; and yet, truly,",
+"It is cleverness enough for you."
+],
+"act-4:083": [
+"Was my father a traitor, mother?"
+],
+"act-4:084": [
+"Yes, that he was."
+],
+"act-4:085": [
+"What is a traitor?"
+],
+"act-4:086": [
+"Why, one who swears an oath and then lies."
+],
+"act-4:087": [
+"And are all who do that traitors?"
+],
+"act-4:088": [
+"Everyone who does so is a traitor, and must be hanged."
+],
+"act-4:089": [
+"And must they all be hanged, everyone who swears and lies?"
+],
+"act-4:090": [
+"Every one."
+],
+"act-4:091": [
+"Who must hang them?"
+],
+"act-4:092": [
+"Why, the honest men."
+],
+"act-4:093": [
+"Then the liars and swearers are fools, for there are enough liars and swearers to beat the honest men and hang them instead."
+],
+"act-4:094": [
+"Now, God help you, you poor little monkey!",
+"But what will you do for a father?"
+],
+"act-4:095": [
+"If he were dead, you’d be weeping for him. If you weren’t, it would be a good sign that I’d soon have a new father."
+],
+"act-4:096": [
+"Poor chatterbox, how you talk!"
+],
+"act-4:098": [
+"Bless you, fair lady! You do not know me,",
+"Though I know well who you are and your honourable rank.",
+"I fear some danger is coming very near you:",
+"If you will take a plain man’s advice,",
+"Do not be found here; get away, with your little ones.",
+"I think I am too brutal, frightening you like this;",
+"To do worse to you would be savage cruelty,",
+"And such cruelty is already much too near you. Heaven protect you!",
+"I dare not stay any longer. <i>Exit.</i>"
+],
+"act-4:099": [
+"Where should I flee to?",
+"I have done no harm. But I remember now",
+"I am in this earthly world, where to do harm",
+"Is often praised, and to do good is sometimes",
+"Considered dangerous foolishness. Why then, alas,",
+"Do I put up that womanly defence",
+"Of saying I have done no harm?"
+],
+"act-4:101": [
+"What are these faces?"
+],
+"act-4:102": [
+"Where is your husband?"
+],
+"act-4:103": [
+"I hope, in no place so unholy",
+"That men like you could find him."
+],
+"act-4:104": [
+"He’s a traitor."
+],
+"act-4:105": [
+"You lie, you shaggy-haired villain!"
+],
+"act-4:106": [
+"What, you egg! <i>Stabbing him.</i>",
+"You traitor’s spawn!"
+],
+"act-4:107": [
+"He has killed me, mother:",
+"Run away, I beg you! <i>Dies.</i> <i>Exit <b>Lady Macduff</b>, crying “<em>Murder!</em>” Exeunt <b>Murderers</b>, following her.</i>"
+],
+"act-4:109": [
+"Let us find some lonely shade, and there",
+"Weep our sad hearts empty."
+],
+"act-4:110": [
+"Let us instead",
+"Hold fast the deadly sword, and like good men",
+"Stand astride our fallen homeland to defend it. Each new morning",
+"New widows howl, new orphans cry, new sorrows",
+"Strike heaven in the face, so that it echoes",
+"As if it felt Scotland’s pain and cried out",
+"The same cry of grief."
+],
+"act-4:111": [
+"I’ll grieve for what I believe is true;",
+"I’ll believe what I know for certain; and what I can set right,",
+"When the time proves friendly, I will.",
+"What you have said may perhaps be true.",
+"This tyrant, whose very name blisters our tongues,",
+"Was once thought honest. You loved him well;",
+"He has not harmed you yet. I am young; but you",
+"Might win a reward from him by betraying me, and think it wise",
+"To offer up a weak, poor, innocent lamb",
+"To appease an angry god."
+],
+"act-4:112": [
+"I am not treacherous."
+],
+"act-4:113": [
+"But Macbeth is.",
+"A good and virtuous nature may give way",
+"Under a king’s command. But I must beg your pardon;",
+"My suspicions cannot change what you truly are:",
+"Angels are still bright, though the brightest, Lucifer, fell.",
+"Even if every foul thing put on the look of goodness,",
+"Goodness must still look like goodness."
+],
+"act-4:114": [
+"I have lost my hopes."
+],
+"act-4:115": [
+"Perhaps you lost them just where I found my doubts.",
+"Why did you leave your wife and child so unprotected,",
+"Those precious reasons to stay, those strong bonds of love,",
+"Without even saying goodbye? I beg you,",
+"Do not take my suspicions as insults to you,",
+"But only as my way of keeping safe. You may be perfectly honest,",
+"Whatever I may think."
+],
+"act-4:116": [
+"Bleed, bleed, poor country!",
+"Great tyranny, lay your foundations firm,",
+"For goodness does not dare oppose you. Wear your stolen gains openly;",
+"Your claim to them is confirmed! Farewell, lord:",
+"I would not be the villain that you think me",
+"For all the land that’s in the tyrant’s grasp,",
+"With all the riches of the East thrown in."
+],
+"act-4:117": [
+"Do not be offended:",
+"I do not say this because I wholly distrust you.",
+"I think our country is sinking beneath the tyrant’s yoke;",
+"It weeps, it bleeds; and each new day a gash",
+"Is added to her wounds. I think, besides,",
+"There would be many hands raised to fight for my right;",
+"And here the gracious King of England has offered me",
+"Thousands of fine soldiers. But, for all this,",
+"When I have trodden on the tyrant’s head,",
+"Or carried it on my sword, my poor country",
+"Shall have more vices than it had before,",
+"And suffer more, in more various ways than ever,",
+"Under the king who comes after him."
+],
+"act-4:118": [
+"Who would that be?"
+],
+"act-4:119": [
+"It is myself I mean, in whom I know",
+"Every kind of vice is so deeply rooted",
+"That, when they open into flower, black Macbeth",
+"Will seem as pure as snow, and the poor country",
+"Will regard him as a lamb, compared",
+"With the limitless harm I would do."
+],
+"act-4:120": [
+"Not among all the legions",
+"Of horrible hell could there be a devil so damned",
+"In wickedness as to outdo Macbeth."
+],
+"act-4:121": [
+"I grant he is bloody,",
+"Lecherous, greedy, false, deceitful,",
+"Hot-tempered, malicious, reeking of every sin",
+"That has a name. But there is no bottom, none,",
+"To my lust for pleasure: your wives, your daughters,",
+"Your older women and your young girls, could not fill up",
+"The deep well of my lust, and my desire",
+"Would sweep aside every barrier of decency",
+"That stood in my way. Better Macbeth",
+"Than such a man to reign."
+],
+"act-4:122": [
+"Unbounded lust",
+"Is a tyrant ruling a man’s nature; it has caused",
+"Many a fortunate throne to be emptied too soon,",
+"And the fall of many kings. But do not be afraid",
+"To take up what is yours. You may",
+"Enjoy your pleasures in secret, and plenty of them,",
+"And still seem chaste, so easily can you fool the world.",
+"We have willing ladies enough; there cannot be",
+"Such a vulture in you as to devour as many",
+"As will offer themselves to a king",
+"Once they find he is so inclined."
+],
+"act-4:123": [
+"Along with this there grows",
+"In my badly made nature such",
+"A bottomless greed that, were I king,",
+"I would kill off the nobles for their lands,",
+"Covet one man’s jewels and another’s house;",
+"And the more I had, the more it would be like a sauce",
+"To make me hunger for more, so that I would invent",
+"False quarrels with good and loyal men,",
+"Destroying them for their wealth."
+],
+"act-4:124": [
+"This greed",
+"Goes deeper, and grows with a more poisonous root",
+"Than lust, which fades like a summer; and it has been",
+"The sword that killed our kings. Yet do not fear;",
+"Scotland has riches enough to satisfy your greed,",
+"From the crown’s own property alone. All these faults are bearable,",
+"When weighed against your virtues."
+],
+"act-4:125": [
+"But I have none. The virtues that suit a king,",
+"Such as justice, truthfulness, moderation, steadiness,",
+"Generosity, perseverance, mercy, humility,",
+"Devotion, patience, courage, fortitude—",
+"I have not a taste of them, but overflow",
+"With every variation of each separate crime,",
+"Committing it in many ways. Indeed, if I had the power, I would",
+"Pour the sweet milk of harmony down into hell,",
+"Throw the peace of the world into uproar, and destroy",
+"All unity on earth."
+],
+"act-4:126": [
+"O Scotland, Scotland!"
+],
+"act-4:127": [
+"If such a man is fit to govern, speak:",
+"I am as I have said."
+],
+"act-4:128": [
+"Fit to govern!",
+"No, not fit to live. O miserable nation,",
+"Under a tyrant with no right to the crown and a bloody sceptre,",
+"When will you see your healthy days again,",
+"Since the truest heir to your throne",
+"Has barred himself from it by his own confession,",
+"And disgraces his own bloodline? Prince, your royal father",
+"Was a most saintly king; the queen who bore you,",
+"More often on her knees than on her feet,",
+"Prepared her soul for death each day she lived. Farewell!",
+"These evils you charge yourself with",
+"Have banished me from Scotland. O my heart,",
+"Your hope ends here!"
+],
+"act-4:129": [
+"Macduff, this noble outburst,",
+"Born of your integrity, has wiped from my soul",
+"Those black suspicions, and convinced my mind",
+"Of your loyalty and honour. Devilish Macbeth",
+"Has tried by many such tricks to lure me",
+"Into his power, and cautious wisdom holds me back",
+"From believing too quickly. But may God above",
+"Be witness between you and me! For from this moment",
+"I put myself under your guidance, and",
+"Take back what I said against myself; here I disown",
+"The stains and faults I charged myself with,",
+"As things foreign to my nature. I have never yet",
+"Slept with a woman, never broken an oath,",
+"Have hardly even wanted what was already mine,",
+"Have never broken my word, would not betray",
+"The devil to his fellow devil, and delight",
+"In truth no less than in life. My first lie",
+"Was this one about myself. What I truly am",
+"Is yours and my poor country’s to command;",
+"And towards Scotland, in fact, before you arrived here,",
+"Old Siward, with ten thousand warlike men,",
+"Armed and ready, was already setting out.",
+"Now we’ll go together; and may our chance of success",
+"Be as good as our cause is just! Why are you silent?"
+],
+"act-4:130": [
+"Such welcome and unwelcome things at once",
+"Are hard to reconcile."
+],
+"act-4:132": [
+"Well, more of this soon.—Is the king coming out, may I ask?"
+],
+"act-4:133": [
+"Yes, sir; there is a crowd of wretched souls",
+"Waiting for him to cure them. Their sickness defeats",
+"The greatest efforts of medicine; but at his touch—",
+"Such holiness has heaven given his hand—",
+"They recover at once."
+],
+"act-4:134": [
+"Thank you, doctor. <i>Exit <b>Doctor</b>.</i>"
+],
+"act-4:135": [
+"What is the disease he means?"
+],
+"act-4:136": [
+"It is called the king’s evil:",
+"A most miraculous work of this good king,",
+"Which often, during my stay here in England,",
+"I have seen him do. How he pleads with heaven,",
+"He himself knows best; but people struck by strange disease,",
+"All swollen and ulcerous, pitiful to see,",
+"Whom doctors have utterly given up on, he cures,",
+"Hanging a gold coin around their necks,",
+"Put on with holy prayers; and it is said",
+"That to the kings who follow him he leaves",
+"This power to bless and heal. Besides this strange power,",
+"He has a heavenly gift of prophecy,",
+"And many blessings surround his throne",
+"That show him to be full of God’s grace."
+],
+"act-4:138": [
+"Look, who comes here?"
+],
+"act-4:139": [
+"My countryman; but I do not yet recognise him."
+],
+"act-4:140": [
+"My ever-noble cousin, welcome here."
+],
+"act-4:141": [
+"I recognise him now. Good God, soon remove",
+"Whatever it is that makes us strangers to each other!"
+],
+"act-4:142": [
+"Sir, amen."
+],
+"act-4:143": [
+"Does Scotland stand where it did?"
+],
+"act-4:144": [
+"Alas, poor country!",
+"Almost afraid to know itself. It cannot",
+"Be called our mother, but our grave; where no one,",
+"Except those who know nothing, is ever seen to smile;",
+"Where sighs and groans and shrieks that tear the air",
+"Are made, but no longer noticed; where violent sorrow seems",
+"An everyday emotion. When the death bell tolls,",
+"Hardly anyone asks for whom; and good men’s lives",
+"End sooner than the flowers in their caps wither,",
+"Dying before they even fall sick."
+],
+"act-4:145": [
+"Oh, an account",
+"Too finely detailed, and yet too true!"
+],
+"act-4:146": [
+"What is the latest grief?"
+],
+"act-4:147": [
+"A grief just an hour old gets its teller hissed as stale;",
+"Each minute breeds a new one."
+],
+"act-4:148": [
+"How is my wife?"
+],
+"act-4:149": [
+"Why, well."
+],
+"act-4:150": [
+"And all my children?"
+],
+"act-4:151": [
+"Well too."
+],
+"act-4:152": [
+"The tyrant has not battered at their peace?"
+],
+"act-4:153": [
+"No; they were well at peace when I left them."
+],
+"act-4:154": [
+"Do not be so miserly with your words: how do things stand?"
+],
+"act-4:155": [
+"When I came here to bring the news",
+"That I have carried so heavily, there was a rumour",
+"Of many worthy men who had taken up arms in revolt;",
+"Which I believed the more readily",
+"Because I saw the tyrant’s army on the march.",
+"Now is the time for help. The sight of you in Scotland",
+"Would create soldiers, and make even our women fight,",
+"To cast off their dreadful sufferings."
+],
+"act-4:156": [
+"Let it be their comfort",
+"That we are coming. Gracious England has",
+"Lent us good Siward and ten thousand men;",
+"There is no older or better soldier",
+"In the whole Christian world."
+],
+"act-4:157": [
+"I wish I could answer",
+"This good news with good news of my own! But I have words",
+"That should be howled out in the empty desert air,",
+"Where no ear could catch them."
+],
+"act-4:158": [
+"What do they concern?",
+"Do they concern us all? Or is it a private grief",
+"That belongs to one man’s heart?"
+],
+"act-4:159": [
+"There is no honest man",
+"Who does not share in this sorrow; though the main part",
+"Belongs to you alone."
+],
+"act-4:160": [
+"If it is mine,",
+"Do not keep it from me; let me have it quickly."
+],
+"act-4:161": [
+"Do not let your ears hate my tongue forever,",
+"For it will fill them with the heaviest sound",
+"That they have ever heard."
+],
+"act-4:162": [
+"Hm! I can guess it."
+],
+"act-4:163": [
+"Your castle was taken by surprise; your wife and children",
+"Savagely slaughtered. To tell you how",
+"Would be, on the heap of these dear ones killed like deer,",
+"To add your own dead body."
+],
+"act-4:164": [
+"Merciful heaven!",
+"Come, man! Do not pull your hat down over your eyes;",
+"Give sorrow words: the grief that does not speak",
+"Whispers to the overburdened heart and tells it to break."
+],
+"act-4:165": [
+"My children too?"
+],
+"act-4:166": [
+"Wife, children, servants, all",
+"That could be found."
+],
+"act-4:167": [
+"And I had to be away!",
+"My wife killed too?"
+],
+"act-4:168": [
+"I have said so."
+],
+"act-4:169": [
+"Take comfort:",
+"Let us make medicine of our great revenge,",
+"To cure this deadly grief."
+],
+"act-4:170": [
+"He has no children. All my pretty ones?",
+"Did you say all? O bird of prey from hell! All?",
+"What, all my pretty chicks and their mother",
+"At one fell swoop?"
+],
+"act-4:171": [
+"Fight your grief like a man."
+],
+"act-4:172": [
+"I shall do so;",
+"But I must also feel it like a man:",
+"I cannot help remembering that I had such things",
+"That were most precious to me. Did heaven look on,",
+"And would not defend them? Sinful Macduff,",
+"They were all struck down because of you! Worthless that I am,",
+"It was not for their own faults, but for mine,",
+"That slaughter fell upon their souls. Heaven rest them now!"
+],
+"act-4:173": [
+"Let this be the whetstone of your sword: let grief",
+"Turn to anger; do not dull your heart, enrage it."
+],
+"act-4:174": [
+"Oh, I could weep like a woman with my eyes",
+"And boast like a braggart with my tongue! But, kind heavens,",
+"Cut short all delay; face to face",
+"Bring this fiend of Scotland and myself;",
+"Set him within my sword’s length; if he escapes,",
+"Then may heaven forgive him too!"
+],
+"act-4:175": [
+"Now that is the tune of a man.",
+"Come, let us go to the king; our army is ready;",
+"All that remains is to take our leave of him. Macbeth",
+"Is ripe to be shaken down like fruit, and the powers above",
+"Are arming themselves for it. Take what comfort you can:",
+"No night is so long that day never comes. <i>Exeunt.</i>"
+],
+"act-5:002": [
+"I have watched with you for two nights now, but I can see no truth in your report. When did she last walk in her sleep?"
+],
+"act-5:003": [
+"Since his majesty went to war, I have seen her rise from her bed, throw her dressing gown around her, unlock her cabinet, take out paper, fold it, write on it, read it, then seal it, and go back to bed; yet all this while fast asleep."
+],
+"act-5:004": [
+"It is a great disorder in the body, to get the benefit of sleep and at the same time behave as if awake! In this restless sleep, besides her walking and the other things she does, what, at any time, have you heard her say?"
+],
+"act-5:005": [
+"Something, sir, that I will not repeat after her."
+],
+"act-5:006": [
+"You may tell me; and it is only right that you should."
+],
+"act-5:007": [
+"Neither to you nor to anyone, since I have no witness to confirm what I say."
+],
+"act-5:009": [
+"Look, here she comes! This is exactly how she always appears; and, I swear on my life, fast asleep. Watch her; stay hidden."
+],
+"act-5:010": [
+"Where did she get that light?"
+],
+"act-5:011": [
+"Why, it stood beside her: she has a light by her at all times; those are her orders."
+],
+"act-5:012": [
+"You see, her eyes are open."
+],
+"act-5:013": [
+"Yes, but they see nothing."
+],
+"act-5:014": [
+"What is she doing now? Look how she rubs her hands."
+],
+"act-5:015": [
+"It is a habit of hers, to seem to be washing her hands like this: I have known her to keep at it for a quarter of an hour."
+],
+"act-5:016": [
+"There’s still a spot here."
+],
+"act-5:017": [
+"Listen! She speaks. I will write down what comes from her, to fix it more firmly in my memory."
+],
+"act-5:018": [
+"Out, damned spot! Out, I say!—One, two: why, then it’s time to do it.—Hell is murky!—Shame, my lord, shame! A soldier, and afraid? Why should we fear who knows it, when no one can call our power to account?—Yet who would have thought the old man had so much blood in him?"
+],
+"act-5:019": [
+"Did you hear that?"
+],
+"act-5:020": [
+"The thane of Fife had a wife: where is she now?—What, will these hands never be clean?—No more of that, my lord, no more of that: you spoil everything when you startle like this."
+],
+"act-5:021": [
+"Come, come; you have learned what you should not."
+],
+"act-5:022": [
+"She has said what she should not, I am sure of that: heaven knows what she knows."
+],
+"act-5:023": [
+"Here’s the smell of the blood still: all the perfumes of Arabia will not sweeten this little hand. Oh, oh, oh!"
+],
+"act-5:024": [
+"What a sigh that is! Her heart is heavily burdened."
+],
+"act-5:025": [
+"I would not have a heart like that in my breast, not for all her royal rank."
+],
+"act-5:026": [
+"Well, well, well—"
+],
+"act-5:027": [
+"Pray God it will be well, sir."
+],
+"act-5:028": [
+"This illness is beyond my skill: yet I have known people who walked in their sleep and still died holy deaths in their beds."
+],
+"act-5:029": [
+"Wash your hands, put on your dressing gown; don’t look so pale.—I tell you once again, Banquo is buried; he cannot come out of his grave."
+],
+"act-5:030": [
+"Is that so?"
+],
+"act-5:031": [
+"To bed, to bed! There’s knocking at the gate: come, come, come, come, give me your hand. What’s done cannot be undone.—To bed, to bed, to bed! <i>Exit.</i>"
+],
+"act-5:032": [
+"Will she go to bed now?"
+],
+"act-5:033": [
+"At once."
+],
+"act-5:034": [
+"Foul rumours are spreading: unnatural deeds",
+"Breed unnatural troubles: sick minds",
+"Will pour out their secrets to their deaf pillows:",
+"She needs a priest more than a doctor.",
+"God, God forgive us all! Look after her;",
+"Take away anything she could harm herself with,",
+"And keep a constant watch on her. So, good night:",
+"She has baffled my mind and astounded my sight.",
+"I have my thoughts, but dare not speak them."
+],
+"act-5:035": [
+"Good night, good doctor. <i>Exeunt.</i>"
+],
+"act-5:037": [
+"The English army is near, led on by Malcolm,",
+"His uncle Siward and the good Macduff:",
+"They burn for revenge; for wrongs as deep as theirs",
+"Would rouse, to bloodshed and the grim call to arms,",
+"Even a man dead to all feeling."
+],
+"act-5:038": [
+"Near Birnam Wood",
+"We are likely to meet them; they are coming that way."
+],
+"act-5:039": [
+"Does anyone know if Donalbain is with his brother?"
+],
+"act-5:040": [
+"For certain, sir, he is not: I have a list",
+"Of all the nobility: there is Siward’s son,",
+"And many smooth-faced youths who only now",
+"Are proving themselves men for the first time."
+],
+"act-5:041": [
+"What is the tyrant doing?"
+],
+"act-5:042": [
+"He is strongly fortifying great Dunsinane:",
+"Some say he’s mad; others, who hate him less,",
+"Call it the fury of a brave man: but, for certain,",
+"He cannot buckle his sick, swollen cause",
+"Inside the belt of his command."
+],
+"act-5:043": [
+"Now he feels",
+"His secret murders sticking to his hands;",
+"Now, every minute, fresh revolts condemn his own treachery;",
+"Those he commands obey only because they are ordered to,",
+"Not out of love: now he feels his royal title",
+"Hang loose about him, like a giant’s robe",
+"On a dwarfish thief."
+],
+"act-5:044": [
+"Who then can blame",
+"His tormented nerves for recoiling and flinching,",
+"When everything within him condemns",
+"Itself for being there?"
+],
+"act-5:045": [
+"Well, let us march on,",
+"To give obedience where it is truly owed:",
+"Let us meet the man who is the cure for our sick country,",
+"And with him pour out, to purge our land,",
+"Every drop of our blood."
+],
+"act-5:046": [
+"Or as much as it needs",
+"To water the royal flower and drown the weeds.",
+"Let us march towards Birnam. <i>Exeunt, marching.</i>"
+],
+"act-5:048": [
+"Bring me no more reports; let them all run away:",
+"Till Birnam Wood moves to Dunsinane,",
+"Fear cannot touch me. What is the boy Malcolm?",
+"Was he not born of woman? The spirits that know",
+"Everything that will happen to mortals told me this:",
+"“Fear not, Macbeth; no man that’s born of woman",
+"Shall ever have power over you.” Then run, false thanes,",
+"And join the soft, pleasure-loving English:",
+"The mind I rule by and the heart I bear",
+"Shall never sag with doubt nor shake with fear."
+],
+"act-5:050": [
+"The devil damn you black, you cream-faced fool!",
+"Where did you get that stupid goose look?"
+],
+"act-5:051": [
+"There are ten thousand—"
+],
+"act-5:052": [
+"Geese, you wretch?"
+],
+"act-5:053": [
+"Soldiers, sir."
+],
+"act-5:054": [
+"Go prick your face and smear blood over your fear,",
+"You lily-livered coward of a boy. What soldiers, fool?",
+"Death take your soul! Those linen-white cheeks of yours",
+"Teach others to be afraid. What soldiers, milk-face?"
+],
+"act-5:055": [
+"The English army, if it please you."
+],
+"act-5:056": [
+"Take your face away. <i>Exit <b>Servant</b>.</i> Seyton!—I am sick at heart,",
+"When I see—Seyton, I say!—This battle",
+"Will make me secure for ever, or throw me off the throne now.",
+"I have lived long enough: my life",
+"Has reached its autumn, the withered, yellow leaf;",
+"And what should come with old age,",
+"Such as honour, love, obedience, troops of friends,",
+"I must not expect to have; but, in their place,",
+"Curses, not loud but deep, lip-service, empty words,",
+"Which their poor hearts would gladly withhold, but dare not.",
+"Seyton!"
+],
+"act-5:058": [
+"What does your majesty wish?"
+],
+"act-5:059": [
+"What further news?"
+],
+"act-5:060": [
+"Everything that was reported is confirmed, my lord."
+],
+"act-5:061": [
+"I’ll fight till my flesh is hacked from my bones.",
+"Give me my armour."
+],
+"act-5:062": [
+"It is not needed yet."
+],
+"act-5:063": [
+"I’ll put it on.",
+"Send out more horsemen; scour the countryside;",
+"Hang anyone who talks of fear. Give me my armour.",
+"How is your patient, doctor?"
+],
+"act-5:064": [
+"Not so much sick, my lord,",
+"As troubled by visions that crowd in thick and fast",
+"And keep her from her rest."
+],
+"act-5:065": [
+"Cure her of that.",
+"Can you not treat a diseased mind,",
+"Pluck from the memory a deep-rooted sorrow,",
+"Rub out the troubles written on the brain,",
+"And with some sweet drug of forgetfulness",
+"Clear the overloaded breast of that dangerous stuff",
+"Which weighs upon the heart?"
+],
+"act-5:066": [
+"For that, the patient",
+"Must be his own doctor."
+],
+"act-5:067": [
+"Throw medicine to the dogs; I’ll have none of it.",
+"Come, put my armour on; give me my staff.",
+"Seyton, send the riders out. Doctor, the thanes are deserting me.",
+"Come, sir, be quick. If you could, doctor, examine",
+"My country’s urine, find what ails her,",
+"And purge her back to sound and perfect health,",
+"I would applaud you till the very echo",
+"Applauded you in return.—Pull it off, I say.—",
+"What rhubarb, senna, or what laxative drug",
+"Would flush these English out? Have you heard of them?"
+],
+"act-5:068": [
+"Yes, my good lord; your royal preparations for war",
+"Have told us something of them."
+],
+"act-5:069": [
+"Bring it after me.",
+"I will not fear to be destroyed or slain",
+"Till Birnam Forest comes to Dunsinane."
+],
+"act-5:070": [
+"<i>Aside.</i> If I were away from Dunsinane and clear,",
+"No fee would easily draw me back here. <i>Exeunt.</i>"
+],
+"act-5:072": [
+"Kinsmen, I hope the days are near at hand",
+"When a man will be safe in his own bedroom."
+],
+"act-5:073": [
+"We have no doubt of it."
+],
+"act-5:074": [
+"What wood is this ahead of us?"
+],
+"act-5:075": [
+"The wood of Birnam."
+],
+"act-5:076": [
+"Let every soldier cut down a branch",
+"And carry it in front of him: that way we shall hide",
+"The size of our army and make the enemy’s scouts",
+"Report our numbers wrongly."
+],
+"act-5:077": [
+"It shall be done."
+],
+"act-5:078": [
+"All we hear is that the confident tyrant",
+"Still stays in Dunsinane, and will let us",
+"Lay siege to it."
+],
+"act-5:079": [
+"It is his main hope:",
+"For wherever there has been a chance to slip away,",
+"Men of high and low rank have deserted him,",
+"And none serve with him but men who are forced to,",
+"Whose hearts are elsewhere too."
+],
+"act-5:080": [
+"Let us hold back our judgments",
+"Until we see the real outcome, and meanwhile",
+"Fight like hard-working soldiers."
+],
+"act-5:081": [
+"The time approaches",
+"That will with firm decision let us know",
+"What we only claim to have and what we truly own.",
+"Guesswork can only tell us its uncertain hopes,",
+"But the real outcome must be settled by blows:",
+"So let the army march on towards that. <i>Exeunt, marching.</i>"
+],
+"act-5:083": [
+"Hang out our banners on the outer walls;",
+"The cry is still “They are coming”: our castle’s strength",
+"Will laugh a siege to scorn: here let them lie",
+"Till famine and fever eat them up:",
+"If they were not reinforced by men who should be ours,",
+"We could have met them boldly, face to face,",
+"And beaten them back home. <i>A cry of women within.</i> What is that noise?"
+],
+"act-5:084": [
+"It is the cry of women, my good lord. <i>Exit.</i>"
+],
+"act-5:085": [
+"I have almost forgotten the taste of fear:",
+"There was a time my blood would have run cold",
+"To hear a shriek in the night; and the hair on my scalp",
+"Would at a tale of horror rise and stir",
+"As if it were alive: I have feasted full on horrors;",
+"Dreadful things, so familiar to my murderous thoughts,",
+"Can no longer startle me."
+],
+"act-5:087": [
+"What was that cry for?"
+],
+"act-5:088": [
+"The queen, my lord, is dead."
+],
+"act-5:089": [
+"She should have died at some later time;",
+"There would have been a proper time for such news.",
+"Tomorrow, and tomorrow, and tomorrow,",
+"Creeps in this petty pace from day to day",
+"To the last syllable of recorded time,",
+"And all our yesterdays have lighted fools",
+"The way to dusty death. Out, out, brief candle!",
+"Life’s but a walking shadow, a poor actor",
+"That struts and frets his hour upon the stage",
+"And then is heard no more: it is a tale",
+"Told by an idiot, full of sound and fury,",
+"Signifying nothing."
+],
+"act-5:091": [
+"You have come to use your tongue; tell your story quickly."
+],
+"act-5:092": [
+"My gracious lord,",
+"I ought to report what I am sure I saw,",
+"But I do not know how to say it."
+],
+"act-5:093": [
+"Well, say it, sir."
+],
+"act-5:094": [
+"As I stood my watch upon the hill,",
+"I looked toward Birnam, and soon, it seemed to me,",
+"The wood began to move."
+],
+"act-5:095": [
+"Liar and slave!"
+],
+"act-5:096": [
+"Let me suffer your wrath if it is not so:",
+"You can see it coming, less than three miles off;",
+"I tell you, a moving grove."
+],
+"act-5:097": [
+"If you are lying,",
+"You shall hang alive upon the nearest tree",
+"Till hunger shrivels you: if what you say is true,",
+"I do not care if you do the same to me.",
+"My confidence falters, and I begin",
+"To suspect the double-talk of the fiend",
+"Who lies while seeming to tell the truth: “Fear not, till Birnam Wood",
+"Comes to Dunsinane”: and now a wood",
+"Comes toward Dunsinane. To arms, to arms, and out!",
+"If what he reports is really there,",
+"There is no running away, and no staying here.",
+"I begin to be weary of the sun,",
+"And wish the whole frame of the world were now undone.",
+"Ring the alarm bell! Blow, wind! Come, wreck and ruin!",
+"At least we’ll die with armour on our backs. <i>Exeunt.</i>"
+],
+"act-5:099": [
+"We are near enough now: throw down your leafy screens,",
+"And show yourselves as what you are. You, worthy uncle,",
+"Shall, with my cousin, your most noble son,",
+"Lead our first division: worthy Macduff and I",
+"Shall take on whatever else remains to do,",
+"As we have planned."
+],
+"act-5:100": [
+"Farewell.",
+"If we only find the tyrant’s army tonight,",
+"Let us be beaten if we fail to fight."
+],
+"act-5:101": [
+"Make all our trumpets sound; give them all breath,",
+"Those noisy heralds of blood and death. <i>Exeunt.</i>"
+],
+"act-5:103": [
+"They have tied me to a stake; I cannot run,",
+"But, like a chained bear set upon by dogs, I must fight. Who is the man",
+"Who was not born of a woman? He is the one",
+"I have to fear, or no one."
+],
+"act-5:105": [
+"What is your name?"
+],
+"act-5:106": [
+"You’ll be afraid to hear it."
+],
+"act-5:107": [
+"No; not even if you call yourself a hotter name",
+"Than any in hell."
+],
+"act-5:108": [
+"My name’s Macbeth."
+],
+"act-5:109": [
+"The devil himself could not speak a name",
+"More hateful to my ear."
+],
+"act-5:110": [
+"No, nor more frightening."
+],
+"act-5:111": [
+"You lie, hated tyrant; with my sword",
+"I’ll prove that what you say is a lie. <i>They fight and <b>Young Siward</b> is slain.</i>"
+],
+"act-5:112": [
+"You were born of woman.",
+"But I smile at swords, and laugh weapons to scorn,",
+"When brandished by a man that’s of a woman born. <i>Exit.</i>"
+],
+"act-5:114": [
+"The noise is that way. Tyrant, show your face!",
+"If you are killed and by no stroke of mine,",
+"My wife and children’s ghosts will haunt me for ever.",
+"I cannot strike at wretched Irish foot soldiers, whose arms",
+"Are hired just to carry their spears: either you, Macbeth,",
+"Or else my sword, its edge still undented,",
+"Goes back in its sheath unused. You must be over there;",
+"By that great clatter, someone of the highest rank",
+"Seems to be announced. Let me find him, fortune!",
+"And I beg for nothing more. <i>Exit. Alarums.</i>"
+],
+"act-5:116": [
+"This way, my lord; the castle has surrendered without a fight:",
+"The tyrant’s men are fighting on both sides;",
+"The noble thanes are fighting bravely in the battle;",
+"The day has almost declared itself yours,",
+"And little is left to do."
+],
+"act-5:117": [
+"We have met enemies",
+"Who fight on our side."
+],
+"act-5:118": [
+"Enter the castle, sir. <i>Exeunt. Alarums.</i>"
+],
+"act-5:120": [
+"Why should I play the foolish Roman, and die",
+"By falling on my own sword? While I see enemies alive, the gashes",
+"Look better on them."
+],
+"act-5:122": [
+"Turn, hell-hound, turn!"
+],
+"act-5:123": [
+"Of all men, you are the one I have avoided:",
+"But get back; my soul is already too heavily loaded",
+"With the blood of your family."
+],
+"act-5:124": [
+"I have no words:",
+"My voice is in my sword: you villain, bloodier",
+"Than words can describe! <i>They fight.</i>"
+],
+"act-5:125": [
+"You are wasting your effort:",
+"You could as easily wound the air, which cannot be cut,",
+"With your sharp sword as make me bleed:",
+"Let your blade fall on heads that can be wounded;",
+"I bear a charmed life, which cannot yield",
+"To anyone born of woman."
+],
+"act-5:126": [
+"Give up hope in your charm;",
+"And let the evil angel you have always served",
+"Tell you: Macduff was from his mother’s womb",
+"Ripped before his time."
+],
+"act-5:127": [
+"Cursed be the tongue that tells me so,",
+"For it has crushed the courage that makes me a man!",
+"And let these cheating fiends be believed no more,",
+"Who trick us with double meanings;",
+"Who keep their promise in the words we hear,",
+"And break it in what we hoped for. I will not fight with you."
+],
+"act-5:128": [
+"Then surrender, coward,",
+"And live to be the show and spectacle of the age:",
+"We’ll have you, like our rarest freaks,",
+"Painted on a sign on a pole, with these words below:",
+"“Here you may see the tyrant.”"
+],
+"act-5:129": [
+"I will not surrender,",
+"To kiss the ground before young Malcolm’s feet,",
+"And to be taunted by the curses of the mob.",
+"Though Birnam Wood has come to Dunsinane,",
+"And you who face me were not born of woman,",
+"Yet I will fight to the very end. Before my body",
+"I throw my warlike shield. Strike hard, Macduff,",
+"And damned be the one who first cries, “Hold, enough!” <i>Exeunt, fighting. Alarums.</i>"
+],
+"act-5:131": [
+"I wish the friends who are missing were safely here."
+],
+"act-5:132": [
+"Some must die: and yet, judging by those I see here,",
+"So great a victory as this has been cheaply bought."
+],
+"act-5:133": [
+"Macduff is missing, and your noble son."
+],
+"act-5:134": [
+"Your son, my lord, has paid a soldier’s debt:",
+"He lived only until he became a man;",
+"And no sooner had his courage proved his manhood,",
+"At the post where he fought without giving ground,",
+"Than he died like a man."
+],
+"act-5:135": [
+"Then he is dead?"
+],
+"act-5:136": [
+"Yes, and carried from the field: your grief",
+"Must not be measured by his worth, for then",
+"It would have no end."
+],
+"act-5:137": [
+"Were his wounds on the front of his body?"
+],
+"act-5:138": [
+"Yes, on the front."
+],
+"act-5:139": [
+"Why then, may he be God’s soldier!",
+"If I had as many sons as I have hairs,",
+"I could not wish them a finer death:",
+"And so, his funeral bell is rung."
+],
+"act-5:140": [
+"He is worth more mourning,",
+"And I will give him that."
+],
+"act-5:141": [
+"He’s worth no more:",
+"They say he died well, and paid his score:",
+"And so, God be with him! Here comes fresh comfort."
+],
+"act-5:143": [
+"Hail, king! for so you are: look, here stands",
+"The usurper’s cursed head: our age is free:",
+"I see you ringed by your kingdom’s pearls, its finest men,",
+"Who speak my greeting in their hearts;",
+"And I ask their voices to join aloud with mine:",
+"Hail, King of Scotland!"
+],
+"act-5:144": [
+"Hail, King of Scotland! <i>Flourish.</i>"
+],
+"act-5:145": [
+"We shall not let much time go by",
+"Before we reckon up what we owe each of you for your love,",
+"And pay our debt to you. My thanes and kinsmen,",
+"From now on be earls, the first that Scotland ever",
+"Named with such an honour. Whatever more is to be done,",
+"That should be newly planted in this new age,",
+"Such as calling home our exiled friends abroad",
+"Who fled the traps of watchful tyranny;",
+"Bringing to justice the cruel agents",
+"Of this dead butcher and his fiend-like queen,",
+"Who, it is thought, by her own violent hands",
+"Took her own life; this, and whatever else is needed",
+"That calls upon us, by God’s own grace,",
+"We will carry out in due measure, time and place:",
+"So, thanks to all together and to each one,",
+"Whom we invite to see us crowned at Scone. <i>Flourish. Exeunt.</i>"
+]
+}
+}

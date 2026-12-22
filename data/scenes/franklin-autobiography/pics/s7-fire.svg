@@ -1,0 +1,99 @@
+<!-- later: kit gear -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="A fire company man with his leather buckets, linen bag and basket; later a ladder, a fire hook and a hand-pumped fire engine squirting water at a burning window">
+<!-- src: Articles of the Union Fire Company, 7 Dec 1736 (Founders Online Franklin/01-02-02-0024; transcription at hallofflame.org): each member keeps two leather buckets and four bags of osnaburg linen, each of at least four yards of cloth, with a running cord at the mouth, marked with his initials; monthly meeting, one shilling fine for absence. Baskets: the text. Bucket about 32 cm tall, 20-23 cm across, 2.5-3 gallons (Mount Vernon fire bucket 1797; LACMA; Winterthur records). Engine drawn after the Newsham engine at Colonial Williamsburg (1744-65): overall 114.5 in (2.9 m) long, 67 in (1.7 m) high, a tub on four wooden wheels, see-saw pump bars, nozzle on top; worked by 16-18 men (Colonial Williamsburg). Fire hook and ladder: lengths not sourced, drawn roughly. Scale: 1 m = 54 px; the man is 1.7 m. -->
+<style>
+.s7-fire-ink{fill:none;stroke:#2b1d12;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.s7-fire-fill{stroke:#2b1d12;stroke-width:1.8;stroke-linejoin:round}
+.s7-fire-lab{font-family:Georgia,serif;font-size:18px;fill:#2b1d12;paint-order:stroke;stroke:#fffaf0;stroke-width:4px;stroke-linejoin:round;text-anchor:middle}
+.s7-fire-lead{fill:none;stroke:#2b1d12;stroke-width:1.6}
+@media (prefers-reduced-motion: no-preference){
+ .s7-fire-flame{transform-box:fill-box;transform-origin:50% 100%;animation:s7-fire-flick .6s ease-in-out infinite alternate}
+ .s7-fire-flame2{transform-box:fill-box;transform-origin:50% 100%;animation:s7-fire-flick .45s ease-in-out infinite alternate-reverse}
+ .s7-fire-smoke{animation:s7-fire-rise 3.5s linear infinite}
+ .s7-fire-smoke2{animation:s7-fire-rise 3.5s linear infinite;animation-delay:-1.7s}
+ .s7-fire-jet{animation:s7-fire-run .8s linear infinite}
+ .s7-fire-brake{transform-box:view-box;transform-origin:323px 138px;animation:s7-fire-pump 1.1s ease-in-out infinite alternate}
+}
+@keyframes s7-fire-flick{from{transform:scale(1,1)}to{transform:scale(.88,1.18)}}
+@keyframes s7-fire-rise{from{transform:translate(0,0);opacity:.85}to{transform:translate(-8px,-34px);opacity:0}}
+@keyframes s7-fire-run{to{stroke-dashoffset:-34}}
+@keyframes s7-fire-pump{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+</style>
+<rect width="400" height="240" fill="#e4ddcc"/>
+<rect y="186" width="400" height="54" fill="#cdbf9c"/>
+<line x1="0" y1="186" x2="400" y2="186" class="s7-fire-ink"/>
+<!-- house -->
+<rect x="-2" y="-2" width="88" height="188" fill="#b3634a" class="s7-fire-fill"/>
+<g stroke="#8a4532" stroke-width="1.2" opacity=".7">
+ <path d="M0 14 H86 M0 86 H86 M0 98 H8 M34 98 H86 M0 110 H8 M34 110 H86 M0 122 H8 M34 122 H86 M0 134 H8 M34 134 H86 M0 146 H8 M34 146 H86 M0 158 H8 M34 158 H86 M0 170 H8 M34 170 H86 M74 26 H86 M74 38 H86 M74 50 H86 M74 62 H86 M0 26 H40 M0 38 H40 M0 50 H40 M0 62 H40 M0 74 H86"/>
+</g>
+<rect x="8" y="80" width="26" height="106" fill="#5b3a22" class="s7-fire-fill"/>
+<circle cx="29" cy="134" r="1.8" fill="#e0c070"/>
+<rect x="40" y="26" width="34" height="44" fill="#3a1c10" class="s7-fire-fill"/>
+<path class="s7-fire-flame" d="M44 70 C42 58 48 52 50 42 C54 50 56 46 57 36 C62 46 66 50 64 40 C70 50 72 60 70 70 Z" fill="#e8742a"/>
+<path class="s7-fire-flame2" d="M48 70 C47 62 52 58 53 50 C56 56 58 54 59 48 C62 56 66 60 66 70 Z" fill="#f6c443"/>
+<path d="M57 26 V70 M40 48 H74" stroke="#2b1d12" stroke-width="2.2"/>
+<circle class="s7-fire-smoke" cx="58" cy="18" r="8" fill="#8f8a82"/>
+<circle class="s7-fire-smoke2" cx="50" cy="14" r="6" fill="#a39e95"/>
+<!-- the man, 1.7 m -->
+<path d="M116 101 L128 92 L140 101 Q128 97 116 101 Z" fill="#2b1d12" stroke="#2b1d12" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="128" cy="108" r="7" fill="#efd0ac" class="s7-fire-fill"/>
+<path d="M119 116 L137 116 L142 158 L114 158 Z" fill="#40607e" class="s7-fire-fill"/>
+<path d="M122 158 L121 182 M134 158 L135 182" stroke="#2b1d12" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M122 158 L121 181 M134 158 L135 181" stroke="#eee6d2" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M115 186 h9 M132 186 h9" stroke="#2b1d12" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M119 121 L113 150 M137 121 L143 149" stroke="#2b1d12" stroke-width="6" stroke-linecap="round"/>
+<path d="M119 121 L113 150 M137 121 L143 149" stroke="#40607e" stroke-width="3" stroke-linecap="round"/>
+<g data-layer="kit">
+ <path d="M137.5 156 Q143 145 148.5 156" class="s7-fire-ink"/>
+ <path d="M137 156 H149 L147.5 173 H138.5 Z" fill="#3d2414" class="s7-fire-fill"/>
+ <path d="M137.6 161 H148.4" stroke="#d9b14a" stroke-width="2"/>
+ <path d="M151 168 Q158 159 165 168" class="s7-fire-ink"/>
+ <path d="M150.5 168 H165.5 L164 186 H152 Z" fill="#3d2414" class="s7-fire-fill"/>
+ <path d="M151.2 173 H164.8" stroke="#d9b14a" stroke-width="2"/>
+ <path d="M172 186 C166 168 170 152 182 147 L185 143 L193 143 L196 147 C208 152 212 168 206 186 Z" fill="#ebe0c6" class="s7-fire-fill"/>
+ <path d="M183 146 H195" stroke="#2b1d12" stroke-width="2.6" stroke-linecap="round"/>
+ <path d="M195 146 q6 4 3 11" class="s7-fire-ink"/>
+ <path d="M180 160 C178 170 178 178 180 184" class="s7-fire-ink" stroke-width="1.5" opacity=".5"/>
+ <path d="M212 167 H242 L238 186 H216 Z" fill="#c99a52" class="s7-fire-fill"/>
+ <path d="M214 167 Q227 150 240 167" class="s7-fire-ink" stroke-width="2.4"/>
+ <path d="M213 173 H241 M214.5 179.5 H239.5 M220 167 L221 186 M227 167 V186 M234 167 L233 186" stroke="#7a5626" stroke-width="1.5"/>
+ <path d="M154 193 V188" class="s7-fire-lead"/>
+ <text x="154" y="208" class="s7-fire-lab">bucket</text>
+ <path d="M190 214 V188" class="s7-fire-lead"/>
+ <text x="190" y="231" class="s7-fire-lab">bag</text>
+ <path d="M228 193 V188" class="s7-fire-lead"/>
+ <text x="228" y="208" class="s7-fire-lab">basket</text>
+</g>
+<g data-layer="gear">
+ <g stroke="#2b1d12" stroke-linecap="round">
+  <path d="M96 186 L70 28 M111 186 L85 28" stroke-width="5"/>
+  <path d="M96 186 L70 28 M111 186 L85 28" stroke="#a8804c" stroke-width="2.4"/>
+  <path d="M93.4 170.2 L108.4 170.2 M90.8 154.4 L105.8 154.4 M88.2 138.6 L103.2 138.6 M85.6 122.8 L100.6 122.8 M83.0 107.0 L98.0 107.0 M80.4 91.2 L95.4 91.2 M77.8 75.4 L92.8 75.4 M75.2 59.6 L90.2 59.6 M72.6 43.8 L87.6 43.8" stroke="#7a5626" stroke-width="2.6"/>
+ </g>
+ <path d="M56 186 L33 14" stroke="#2b1d12" stroke-width="5" stroke-linecap="round"/>
+ <path d="M56 186 L33 14" stroke="#9c7442" stroke-width="2.4" stroke-linecap="round"/>
+ <path d="M33 14 L31 2 M33.5 17 C24 14 18 20 22 28" stroke="#1d1d1d" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+ <path class="s7-fire-jet" d="M305 91 C262 30 150 8 76 46" fill="none" stroke="#5f9fcf" stroke-width="4.5" stroke-dasharray="12 5" stroke-linecap="round"/>
+ <path d="M262 150 H384 V176 H262 Z" fill="#a2402c" class="s7-fire-fill"/>
+ <path d="M262 158 H384 M262 167 H384" stroke="#6e2a1c" stroke-width="1.5"/>
+ <rect x="316" y="104" width="14" height="46" fill="#c09640" class="s7-fire-fill"/>
+ <path d="M323 104 C323 96 317 91 305 91" stroke="#2b1d12" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+ <path d="M323 104 C323 96 317 91 305 91" stroke="#c09640" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+ <g class="s7-fire-brake">
+  <path d="M250 138 H396 M252 131 V145 M394 131 V145" stroke="#2b1d12" stroke-width="5" stroke-linecap="round"/>
+  <path d="M250 138 H396" stroke="#8a6234" stroke-width="2.2" stroke-linecap="round"/>
+ </g>
+ <circle cx="323" cy="138" r="4" fill="#c09640" class="s7-fire-fill"/>
+ <g class="s7-fire-fill" fill="#6b4a2a">
+  <circle cx="277" cy="176" r="10"/><circle cx="369" cy="176" r="10"/>
+ </g>
+ <path d="M277 166 V186 M267 176 H287 M369 166 V186 M359 176 H379" stroke="#2b1d12" stroke-width="1.6"/>
+ <path d="M97 193 V188" class="s7-fire-lead"/>
+ <text x="93" y="208" class="s7-fire-lab">ladder</text>
+ <path d="M50 214 L55 189" class="s7-fire-lead"/>
+ <text x="44" y="231" class="s7-fire-lab">hook</text>
+ <path d="M323 214 V187" class="s7-fire-lead"/>
+ <text x="323" y="231" class="s7-fire-lab">engine</text>
+</g>
+</svg>

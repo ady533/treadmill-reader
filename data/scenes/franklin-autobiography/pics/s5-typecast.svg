@@ -1,0 +1,103 @@
+<!-- later: mould punch lead matrix cast -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="How Franklin made missing letters: an old letter hammered into lead makes a matrix; the matrix goes into a mould; hot metal poured in makes a new letter">
+<!-- src: Autobiography p44: "devised a mould, used the letters we had as punches, struck the matrices in lead".
+     Normal practice (Wikipedia, Matrix (printing); Type casting; LoC 'Just my type' 2024): a steel punch is struck into
+     copper to make the matrix, the matrix sits at the bottom of a hand mould, molten type metal is poured in and sets as a
+     letter. Franklin used an existing letter as the punch and lead for the matrix. A letter ('sort') is a metal stick
+     ~23 mm long (type height 0.918 in, Wikipedia, Sort (typesetting)); the letter and the finger are drawn at the same
+     enlargement (~3.6 px per mm); the mould is not to scale. The letter face on type is mirror-image. -->
+<defs>
+<style>
+.s5-typecast-ink{stroke:#2e2418;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s5-typecast-thin{stroke:#2e2418;stroke-width:1.6;fill:none;stroke-linecap:round}
+.s5-typecast-lab{font-family:Georgia,serif;font-size:20px;font-weight:bold;fill:#2e2418;paint-order:stroke;stroke:#fbf5e6;stroke-width:4px;stroke-linejoin:round}
+.s5-typecast-glyph{font-family:Georgia,serif;font-weight:bold;fill:#2e2418}
+@media (prefers-reduced-motion: no-preference){
+ .s5-typecast-hammer{animation:s5-typecast-tap 1s ease-in infinite;transform-origin:156px 24px}
+ .s5-typecast-bang{animation:s5-typecast-flash 1s linear infinite}
+ .s5-typecast-pour{animation:s5-typecast-flow .6s linear infinite}
+ .s5-typecast-glow{animation:s5-typecast-pulse 1.4s ease-in-out infinite}
+ .s5-typecast-new{animation:s5-typecast-pop 2.4s ease-in-out infinite;transform-origin:322px 186px}
+}
+@keyframes s5-typecast-tap{0%,100%{transform:rotate(14deg)}55%{transform:rotate(14deg)}80%{transform:rotate(0deg)}}
+@keyframes s5-typecast-flash{0%,78%{opacity:0}82%{opacity:1}96%{opacity:0}}
+@keyframes s5-typecast-flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-16}}
+@keyframes s5-typecast-pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes s5-typecast-pop{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+</style>
+</defs>
+<!-- background and bench -->
+<rect width="400" height="240" fill="#f3e9d2"/>
+<rect x="0" y="186" width="400" height="54" fill="#a87443"/>
+<rect x="0" y="186" width="400" height="6" fill="#7a4f2a"/>
+<g stroke="#7a4f2a" stroke-width="1.5" opacity=".6"><path d="M0,206 H120 M160,214 H300 M330,204 H400"/></g>
+
+<!-- the mould (shown first: "I now devised a mould") -->
+<g data-layer="mould">
+ <path class="s5-typecast-ink" d="M156,74 L196,74 L196,182 L150,182 L150,96 Z" fill="#9b6a3c"/>
+ <path class="s5-typecast-ink" d="M206,74 L246,74 L252,96 L252,182 L206,182 Z" fill="#8a5c32"/>
+ <rect x="189" y="74" width="7" height="108" fill="#8d939a" class="s5-typecast-ink"/>
+ <rect x="206" y="74" width="7" height="108" fill="#8d939a" class="s5-typecast-ink"/>
+ <rect x="196" y="76" width="10" height="94" fill="#3a332c"/>
+ <path class="s5-typecast-ink" d="M180,58 L222,58 L208,76 L194,76 Z" fill="#8d939a"/>
+ <path class="s5-typecast-thin" d="M164,100 H186 M164,130 H186 M216,100 H240 M216,130 H240" opacity=".7"/>
+ <path d="M252,150 C278,150 282,186 230,188" stroke="#2e2418" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+ <text class="s5-typecast-lab" x="201" y="226" text-anchor="middle">mould</text>
+</g>
+
+<!-- the lead block -->
+<g data-layer="lead">
+ <path class="s5-typecast-ink" d="M30,150 L96,150 L118,122 L52,122 Z" fill="#c2c7cc"/>
+ <path class="s5-typecast-ink" d="M96,150 L118,122 L118,158 L96,186 Z" fill="#7f858b"/>
+ <rect class="s5-typecast-ink" x="30" y="150" width="66" height="36" fill="#a2a8ae"/>
+</g>
+
+<!-- an old letter, used as a punch, struck with a hammer -->
+<g data-layer="punch">
+ <path class="s5-typecast-ink" d="M85,58 L93,52 L93,130 L85,136 Z" fill="#5f646b"/>
+ <path class="s5-typecast-ink" d="M63,58 L85,58 L93,52 L71,52 Z" fill="#a9aeb5"/>
+ <rect class="s5-typecast-ink" x="63" y="58" width="22" height="78" fill="#7c8189"/>
+ <path class="s5-typecast-thin" d="M63,70 H85 M63,75 H85"/>
+ <g class="s5-typecast-hammer">
+  <path d="M96,44 L156,24" stroke="#7a4f2a" stroke-width="8" stroke-linecap="round"/>
+  <rect class="s5-typecast-ink" x="50" y="31" width="48" height="25" rx="3" fill="#4a4d52"/>
+ </g>
+ <g class="s5-typecast-bang" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round">
+  <path d="M46,112 L34,104 M42,128 L28,130 M104,104 L116,96"/>
+ </g>
+</g>
+
+<!-- the matrix: a letter-shaped dent in the lead; then it goes into the mould -->
+<g data-layer="matrix">
+ <ellipse cx="74" cy="136" rx="24" ry="10" fill="#8a9096" stroke="#2e2418" stroke-width="1.6"/>
+ <text class="s5-typecast-glyph" x="0" y="0" font-size="40" transform="translate(64 143) scale(1 .5) skewX(-30)">e</text>
+ <text class="s5-typecast-lab" x="62" y="226" text-anchor="middle">matrix</text>
+ <path d="M104,176 Q150,214 186,180" stroke="#2e2418" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+ <path d="M178,178 L188,177 L184,187 Z" fill="#2e2418"/>
+ <rect class="s5-typecast-ink" x="191" y="168" width="20" height="14" fill="#a2a8ae"/>
+</g>
+
+<!-- casting: hot metal from a ladle; a new letter comes out (a finger for size) -->
+<g data-layer="cast">
+ <path class="s5-typecast-pour" d="M224,36 Q212,44 203,70" stroke="#f28c28" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="10 6"/>
+ <rect class="s5-typecast-glow" x="196" y="76" width="10" height="92" fill="#f28c28"/>
+ <path class="s5-typecast-ink" d="M220,26 Q228,46 252,44 Q270,42 272,24 Z" fill="#5a5d62"/>
+ <ellipse cx="246" cy="25" rx="26" ry="4" fill="#ffb347"/>
+ <path d="M270,24 L330,8" stroke="#7a4f2a" stroke-width="6" stroke-linecap="round"/>
+ <!-- the new letter -->
+ <g class="s5-typecast-new">
+  <path class="s5-typecast-ink" d="M298,104 L332,104 L344,92 L310,92 Z" fill="#b9bec4"/>
+  <path class="s5-typecast-ink" d="M332,104 L344,92 L344,174 L332,186 Z" fill="#6a6f76"/>
+  <rect class="s5-typecast-ink" x="298" y="104" width="34" height="82" fill="#8c9199"/>
+  <path class="s5-typecast-thin" d="M298,170 H332 M298,175 H332"/>
+ </g>
+ <!-- its face, enlarged: back to front, like a stamp -->
+ <path class="s5-typecast-thin" d="M332,92 L348,80"/>
+ <circle class="s5-typecast-ink" cx="366" cy="62" r="27" fill="#fbf5e6"/>
+ <text class="s5-typecast-glyph" x="0" y="0" font-size="44" transform="translate(378 76) scale(-1 1)">e</text>
+ <!-- a fingertip, same enlargement, for size -->
+ <path class="s5-typecast-ink" d="M402,128 L376,128 Q352,128 352,154 Q352,180 376,180 L402,180 Z" fill="#f0c8a0"/>
+ <path class="s5-typecast-thin" d="M380,136 Q362,138 362,154 Q362,170 380,172"/>
+ <text class="s5-typecast-lab" x="330" y="226" text-anchor="middle">new letter</text>
+</g>
+</svg>

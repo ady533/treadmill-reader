@@ -1,0 +1,138 @@
+<!-- later: labels gents hamiltons steerage moved storm -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Cutaway of an ocean ship of the 1720s: great cabin at the back, steerage in front of it, cargo hold below, crew at the bow">
+<!-- src: The London Hope's size is not recorded. ~23 m long here is an ESTIMATE: a search summary of a Journal of Economic
+     History study gives 77 registered tons as the average Philadelphia-built ship of 1726-35, real capacity ~50% more (McCusker
+     1967); ships of about that size were roughly 20-25 m long. Drawn at 14 px per metre; the sailor is 1.7 m. The steerage was the
+     space under the quarterdeck just forward of the great cabin, behind a thin partition (Hutton's Mathematical Dictionary and
+     Wikipedia 'Steerage', as quoted in search results). Who sat where: Autobiography p33. -->
+<defs>
+<style>
+.s3-ship-ink{stroke:#2e2418;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.s3-ship-lab{font-family:Georgia,serif;font-size:18px;fill:#2e2418;paint-order:stroke;stroke:#fffaf0;stroke-width:4px;stroke-linejoin:round}
+.s3-ship-lead{stroke:#2e2418;stroke-width:1.6;fill:none}
+.s3-ship-red{fill:#b03a2e}
+.s3-ship-dark{fill:#3d3d52}
+.s3-ship-head{fill:#f0d2b0;stroke:#2e2418;stroke-width:1.5}
+@media (prefers-reduced-motion: no-preference){
+ .s3-ship-bob{animation:s3-ship-rock 5s ease-in-out infinite;transform-origin:200px 190px}
+ .s3-ship-wave{animation:s3-ship-slide 4s linear infinite}
+ .s3-ship-bigwave{animation:s3-ship-surge 2.2s ease-in-out infinite}
+ .s3-ship-spray circle{animation:s3-ship-spit 1.6s ease-out infinite}
+ .s3-ship-spray circle:nth-child(2n){animation-delay:.5s}
+ .s3-ship-spray circle:nth-child(3n){animation-delay:1s}
+ .s3-ship-rain{animation:s3-ship-fall .7s linear infinite}
+}
+@keyframes s3-ship-rock{0%,100%{transform:rotate(-1deg) translateY(0)}50%{transform:rotate(1.2deg) translateY(2px)}}
+@keyframes s3-ship-slide{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+@keyframes s3-ship-surge{0%,100%{transform:translate(0,0)}50%{transform:translate(-12px,-7px)}}
+@keyframes s3-ship-spit{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(-18px,-34px);opacity:0}}
+@keyframes s3-ship-fall{from{transform:translate(0,-24px)}to{transform:translate(-8px,0)}}
+</style>
+<clipPath id="s3-ship-hullclip"><path d="M36,114 L100,120 L100,130 L230,130 L230,104 L362,96 L356,168 Q340,204 290,206 L110,206 Q52,200 36,114 Z"/></clipPath>
+</defs>
+<!-- sky and far sea -->
+<rect width="400" height="240" fill="#efe6d2"/>
+<rect y="178" width="400" height="62" fill="#a8bfcd"/>
+<g class="s3-ship-bob">
+ <!-- masts, yards and sails -->
+ <g class="s3-ship-ink" fill="#f7f0dd">
+  <line x1="0" y1="92" x2="40" y2="112"/>
+  <path d="M8,96 L40,112 L40,80 Z" fill="#f7f0dd"/>
+  <line x1="84" y1="120" x2="84" y2="6"/>
+  <path d="M60,22 L108,22 L112,96 L56,96 Z"/>
+  <line x1="56" y1="22" x2="112" y2="22"/>
+  <line x1="180" y1="130" x2="180" y2="0"/>
+  <path d="M150,10 L210,10 L216,104 L144,104 Z"/>
+  <line x1="146" y1="10" x2="214" y2="10"/>
+  <line x1="290" y1="100" x2="290" y2="22"/>
+  <path d="M290,26 L330,84 L290,84 Z"/>
+ </g>
+ <!-- hull -->
+ <path class="s3-ship-ink" d="M36,114 L100,120 L100,130 L230,130 L230,104 L362,96 L356,168 Q340,204 290,206 L110,206 Q52,200 36,114 Z" fill="#8a5a33"/>
+ <!-- cut-open interior -->
+ <g clip-path="url(#s3-ship-hullclip)">
+  <rect x="44" y="121" width="54" height="15" fill="#d9bf94"/>
+  <rect x="234" y="108" width="118" height="28" fill="#e3cba2"/>
+  <rect x="104" y="141" width="250" height="62" fill="#cfb185"/>
+  <!-- decks -->
+  <rect x="40" y="136" width="320" height="5" fill="#5e3b20"/>
+  <!-- hold cargo: barrels and bales -->
+  <g class="s3-ship-ink" fill="#a8743f">
+   <ellipse cx="130" cy="186" rx="9" ry="12"/><ellipse cx="150" cy="186" rx="9" ry="12"/><ellipse cx="170" cy="186" rx="9" ry="12"/>
+   <ellipse cx="140" cy="163" rx="9" ry="12"/><ellipse cx="160" cy="163" rx="9" ry="12"/>
+   <rect x="196" y="168" width="30" height="28" fill="#c9a36b"/><rect x="230" y="172" width="26" height="24" fill="#c9a36b"/>
+   <ellipse cx="282" cy="186" rx="9" ry="12"/><ellipse cx="302" cy="186" rx="9" ry="12"/><ellipse cx="322" cy="184" rx="9" ry="11"/>
+  </g>
+  <!-- partition between steerage and great cabin -->
+  <line x1="290" y1="108" x2="290" y2="136" stroke="#2e2418" stroke-width="2.2"/>
+  <!-- stern windows -->
+  <g fill="#fdf6df" stroke="#2e2418" stroke-width="1.6">
+   <rect x="343" y="113" width="6" height="8"/><rect x="343" y="124" width="6" height="8"/>
+  </g>
+  <!-- crew hammocks at the bow -->
+  <path class="s3-ship-ink" d="M50,126 Q62,133 74,126 M70,128 Q82,135 94,128" fill="none"/>
+ </g>
+ <!-- plank lines -->
+ <g stroke="#5e3b20" stroke-width="1.6" fill="none" opacity=".7">
+  <path d="M60,150 Q70,190 112,200"/><path d="M356,150 Q350,190 300,200"/>
+ </g>
+ <path class="s3-ship-ink" d="M36,114 L100,120 L100,130 L230,130 L230,104 L362,96 L356,168 Q340,204 290,206 L110,206 Q52,200 36,114 Z" fill="none"/>
+ <!-- a sailor on the main deck, 1.7 m, for scale -->
+ <g>
+  <path class="s3-ship-ink" d="M205,136 L208,124 L211,136 M208,124 L208,116 M203,120 L213,120" fill="none"/>
+  <circle class="s3-ship-head" cx="208" cy="113" r="3.4"/>
+ </g>
+ <!-- the cabin's company -->
+ <g data-layer="gents">
+  <rect x="306" y="126" width="22" height="2.5" fill="#5e3b20"/>
+  <line x1="309" y1="128" x2="309" y2="136" stroke="#5e3b20" stroke-width="1.6"/><line x1="325" y1="128" x2="325" y2="136" stroke="#5e3b20" stroke-width="1.6"/>
+  <path class="s3-ship-dark" d="M309,135 L310,120 L316,120 L317,135 Z"/><circle class="s3-ship-head" cx="313" cy="116.5" r="3.4"/>
+  <path class="s3-ship-dark" d="M319,135 L320,120 L326,120 L327,135 Z"/><circle class="s3-ship-head" cx="323" cy="116.5" r="3.4"/>
+  <path class="s3-ship-dark" d="M330,135 L331,122 L337,122 L338,135 Z"/><circle class="s3-ship-head" cx="334" cy="118.5" r="3.4"/>
+  <circle cx="318" cy="124" r="1.6" fill="#e8a33a"/>
+ </g>
+ <g data-layer="hamiltons">
+  <path class="s3-ship-dark" d="M293,135 L294,122 L300,122 L301,135 Z"/><circle class="s3-ship-head" cx="297" cy="118.5" r="3.4"/>
+  <path class="s3-ship-dark" d="M301,135 L302,126 L306,126 L307,135 Z"/><circle class="s3-ship-head" cx="304" cy="122.5" r="2.8"/>
+ </g>
+ <g data-layer="moved">
+  <path class="s3-ship-red" d="M293,135 L294,122 L300,122 L301,135 Z"/><circle class="s3-ship-head" cx="297" cy="118.5" r="3.4"/>
+  <path class="s3-ship-red" d="M339,135 L340,122 L346,122 L347,135 Z"/><circle class="s3-ship-head" cx="343" cy="118.5" r="3.4"/>
+ </g>
+ <g data-layer="steerage">
+  <rect x="244" y="127" width="40" height="9" fill="#b98f5c" stroke="#2e2418" stroke-width="1.6"/>
+  <path class="s3-ship-red" d="M252,128 L253,118 L259,118 L260,128 Z"/><circle class="s3-ship-head" cx="256" cy="114.5" r="3.4"/>
+  <path class="s3-ship-red" d="M266,128 L267,118 L273,118 L274,128 Z"/><circle class="s3-ship-head" cx="270" cy="114.5" r="3.4"/>
+ </g>
+</g>
+<!-- near sea -->
+<g class="s3-ship-wave">
+ <path d="M0,190 Q10,184 20,190 T40,190 T60,190 T80,190 T100,190 T120,190 T140,190 T160,190 T180,190 T200,190 T220,190 T240,190 T260,190 T280,190 T300,190 T320,190 T340,190 T360,190 T380,190 T400,190 T420,190 T440,190 L440,240 L0,240 Z" fill="#6d8fa8" opacity=".92"/>
+</g>
+<g data-layer="storm">
+ <rect width="400" height="240" fill="#2f3b48" opacity=".28"/>
+ <path d="M0,0 H400 V34 Q360,46 320,34 Q280,50 240,36 Q200,52 160,36 Q120,50 80,34 Q40,48 0,34 Z" fill="#59636e" opacity=".75"/>
+ <g class="s3-ship-rain" stroke="#3f4d5c" stroke-width="1.6" opacity=".6">
+  <path d="M20,40 l-6,18 M70,60 l-6,18 M120,44 l-6,18 M170,70 l-6,18 M230,46 l-6,18 M280,64 l-6,18 M340,42 l-6,18 M380,72 l-6,18 M45,100 l-6,18 M140,110 l-6,18 M250,96 l-6,18 M365,110 l-6,18"/>
+ </g>
+ <g class="s3-ship-bigwave">
+  <path d="M-30,204 Q0,166 30,194 Q55,174 84,198 Q118,168 150,196 Q180,174 210,198 Q242,170 272,196 Q302,174 332,198 Q362,172 392,196 Q412,182 440,202 L440,240 L-30,240 Z" fill="#4f7390"/>
+ </g>
+ <g class="s3-ship-spray" fill="#ffffff" opacity=".95">
+  <circle cx="40" cy="150" r="3"/><circle cx="52" cy="162" r="2.4"/><circle cx="32" cy="166" r="3.2"/><circle cx="62" cy="174" r="2.2"/>
+  <circle cx="24" cy="178" r="2.8"/><circle cx="46" cy="184" r="2.6"/><circle cx="18" cy="160" r="2"/><circle cx="70" cy="186" r="2.4"/>
+  <circle cx="356" cy="172" r="2.4"/><circle cx="366" cy="182" r="2"/><circle cx="200" cy="186" r="2.2"/><circle cx="120" cy="184" r="2"/>
+ </g>
+</g>
+<g data-layer="labels">
+ <path class="s3-ship-lead" d="M352,70 L330,112"/>
+ <text class="s3-ship-lab" x="398" y="66" text-anchor="end">Great cabin</text>
+ <path class="s3-ship-lead" d="M248,82 L262,116"/>
+ <text class="s3-ship-lab" x="248" y="78" text-anchor="middle">Steerage</text>
+ <path class="s3-ship-lead" d="M76,104 L70,126"/>
+ <text class="s3-ship-lab" x="60" y="101" text-anchor="middle">Crew</text>
+ <text class="s3-ship-lab" x="206" y="178" text-anchor="middle">Hold: cargo</text>
+ <g stroke="#2e2418" stroke-width="1.8"><line x1="38" y1="224" x2="360" y2="224"/><line x1="38" y1="218" x2="38" y2="230"/><line x1="360" y1="218" x2="360" y2="230"/></g>
+ <text class="s3-ship-lab" x="199" y="229" text-anchor="middle">roughly 20–25 m: two buses</text>
+</g>
+</svg>
