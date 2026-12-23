@@ -1553,10 +1553,10 @@ class Handler(SimpleHTTPRequestHandler):
         above, below = rt.header() if rt else ("", "")
         body = ('%s<h1 class="booktitle">Reading now</h1>\n<div class="label">%d on the reading list</div>\n%s'
                 '%s%s%s<a class="btn big" href="/shelf">Bookshelf (%d books) &raquo;</a>\n'
-                '<a class="btn big" href="/stats">Reading stats &raquo;</a>\n%s<br>\n%s%s'
+                '<a class="btn big" href="/stats">Reading stats &raquo;</a>\n%s%s<br>\n%s%s'
                 % (above, len(ids), below, self._quote(quote), "".join(rows), self._claude_button(),
                    len(books) - len([b for b in state.get("archive", []) if b in books]),
-                   self._keep_copy(ids), self.CONTROLS, warm))
+                   self._admin_button(), self._keep_copy(ids), self.CONTROLS, warm))
         self._send(self._page("Reading now", body, state), "text/html; charset=utf-8", head)
 
     # the quotes shared by Ady's apps: quotes.py there, the text itself in ~/data/quotes (not in any repo)
@@ -1615,6 +1615,13 @@ class Handler(SimpleHTTPRequestHandler):
         self._dynamic = True
         self.end_headers()
         self.wfile.write(reply)
+
+    def _admin_button(self):
+        """A way to the control panel from the main screen, shown only where /admin would answer (this machine,
+        or your own Tailscale devices with --admin-tailnet) and never on a guest copy."""
+        if self.guests or not self._is_local():
+            return ""
+        return '<a class="btn big" href="/admin">Admin &raquo;</a>\n'
 
     # Claude on the mill (~/projects/mill-claude) writes the state of its treadmill link here
     CLAUDE_LINK = os.environ.get("TREADMILL_CLAUDE_LINK") or os.path.expanduser("~/data/mill-claude/treadmill.json")

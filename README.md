@@ -63,9 +63,10 @@ is needed.
 - **Commands:** `~/treadmill/treadmill status`, `restart` and `service stop` / `start`, or `~/treadmill/treadmill
   --help` for the whole list.
 
-New books get pages, bookmarks and the reading tracker straight away. Audio, name cards and maps were made
-separately for these two books. Making them for other books needs extra setup that isn't included here (a TTS
-model and Claude).
+New books get pages, bookmarks and the reading tracker straight away. The maps, pictures, name cards and other
+artefacts can be made for them too, with Claude Code: see [artefacts/README.md](artefacts/README.md). Audiobooks
+for other books need a text-to-speech model that isn't included here, and making modern-English versions isn't
+covered.
 
 ## Uninstall
 

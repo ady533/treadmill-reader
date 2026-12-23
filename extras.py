@@ -252,7 +252,8 @@ def work_page(work, f, lines, start, at, bid, dark=False, clean=False):
     meta = []
     here = "/_work?b=%s&w=%s&f=%d&from=%d" % (bid, work["id"], f, start)
     if clean is True:
-        meta.append('Corrected by machine (Claude) line for line from the scan text, not proofread'
+        meta.append('Corrected by machine (Claude) line for line from the scan text, not proofread;'
+                    ' a word in [brackets] is a guess where the scan is unreadable'
                     ' &middot; <a href="%s&raw=1">show the scan text</a>' % here)
     elif clean == "raw":
         meta.append('This is the scan text as it came &middot; <a href="%s">show the corrected text</a>' % here)
